@@ -1,0 +1,120 @@
+# Maths Rediscovered: review pipeline for reader-proposed findings.
+#  - opened/edited: validate the payload and acknowledge the submission
+#  - labeled "approved" (maintainers only): write the entry and open a PR that closes the issue
+# The issue body is untrusted input: it is read only from the event file by
+# scripts/intake.mjs and never interpolated into shell commands.
+name: Maths Rediscovered — archive intake
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+  workflow_dispatch: # run once after merging to create the review labels
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  setup-labels:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          gh label create archive-submission --force --color 5319e7 --description "Maths Rediscovered: proposed finding"
+          gh label create approved --force --color 0e8a16 --description "Maths Rediscovered: approved for the archive"
+          gh label create needs-fix --force --color d93f0b --description "Maths Rediscovered: payload needs a correction"
+
+  triage:
+    if: github.event_name == 'issues' && github.event.action != 'labeled' && contains(github.event.issue.labels.*.name, 'archive-submission')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: maths-rediscovered
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Ensure review labels exist
+        run: |
+          gh label create archive-submission --color 5319e7 --description "Maths Rediscovered: proposed finding" 2>/dev/null || true
+          gh label create approved --color 0e8a16 --description "Maths Rediscovered: approved for the archive" 2>/dev/null || true
+          gh label create needs-fix --color d93f0b --description "Maths Rediscovered: payload needs a correction" 2>/dev/null || true
+      - name: Validate payload
+        id: check
+        continue-on-error: true
+        run: node scripts/intake.mjs --check
+      - name: Acknowledge
+        if: steps.check.outcome == 'success' && github.event.action == 'opened'
+        run: |
+          gh issue comment "$NUMBER" --body "Thanks! The payload is valid and this finding is now **in review**. A maintainer will check the source; once it is labelled \`approved\` a pull request is opened automatically and merging it publishes the entry."
+      - name: Report problems
+        if: steps.check.outcome == 'failure'
+        env:
+          ERR: ${{ steps.check.outputs.error }}
+        run: |
+          gh issue edit "$NUMBER" --add-label needs-fix
+          gh issue comment "$NUMBER" --body "The submission payload could not be validated: ${ERR:-unknown error}. Please edit the JSON block in the issue to fix it."
+      - name: Clear needs-fix once valid
+        if: steps.check.outcome == 'success' && contains(github.event.issue.labels.*.name, 'needs-fix')
+        run: gh issue edit "$NUMBER" --remove-label needs-fix
+
+  open-pr:
+    if: >-
+      github.event_name == 'issues' &&
+      github.event.action == 'labeled' &&
+      github.event.label.name == 'approved' &&
+      contains(github.event.issue.labels.*.name, 'archive-submission')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Write the community entry
+        id: intake
+        working-directory: maths-rediscovered
+        run: node scripts/intake.mjs
+      - name: Open pull request
+        id: pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: archive/issue-${{ github.event.issue.number }}
+          add-paths: maths-rediscovered/content/community/*.json
+          commit-message: 'Maths Rediscovered: add community entry (#${{ github.event.issue.number }})'
+          title: 'Archive: ${{ steps.intake.outputs.title }}'
+          body: |
+            Adds a reader-proposed finding to the Maths Rediscovered archive.
+
+            - Entry: `maths-rediscovered/content/community/${{ steps.intake.outputs.id }}.json`
+            - Review thread: #${{ github.event.issue.number }}
+
+            Closes #${{ github.event.issue.number }}
+          labels: archive-submission
+          delete-branch: true
+      - name: Link the PR from the issue
+        if: steps.pr.outputs.pull-request-url
+        env:
+          PR_URL: ${{ steps.pr.outputs.pull-request-url }}
+        run: |
+          gh issue comment "$NUMBER" --body "Approved — pull request opened: $PR_URL. The entry goes live when it is merged."
+      - name: Report failure
+        if: failure()
+        env:
+          ERR: ${{ steps.intake.outputs.error }}
+        run: |
+          gh issue comment "$NUMBER" --body "Could not create the archive entry: ${ERR:-see the workflow run for details}."

@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-12-10T06:20:00.000Z",
+  "sources": [
+    {
+      "name": "Editorial seed (verified manually)",
+      "url": "https://github.com/PrakharMartand/brainstorming-projects",
+      "ok": true,
+      "count": 6
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "id": "fd-39ca54296e",
+          "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+          "summary": "AI-assisted proofs construct a unique Yang–Mills field over short distances — partial progress on one of the Millennium Prize Problems. One of the proofs has grown to 1,400 pages; whether the field is unique over long distances remains open, and experts expect that understanding the details will take months.",
+          "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+          "source": "Quanta Magazine",
+          "sourceKind": "journalism",
+          "authors": [],
+          "published": "2026-12-09T15:00:00Z",
+          "tags": [
+            "millennium-problem",
+            "proof"
+          ],
+          "domains": [
+            "complexity"
+          ],
+          "score": 7.774
+        },
+        {
+          "id": "fd-51933b3b31",
+          "title": "On the convergence of proximal algorithms for weakly-convex min-max optimization",
+          "summary": "Gives a simplified proof of convergence for alternating gradient descent–ascent on weakly-convex min-max problems, and allows a wider range of admissible step sizes — the optimisation setting behind adversarial training and GAN-style objectives.",
+          "url": "https://link.springer.com/article/10.1007/s10589-026-00865-2",
+          "source": "Computational Optimization and Applications",
+          "sourceKind": "journal",
+          "authors": [],
+          "published": "2026-12-06T00:00:00Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "optimization",
+            "games"
+          ],
+          "score": 5
+        },
+        {
+          "id": "fd-43eb161760",
+          "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+          "summary": "A widely studied benchmark of fairness and envy in fair division cannot always be achieved, a counterexample shows. Follow-up work used SAT-solver methods to find a simpler counterexample.",
+          "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+          "source": "Quanta Magazine",
+          "sourceKind": "journalism",
+          "authors": [
+            "Erica Klarreich"
+          ],
+          "published": "2026-12-02T15:00:00Z",
+          "tags": [
+            "counterexample"
+          ],
+          "domains": [
+            "games"
+          ],
+          "score": 6.6
+        },
+        {
+          "id": "fd-69201cb64f",
+          "title": "Using Anthropic AI, mathematician claims to have solved Riemann hypothesis",
+          "summary": "A mathematician announced a claimed proof of the Riemann hypothesis developed with the help of an AI model, a claim that has left mathematicians weighing what it means to be outperformed by AI on the most famous open problem in the field.",
+          "url": "https://www.washingtonpost.com/technology/2026/11/20/using-anthropic-ai-mathematician-claims-have-solved-riemann-hypothesis/",
+          "source": "The Washington Post",
+          "sourceKind": "news",
+          "authors": [],
+          "published": "2026-11-20T12:00:00Z",
+          "tags": [
+            "riemann",
+            "hypothesis",
+            "proof"
+          ],
+          "domains": [
+            "complexity"
+          ],
+          "score": 6
+        },
+        {
+          "id": "fd-64eebc7044",
+          "title": "AI has its own style in mathematical proving",
+          "summary": "AI-generated proofs are more similar to one another than to human proofs (mean pairwise Jaccard similarity ≈0.68 among AI runs versus ≈0.37 between AI and human proofs). About 40% of AI citations point to foundational elements — definitions, common notions and postulates — compared with 13% in human proofs: a “building from the ground up” style that is robust to prompting.",
+          "url": "https://arxiv.org/abs/2611.16527",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Xiaokai Li",
+            "Ziyu Zhou",
+            "Qibin Cheng",
+            "Yangcheng Wu",
+            "An Zeng",
+            "Ying Fan"
+          ],
+          "published": "2026-11-12T00:00:00Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "complexity"
+          ],
+          "score": 5
+        },
+        {
+          "id": "fd-6d39fa1244",
+          "title": "When Proofs Are Abundant, What Is a Paper For? Intension and Scientific Chains of Thought in the Age of AI Mathematics",
+          "summary": "Argues that a research paper is more than a verified result: it declares why a problem was chosen and how a proof decomposes into weak and strong links. Examines five roles AI can play in research and concludes that, when proofs become abundant, the scarce resource is a community’s shared understanding of why a result matters.",
+          "url": "https://arxiv.org/abs/2611.12943",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Charles-Albert Lehalle"
+          ],
+          "published": "2026-11-04T00:00:00Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "complexity"
+          ],
+          "score": 3.4
+        }
+      ]
+    }
+  ]
+}

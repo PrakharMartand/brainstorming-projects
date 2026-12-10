@@ -1,0 +1,4 @@
+[
+  { "paper": { "id": "2612.04444", "title": "Scaling Laws for Proof Search with Lean 4", "summary": "We study language models that search for formal proofs in Lean 4 and prove a bound on sample complexity.", "authors": [{"name": "D. Prover"}], "publishedAt": "2026-12-09T08:00:00.000Z" } },
+  { "paper": { "id": "2612.04445", "title": "A Video Dataset", "summary": "We release videos.", "authors": [], "publishedAt": "2026-12-09T08:00:00.000Z" } }
+]

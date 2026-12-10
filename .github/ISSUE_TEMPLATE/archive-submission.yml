@@ -1,0 +1,36 @@
+name: Maths Rediscovered — archive submission
+description: Propose a finding from the daily feed for the public archive. Usually filed for you by the site.
+title: "[Archive] "
+labels: ["archive-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a finding. A maintainer reviews the source; adding the **approved** label opens a pull request automatically, and merging it publishes the entry.
+  - type: textarea
+    id: payload
+    attributes:
+      label: Finding payload
+      description: Filled in by the site. Please don't edit unless correcting a field.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: marker
+    attributes:
+      label: Tracking marker
+      description: Lets the site show you this submission's review status.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Why it belongs in the archive (optional)
+      placeholder: What makes this result interesting or useful in practice?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Source check
+      options:
+        - label: The link points to the original source (journal, preprint server, reputable publication or the author's own page).
+          required: true

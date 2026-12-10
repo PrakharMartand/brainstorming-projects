@@ -1,0 +1,55 @@
+name: "mcpwn - MCP server security scan"
+description: "Fuzz, prompt-injection, permission, secret-leak and protocol-conformance tests for MCP servers"
+branding:
+  icon: shield
+  color: red
+inputs:
+  target:
+    description: "stdio command that starts the server (e.g. 'node dist/index.js') or http(s) URL"
+    required: true
+  modules:
+    description: "Comma-separated modules (default: all server-side modules)"
+    required: false
+    default: ""
+  fail-on:
+    description: "Fail the job when a finding is at/above this severity (critical|high|medium|low|info|none)"
+    required: false
+    default: "high"
+  sarif-file:
+    description: "Where to write the SARIF report"
+    required: false
+    default: "mcpwn.sarif"
+  options:
+    description: "Extra module options, one KEY=VALUE per line (e.g. HEADERS=Authorization: Bearer x)"
+    required: false
+    default: ""
+  unsafe:
+    description: "Also call destructive-looking tools (only against disposable test instances)"
+    required: false
+    default: "false"
+outputs:
+  sarif-file:
+    description: "Path to the SARIF report"
+    value: ${{ inputs.sarif-file }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install mcpwn
+      shell: bash
+      run: pip install "${{ github.action_path }}"
+    - name: Run mcpwn scan
+      shell: bash
+      env:
+        MCPWN_TARGET: ${{ inputs.target }}
+        MCPWN_MODULES: ${{ inputs.modules }}
+        MCPWN_OPTIONS: ${{ inputs.options }}
+        FORCE_COLOR: "1"
+      run: |
+        args=(scan "$MCPWN_TARGET" --format sarif -o "${{ inputs.sarif-file }}" --fail-on "${{ inputs.fail-on }}")
+        [ -n "$MCPWN_MODULES" ] && args+=(--modules "$MCPWN_MODULES")
+        [ "${{ inputs.unsafe }}" = "true" ] && args+=(--unsafe)
+        while IFS= read -r line; do [ -n "$line" ] && args+=(--set "$line"); done <<< "$MCPWN_OPTIONS"
+        mcpwn "${args[@]}"

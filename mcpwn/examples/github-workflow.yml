@@ -1,0 +1,27 @@
+# Copy to .github/workflows/mcp-security.yml in the repository of your MCP server.
+name: MCP security scan
+on: [push, pull_request]
+
+permissions:
+  contents: read
+  security-events: write   # upload SARIF to the Security tab
+
+jobs:
+  mcpwn:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci && npm run build
+
+      - name: mcpwn
+        uses: PrakharMartand/brainstorming-projects/mcpwn@main
+        with:
+          target: node dist/index.js
+          fail-on: high
+
+      - uses: github/codeql-action/upload-sarif@v3
+        if: always()
+        with:
+          sarif_file: mcpwn.sarif

@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.jsonl
+mcpwn-report.*
+.venv/

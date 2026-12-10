@@ -18,6 +18,16 @@ class TransportClosed(TransportError):
     pass
 
 
+class AuthRequired(TransportError):
+    """HTTP 401/403 from an MCP endpoint. `www_authenticate` carries the challenge (OAuth discovery hints)."""
+
+    def __init__(self, status, www_authenticate="", body=""):
+        self.status = status
+        self.www_authenticate = www_authenticate or ""
+        self.body = body
+        super().__init__(f"HTTP {status}: authentication required")
+
+
 class StdioTransport:
     kind = "stdio"
 
@@ -188,6 +198,8 @@ class HttpTransport:
         except urllib.error.HTTPError as e:
             self.last_status = e.code
             body = e.read().decode("utf-8", "replace")
+            if e.code in (401, 403):
+                raise AuthRequired(e.code, (e.headers or {}).get("WWW-Authenticate", ""), body[:500]) from None
             try:
                 msg = json.loads(body)
                 if isinstance(msg, dict) and "jsonrpc" in msg:

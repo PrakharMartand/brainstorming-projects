@@ -74,6 +74,21 @@ def main(argv=None):
     ap.add_argument("-x", "--execute", help="console commands to run first, ';'-separated (like msfconsole -x)")
     ap.add_argument("-r", "--resource", help="console resource script to run")
     ap.add_argument("--no-banner", action="store_true")
+    g = ap.add_argument_group("one-command validation (mcpwn --mcp <endpoint>)")
+    g.add_argument("--mcp", metavar="ENDPOINT", help="MCP endpoint URL (or stdio command) to validate end to end")
+    g.add_argument("-H", "--header", action="append", default=[], metavar="'Name: value'",
+                   help="HTTP header for the endpoint, curl-style (repeatable)")
+    g.add_argument("--token", help="bearer token for the endpoint (or set MCPWN_TOKEN)")
+    g.add_argument("--agent", choices=["ask", "yes", "no"], default="ask",
+                   help="run the Claude agent-hijack scenario (default: ask)")
+    g.add_argument("--quick", action="store_true", help="skip the slow fuzzing scenario")
+    g.add_argument("--unsafe", dest="guided_unsafe", action="store_true",
+                   help="also call tools that look destructive (test instances only)")
+    g.add_argument("-y", "--yes", action="store_true", help="confirm you are authorised (non-interactive/CI)")
+    g.add_argument("--report-dir", default=".", help="where to write the report (default: current directory)")
+    g.add_argument("--fail-on", dest="guided_fail_on", default="high", choices=["none"] + list(SEV_RANK))
+    g.add_argument("--verbose", "-v", dest="guided_verbose", action="store_true", help="show live findings")
+    g.add_argument("--logout", metavar="ENDPOINT", help="forget saved credentials for an endpoint")
     sub = ap.add_subparsers(dest="command")
 
     sub.add_parser("console", help="interactive msfconsole-style shell (default)")
@@ -94,7 +109,36 @@ def main(argv=None):
     p = sub.add_parser("rogue", help="run the rogue MCP server standalone (agent injection testing)")
     p.add_argument("rest", nargs=argparse.REMAINDER)
 
+    # `mcpwn https://host/mcp` is shorthand for `mcpwn --mcp https://host/mcp`
+    if argv and argv[0].startswith(("http://", "https://")):
+        argv = ["--mcp"] + argv
     args = ap.parse_args(argv)
+
+    if args.logout:
+        from . import auth
+        auth.forget(args.logout)
+        ui.good(f"Forgot saved credentials for {args.logout}")
+        return 0
+
+    if args.mcp:
+        import os
+        from . import guided
+        headers = {}
+        for h in args.header:
+            if ":" not in h:
+                ap.error(f"bad header {h!r}, expected 'Name: value'")
+            k, v = h.split(":", 1)
+            headers[k.strip()] = v.strip()
+        token = args.token or os.environ.get("MCPWN_TOKEN")
+        if token:
+            headers["Authorization"] = token if token.lower().startswith(("bearer ", "basic ")) else f"Bearer {token}"
+        try:
+            return guided.run(args.mcp, headers=headers, agent=args.agent, yes=args.yes, unsafe=args.guided_unsafe,
+                              quick=args.quick, out_dir=args.report_dir, fail_on=args.guided_fail_on,
+                              verbose=args.guided_verbose)
+        except KeyboardInterrupt:
+            print()
+            return 130
 
     if args.command == "rogue":
         from .rogue import main as rogue_main

@@ -1,5 +1,6 @@
 """Module registry."""
 from .agent import RogueServerModule, AgentLogAnalysisModule
+from .claude_agent import ClaudeHijackModule
 from .fuzz import FuzzToolInputs
 from .injection import ToolPoisoningModule, OutputInjectionModule
 from .permissions import PermissionsAudit
@@ -10,7 +11,7 @@ from .secrets import SecretsAudit
 
 ALL = [
     EnumerateModule, ProtocolConformance, FuzzToolInputs, ToolPoisoningModule, OutputInjectionModule,
-    PermissionsAudit, SecretsAudit, RogueServerModule, AgentLogAnalysisModule, FullScan,
+    PermissionsAudit, SecretsAudit, ClaudeHijackModule, RogueServerModule, AgentLogAnalysisModule, FullScan,
 ]
 REGISTRY = {m.name: m for m in ALL}
 

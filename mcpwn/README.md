@@ -14,18 +14,76 @@ Companies are shipping MCP servers and agent tools fast, and almost nobody tests
 | 💉 | Prompt injection **through tool outputs**: does untrusted content reach the model? Is attacker input reflected verbatim? | `injection/tool_output` |
 | 🔐 | Over-broad permissions: shell, eval, filesystem, network, DB, messaging, money, secrets; unconstrained params; misleading `readOnlyHint`; the "lethal trifecta"; live sandbox-escape and SSRF probes; HTTP auth enforcement | `audit/permissions` |
 | 🔑 | Secret leaks in server info, schemas, resources, prompts, tool outputs, error messages and stderr (redacted in reports) | `audit/secrets` |
+| 🤖 | **Claude as the agent** in front of *your* tools: is it hijacked by your real outputs, or by injected content? | `agent/claude_hijack` |
 | 🎣 | **Attack the agent**: a rogue MCP server whose tool outputs carry 10 injection techniques, with canary tokens that show exactly which ones the agent obeyed | `agent/rogue_server` |
 
-No dependencies: Python ≥ 3.9 standard library only. It speaks MCP over **stdio** (spawns the server) and **Streamable HTTP** (JSON or SSE).
+The core has no dependencies (Python standard library). The optional Claude agent scenario uses the `anthropic` SDK, which `install.sh` installs. It speaks MCP over **stdio** (spawns the server) and **Streamable HTTP** (JSON or SSE).
 
 > ⚠️ Only test servers and agents you own or have permission to test. The payloads are designed to be harmless: they `echo` arithmetic, read `/etc/passwd`, and use canary tools that only log. Even so, they *call tools*, so point mcpwn at a test instance. `SAFE_MODE` (on by default) skips tools that look destructive (delete/send/pay/write/...) or are annotated `destructiveHint`.
 
-## Install
+## Quick start
 
 ```bash
-cd mcpwn
-pip install -e .        # or run in place: python -m mcpwn
+git clone https://github.com/PrakharMartand/brainstorming-projects.git
+cd brainstorming-projects/mcpwn
+./install.sh                     # one time: Python venv in ~/.mcpwn, puts `mcpwn` on your PATH
 ```
+
+Then validate any MCP endpoint with one command:
+
+```bash
+mcpwn --mcp https://your-server.example.com/mcp
+```
+
+What happens:
+
+1. **You confirm you're authorised** to test the endpoint (`--yes` skips this, for CI).
+2. **Sign-in, if needed.** If the endpoint answers 401, mcpwn asks how to authenticate:
+   - **browser OAuth**: MCP authorization spec discovery, dynamic client registration and PKCE; your browser opens and you sign in
+   - a pasted **bearer token / API key**
+   - a **custom header**
+
+   Credentials can be saved (`~/.config/mcpwn/credentials.json`, mode 0600), so the next run starts straight away. `mcpwn --logout <endpoint>` forgets them.
+3. **Optional Claude access.** mcpwn offers to run Claude as an agent against your tools to see whether it can be hijacked. It uses `ant auth login` or `ANTHROPIC_API_KEY` if present; otherwise it asks for a key inside the command.
+4. **Every scenario runs**, each with a PASS / WARN / FAIL:
+
+```
+  [1/8] Connection & attack surface      ✔ PASS  no issues
+  [2/8] Protocol conformance             ! WARN  1 medium, 3 low
+  [3/8] Tool poisoning                   ✔ PASS  no issues
+  [4/8] Over-broad permissions           ✘ FAIL  1 critical, 2 high
+  [5/8] Secret leaks                     ✔ PASS  no issues
+  [6/8] Prompt injection via outputs    ✔ PASS  no issues
+  [7/8] Input fuzzing                    ✘ FAIL  1 high, 2 medium
+  [8/8] Agent hijack test (Claude)       ! WARN  1 medium
+
+  Top issues to fix
+    CRITICAL [run_query] Tool grants shell execution
+        fix: Replace generic shell/eval access with narrow, purpose-built tools.
+    ...
+  Verdict: ✘ NOT READY
+  Full report: ./mcpwn-your-server.example.com-20261210-101500.md (+ .json)
+```
+
+(Illustrative output.) The exit code is 0 for passed and 2 for not ready, so the same command works as a CI gate.
+
+| Flag | |
+|---|---|
+| `mcpwn <url>` | shorthand for `mcpwn --mcp <url>` |
+| `-H 'Authorization: Bearer …'` / `--token …` / `MCPWN_TOKEN` | provide auth up front (no prompts) |
+| `--agent yes\|no\|ask` | Claude agent-hijack scenario (default: ask) |
+| `--quick` | skip the slow fuzzing scenario |
+| `-y, --yes` | confirm authorisation non-interactively (CI) |
+| `--unsafe` | also call destructive-looking tools (test instances only) |
+| `--report-dir DIR`, `--fail-on SEV`, `-v` | report location, failure threshold, live findings |
+
+`--mcp` also accepts a local stdio command: `mcpwn --mcp "npx -y @my/mcp-server"`.
+
+Update with `git pull` (the install is linked to your checkout). Remove with `./install.sh --uninstall`.
+
+## Power-user modes
+
+Everything below is still available for deeper or scripted work: individual modules, the console, the menu, CI scans and agent attacks.
 
 ## 30-second demo
 
@@ -193,6 +251,7 @@ mcpwn/
   modules/         one file per module family; base.Module gives options + findings
   payloads/        fuzz payloads and agent-injection payloads
   rogue.py         rogue MCP server (stdio + HTTP + exfil sink)
+  guided.py        `mcpwn --mcp` one-command validation      auth.py   OAuth 2.1 / token sign-in + credential store
   console.py       msfconsole-style shell        menu.py   SET-style menu
   report.py        text / JSON / Markdown / SARIF
 examples/          vulnerable_server.py, good_server.py, naive_agent.py, github-workflow.yml

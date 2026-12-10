@@ -96,6 +96,8 @@ class Module:
     def finding(self, severity, title, detail="", evidence="", tool=None, check_id=""):
         f = Finding(module=self.name, severity=severity, title=title, detail=detail,
                     evidence=str(evidence)[:4000], tool=tool, check_id=check_id or title, target=self.target)
+        if any(x.key() == f.key() for x in self.findings):
+            return f  # same issue seen again (e.g. by another payload): report once
         self.findings.append(f)
         if self.verbose:
             where = f" [{tool}]" if tool else ""

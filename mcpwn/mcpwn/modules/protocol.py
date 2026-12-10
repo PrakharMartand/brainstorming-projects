@@ -164,9 +164,18 @@ class ProtocolConformance(Module):
     def check_malformed_json(self):
         client = self._fresh()
         try:
+            transport_errors = []
             for raw in ['{"jsonrpc": "2.0", "id": 99, "method": ', "\x00\xff garbage", "[]", '{"a":' * 500]:
-                client.t.send_raw(raw)
+                try:
+                    client.t.send_raw(raw)
+                except TransportError as e:
+                    if client.t.kind != "http":
+                        raise
+                    transport_errors.append(str(e))  # HTTP: one failed request is not a dead server
             msgs = client.drain(1.0)
+            if transport_errors and self._alive(client):
+                self.finding("low", "Malformed JSON drops the HTTP connection instead of returning -32700",
+                             evidence=transport_errors[0][:200], check_id="parse-error-http")
             codes = {(m.get("error") or {}).get("code") for m in msgs if isinstance(m, dict)}
             if msgs and -32700 not in codes and client.t.kind == "http":
                 self.finding("low", "Malformed JSON not answered with -32700 Parse error", check_id="parse-error-code")

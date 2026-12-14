@@ -1,0 +1,8 @@
+name = "maths-rediscovered-submit"
+main = "submit-worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+REPO = "PrakharMartand/brainstorming-projects"
+ALLOWED_ORIGIN = "https://prakharmartand.github.io"
+# GITHUB_TOKEN is a secret: `npx wrangler secret put GITHUB_TOKEN`

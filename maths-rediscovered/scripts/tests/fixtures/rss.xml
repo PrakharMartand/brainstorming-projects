@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <item>
+    <title><![CDATA[With a Counterexample, Mathematicians Show That It&#8217;s an Unfair World]]></title>
+    <link>https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/</link>
+    <dc:creator><![CDATA[Erica Klarreich]]></dc:creator>
+    <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
+    <category><![CDATA[Mathematics]]></category>
+    <description><![CDATA[<p>A widely studied benchmark of fairness and envy in <em>fair division</em> cannot always be achieved, a counterexample shows.</p>]]></description>
+  </item>
+  <item>
+    <title>How Bees See Colour</title>
+    <link>https://www.quantamagazine.org/bees-20261201/</link>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+    <category>Biology</category>
+    <description>Pollinators and petals.</description>
+  </item>
+</channel>
+</rss>

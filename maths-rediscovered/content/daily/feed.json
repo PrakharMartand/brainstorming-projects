@@ -1,14 +1,244 @@
 {
-  "generatedAt": "2026-12-10T06:20:00.000Z",
+  "generatedAt": "2026-12-14T06:39:02.973Z",
   "sources": [
     {
-      "name": "Editorial seed (verified manually)",
-      "url": "https://github.com/PrakharMartand/brainstorming-projects",
+      "name": "Quanta Magazine",
+      "url": "https://api.quantamagazine.org/feed/",
       "ok": true,
-      "count": 6
+      "count": 1
+    },
+    {
+      "name": "Terence Tao's blog",
+      "url": "https://terrytao.wordpress.com/feed/",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "arXiv",
+      "url": "https://export.arxiv.org/api/query",
+      "ok": true,
+      "count": 150
+    },
+    {
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/api/daily_papers",
+      "ok": true,
+      "count": 8
     }
   ],
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "id": "fd-84fc544efe",
+          "title": "Distributionally Robust Regret in Linear-Quadratic Control",
+          "summary": "We study the finite-horizon linear-quadratic regulator (LQR) problem with known dynamics, fully observed states, and disturbances drawn independently from one unknown law shared across stages. Admissible laws have mean and covariance in a Gelbrich ball around nominal moments. We evaluate a policy by its worst-case ex-ante regret, defined as the supremum over admissible laws of the difference between its expected total cost and that of the optimal causal controller that knows the law.",
+          "url": "https://arxiv.org/abs/2612.17705",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Lukas-Benedikt Fiechtner",
+            "Jose Blanchet"
+          ],
+          "published": "2026-12-10T21:49:25.000Z",
+          "tags": [
+            "optimality",
+            "lemma",
+            "counterexample"
+          ],
+          "domains": [
+            "optimization",
+            "linear-algebra",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 9.8
+        },
+        {
+          "id": "fd-ab14205ec8",
+          "title": "Second-Order Asymptotics of the Maximum Weighted Sum Rate for Discrete Memoryless Multiple-Access Channels",
+          "summary": "We characterize the second-order asymptotics for the weighted sum rate for a broad class of two-user discrete memoryless multiple-access channels. For every fixed average error probability $\\varepsilon\\in(0,1)$, our converse matches the second-order inner bound derived by Scarlett et al. (IEEE Trans. on Inform. Th., 2015) using constant composition codes. The main difficulty in the converse is to exploit the independence of the two users' codewords while controlling the dependence between symbols within each codeword.",
+          "url": "https://arxiv.org/abs/2612.18352",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Recep Can Yavas",
+            "Vincent Y. F. Tan"
+          ],
+          "published": "2026-12-11T11:18:36.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 9.129
+        },
+        {
+          "id": "fd-f5f9c01cba",
+          "title": "Quantitative Particle Approximation of Equilibrium for Density-Dependent Diffusions",
+          "summary": "We study a quantitative particle approximation of the stationary law $π$ of density-dependent diffusions with radial confinement. Our construction uses clipped polynomial approximations based on leave-one-out annular counts. Under suitable assumptions on the coefficients, we bound the Rényi divergence of the $N$-interacting particle law relative to $π^{\\otimes N}$, showing that the contribution of the initial discrepancy decays exponentially in time, while the sampling and reconstruction errors are uniformly bounded in time.",
+          "url": "https://arxiv.org/abs/2612.18962",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Denis Belomestny",
+            "Ekaterina Morozova"
+          ],
+          "published": "2026-12-11T18:26:51.000Z",
+          "tags": [
+            "bounds",
+            "proof",
+            "inequality"
+          ],
+          "domains": [
+            "llm-inference",
+            "information-theory",
+            "games"
+          ],
+          "score": 8.928
+        },
+        {
+          "id": "fd-d9a00d1386",
+          "title": "Best Arm Identification with Biased Contexts",
+          "summary": "We study active mitigation of selection bias in statistical learning. That is sequential maximization over a set $\\mathcal{A}$ of the expectation of a reward function $R(a,X)$ w.r.t. a r.v. $X$ drawn from a target distribution $P_T$ possibly different from the (supposedly dominating) source distribution $P_S$ under which rewards are observed.",
+          "url": "https://arxiv.org/abs/2612.18944",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "James Cheshire",
+            "Stephan Clémençon"
+          ],
+          "published": "2026-12-11T18:11:39.000Z",
+          "tags": [
+            "bounds",
+            "proof",
+            "optimality"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "complexity"
+          ],
+          "score": 8.521
+        },
+        {
+          "id": "fd-b97c1b1044",
+          "title": "CRYSTAL: Cluster-geometry-inspired Spectral Algorithm for Binary Latent Feature Models",
+          "summary": "Binary latent feature models arise in many statistical settings, including educational cognitive diagnosis, recommendation systems, ecology, and overlapping community detection. Each observational unit may simultaneously possess multiple latent features, leading to up to $2^K$ distinct latent profiles given $K$ binary features. This combinatorial structure creates prohibitive computational and statistical challenges, and existing likelihood-based or Bayesian methods struggle with even moderate latent dimensions.",
+          "url": "https://arxiv.org/abs/2612.18930",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Yuqi Gu",
+            "Chengzhu Huang",
+            "Zhiyu Xu"
+          ],
+          "published": "2026-12-11T18:01:37.000Z",
+          "tags": [
+            "provable",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 8.116
+        },
+        {
+          "id": "fd-282e4d5b03",
+          "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+          "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training.",
+          "url": "https://arxiv.org/abs/2612.18631",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Hikari Otsuka",
+            "Daiki Chijiwa",
+            "Daichi Fujiki",
+            "Susumu Takeuchi",
+            "Masato Motomura"
+          ],
+          "published": "2026-12-11T00:00:00.000Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability"
+          ],
+          "score": 5.9
+        },
+        {
+          "id": "fd-384f3dd62a",
+          "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+          "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework.",
+          "url": "https://arxiv.org/abs/2612.18943",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Shengming Yin",
+            "Zhening Liu",
+            "Ningyuan Tang",
+            "Zekai Zhang",
+            "Yanran Zhang",
+            "Chenyang Zhu",
+            "Kun Yan",
+            "Xiao Xu",
+            "Jiahao Li",
+            "Kaiyuan Gao",
+            "Yuxiang Chen",
+            "Jie Zhang"
+          ],
+          "published": "2026-12-11T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "reinforcement-learning"
+          ],
+          "score": 5.1
+        },
+        {
+          "id": "fd-e667c58042",
+          "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+          "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs.",
+          "url": "https://arxiv.org/abs/2612.18324",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Tianle Liang",
+            "Chong Deng",
+            "Yifu Chen",
+            "Shengpeng Ji",
+            "Yijun Chen",
+            "Jingyu Lu",
+            "Qian Chen",
+            "Xiangang Li",
+            "Xiaoda Yang",
+            "Changhao Pan",
+            "Yangzhuo Li",
+            "Fan Zhuo"
+          ],
+          "published": "2026-12-11T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "optimization",
+            "reinforcement-learning"
+          ],
+          "score": 5.1
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [

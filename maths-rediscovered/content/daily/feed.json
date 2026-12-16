@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T06:39:02.973Z",
+  "generatedAt": "2026-12-16T02:26:38.017Z",
   "sources": [
     {
       "name": "Quanta Magazine",
       "url": "https://api.quantamagazine.org/feed/",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "Terence Tao's blog",
       "url": "https://terrytao.wordpress.com/feed/",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "arXiv",
@@ -23,10 +23,223 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 8
+      "count": 20
     }
   ],
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "fd-6585ab1162",
+          "title": "Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees",
+          "summary": "Large language models (LLMs) have become increasingly popular nowadays with a wide range of promising applications. However, a key challenge is that the resource consumption of such models can be high even at the inference stage. This problem becomes especially exacerbated in resource-constrained mobile edge computing systems. In this paper, we propose a novel approach for optimizing LLM inference on edge servers with resource budget constraints.",
+          "url": "https://arxiv.org/abs/2612.23325",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Shiqiang Wang",
+            "Jake B. Perazzone",
+            "Changchang Liu",
+            "Kevin Chan"
+          ],
+          "published": "2026-12-14T21:06:23.000Z",
+          "tags": [
+            "provable",
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "probability"
+          ],
+          "score": 10.185
+        },
+        {
+          "id": "fd-0e788802d1",
+          "title": "The Round Complexity of Exact Sampling with Interval Weights",
+          "summary": "An algorithm knows positive intervals $[L_i, U_i]$ for $n$ weights $w_1,\\dots,w_n$. It must return $m$ independent samples from $w/w(N)$ and acquire every returned item, paying $C(S)$ for distinct items queried. Exactness constrains only the output law on each $w$, leaving cross-input coupling and cross-outcome compensation free. We show how this distributional freedom governs query and round complexity under at most $r$ batches. With unlimited rounds, cached rejection sampling simultaneously minimizes every group touch probability over all exact samplers.",
+          "url": "https://arxiv.org/abs/2612.22215",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Jinyuan Zhang"
+          ],
+          "published": "2026-12-14T13:15:23.000Z",
+          "tags": [
+            "proof",
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "games",
+            "complexity"
+          ],
+          "score": 9.967
+        },
+        {
+          "id": "fd-6ba85a7d65",
+          "title": "Arm Elimination is Optimal for Linear Bandits",
+          "summary": "We study stochastic linear bandits with a known, fixed, and otherwise arbitrary compact action set in $\\mathbb{R}^d$. We show that the textbook algorithm, phased elimination with $G$-optimal exploration, achieves $O(d\\sqrt{T})$ expected regret with no logarithmic factor in $d$ or $T$, matching the minimax lower bound. Log-free regret was previously established for ellipsoidal action sets by Zhang et al. (2025); our result shows that a standard algorithm attains the optimal rate on every compact action set.",
+          "url": "https://arxiv.org/abs/2612.23457",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Kun Wang"
+          ],
+          "published": "2026-12-14T23:41:27.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 9.857
+        },
+        {
+          "id": "fd-bcc2cd4044",
+          "title": "Attaining the limits of quantum hypothesis testing: Optimal errors up to constant factors",
+          "summary": "Quantum Stein's lemma concerns distinguishing two quantum states by making use of many identical copies of them. One constrains the probability of rejecting the first state when it was prepared and minimizes the probability of accepting it when the second was prepared. The negative logarithm of this minimum has a leading term linear in the number of copies and a known square-root correction.",
+          "url": "https://arxiv.org/abs/2612.22836",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Arick Grootveld",
+            "Mark Wilde"
+          ],
+          "published": "2026-12-14T18:12:40.000Z",
+          "tags": [
+            "hypothesis",
+            "optimality",
+            "lemma",
+            "proof"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 9.705
+        },
+        {
+          "id": "fd-a78d25479c",
+          "title": "Last-Iterate Convergence with Optimal Regret from Action Counts Alone",
+          "summary": "Two players can converge almost surely to a mixed equilibrium in their current strategies while guaranteeing $O(\\sqrt T)$ regret against every opposing action sequence, even when each observes only the date and the opponent's cumulative action count. This disproves a conjecture of Muthukumar, Phade and Sahai. For every fixed competitive two-action game, we determine the sharp almost-sure rate of convergence. A pair of jointly designed count tables attains $O(t^{-1/8}\\sqrt{\\log\\log t})$, even with bounded count errors fixed before play.",
+          "url": "https://arxiv.org/abs/2612.22793",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Yilin Cheng",
+            "Jie Sun",
+            "Bichuan Feng"
+          ],
+          "published": "2026-12-14T17:51:37.000Z",
+          "tags": [
+            "optimality",
+            "conjecture",
+            "proof",
+            "counterexample"
+          ],
+          "domains": [
+            "reinforcement-learning",
+            "games",
+            "complexity"
+          ],
+          "score": 9.695
+        },
+        {
+          "id": "fd-fb2eb68f2d",
+          "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+          "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors.",
+          "url": "https://arxiv.org/abs/2612.21728",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "ZhiYuan Feng",
+            "Zhenhua Liu",
+            "Yu Deng",
+            "Jianfeng Xiang",
+            "Sicheng Xu",
+            "Qixiu Li",
+            "Sen Ye",
+            "Chengbo Yuan",
+            "Zelong Lv",
+            "Lin Luo",
+            "Jiaolong Yang",
+            "Baining Guo"
+          ],
+          "published": "2026-12-14T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "probability"
+          ],
+          "score": 6.899
+        },
+        {
+          "id": "fd-4c594982b4",
+          "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+          "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy distillation (OPD) and reinforcement learning (RL).",
+          "url": "https://arxiv.org/abs/2612.20551",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yanfei Zhang",
+            "Xu Lin",
+            "Gengsheng Li",
+            "Guanting Dong",
+            "Size Wu",
+            "Chengpeng Li",
+            "Xiaohui Wu",
+            "Shuwei Sun",
+            "Jiayi Zhang"
+          ],
+          "published": "2026-12-13T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "information-theory",
+            "reinforcement-learning",
+            "complexity"
+          ],
+          "score": 6.3
+        },
+        {
+          "id": "fd-c3a6f5e2e8",
+          "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+          "summary": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization.",
+          "url": "https://arxiv.org/abs/2612.21234",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Shrey Pandit",
+            "Yang Li",
+            "Yiran Zhao",
+            "Jiayu Wang",
+            "Shafiq Joty"
+          ],
+          "published": "2026-12-13T00:00:00.000Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "llm-training",
+            "optimization",
+            "probability"
+          ],
+          "score": 5.9
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [

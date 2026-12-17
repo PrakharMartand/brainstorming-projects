@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:21:17.961Z",
+  "generatedAt": "2026-12-17T13:19:24.610Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -23,10 +23,216 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 29
+      "count": 33
     }
   ],
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "fd-13ee99142e",
+          "title": "Structural Limits of Parallel Search in Continuous Chain-of-Thought",
+          "summary": "We introduce a unified theory of single-vector continuous-thought recurrence in Transformers to resolve an apparent contradiction in the 2025--2026 latent-reasoning literature. Constructive analyses prove that continuous thoughts can execute parallel breadth-first search by superposition and learn it under gradient flow, whereas empirical audits report single-threaded collapse, mixture washout, or width-limited search restricted to models trained from scratch.",
+          "url": "https://arxiv.org/abs/2612.26327",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Dinh Minh Hai",
+            "Pham Tien Kha"
+          ],
+          "published": "2026-12-16T10:40:56.000Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "information-theory",
+            "games"
+          ],
+          "score": 11.46
+        },
+        {
+          "id": "fd-47481e892e",
+          "title": "Iterating semi-discrete JKO steps by stochastic approximation",
+          "summary": "We propose a scheme that iterates semi-discrete Jordan-Kinderlehrer-Otto (JKO) steps by stochastic approximation only, and analyse it for the Fokker-Planck equation, which can be seen as the Wasserstein gradient flow of the relative entropy with respect to the standard Gaussian. Each JKO step is solved through its Kantorovich semi-dual formulation, written as an expectation against the Gaussian equilibrium. When the current iterate is a uniform discrete measure supported on N points, this formulation becomes the minimisation of a smooth convex functional on R^N.",
+          "url": "https://arxiv.org/abs/2612.26235",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Thomas O. Gallou{ë}t",
+            "Quentin Giton",
+            "Ziad Kobeissi"
+          ],
+          "published": "2026-12-16T09:42:40.000Z",
+          "tags": [
+            "bounds",
+            "proof"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory",
+            "games"
+          ],
+          "score": 11.433
+        },
+        {
+          "id": "fd-d6bb16d47b",
+          "title": "Entropy Dissipation and Exponential Convergence for Adaptive Biasing Dynamics",
+          "summary": "We compare two nonlinear Fokker--Planck equations, corresponding to mean-field idealizations of an Adaptive Biasing Potential (ABP) and a partially biased Adaptive Biasing Force (ABF) method, with a common stationary measure. Such adaptive methods are used in computational statistical physics for the enhanced sampling of thermodynamic ensembles. In a minimal setting, under the assumption that conditional and marginal logarithmic Sobolev inequalities hold, we prove long-time exponential decay of a common free energy functional, with explicit lower bounds on the rates.",
+          "url": "https://arxiv.org/abs/2612.26619",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Noé Blassel",
+            "Louis Carillo",
+            "Antonin Coatantiec",
+            "Jean-Baptiste Himbert",
+            "Tony Lelièvre"
+          ],
+          "published": "2026-12-16T14:07:54.000Z",
+          "tags": [
+            "inequality",
+            "proof",
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 11.156
+        },
+        {
+          "id": "fd-8500ea6a22",
+          "title": "Dimension-Dependent Best-Iterate Convergence of Optimistic Multiplicative Weights",
+          "summary": "How does the number of actions affect the best iterate of Optimistic Multiplicative Weights Update (OMWU) in two-player zero-sum matrix games? From repeated uniform initialization with a small fixed step size, Lazarsfeld et al. (2026) proved an $O(\\sqrt{\\log T / T})$ uniform best-iterate duality-gap bound for $2 \\times 2$ games with an interior Nash equilibrium and conjectured that an $\\widetilde{O}(T^{-1/2})$ uniform rate persists in general fixed dimensions. We show that dimension and horizon separate sharply.",
+          "url": "https://arxiv.org/abs/2612.26146",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zhen Zou"
+          ],
+          "published": "2026-12-16T08:40:01.000Z",
+          "tags": [
+            "proof",
+            "bounds",
+            "conjecture",
+            "optimality"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "linear-algebra",
+            "games"
+          ],
+          "score": 11.004
+        },
+        {
+          "id": "fd-ab45ea33b9",
+          "title": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+          "summary": "Recovering a generating dictionary from unlabeled noisy mixtures is a central problem in blind source separation and sparse recovery. However, nearly coincident atoms can make calibration severely ill-conditioned. We therefore study how the minimax recovery rate depends on atom separation and whether it can be attained without knowing the separation. We observe $N$ independent mixtures of a fixed, known number $m$ of Bernoulli--Gaussian sources. The shared activation probability and Gaussian noise covariance are unknown.",
+          "url": "https://arxiv.org/abs/2612.26997",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Guan-Ju Peng"
+          ],
+          "published": "2026-12-16T17:20:18.000Z",
+          "tags": [
+            "bounds",
+            "proof"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "games",
+            "complexity"
+          ],
+          "score": 10.445
+        },
+        {
+          "id": "fd-39f090d56a",
+          "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+          "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it.",
+          "url": "https://arxiv.org/abs/2612.25078",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yasmin Moslem",
+            "John D. Kelleher"
+          ],
+          "published": "2026-12-15T00:00:00.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference"
+          ],
+          "score": 8.197
+        },
+        {
+          "id": "fd-f10bf33b4b",
+          "title": "Implicit Neural Tokenizers",
+          "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization.",
+          "url": "https://arxiv.org/abs/2612.26601",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Benjamin Minixhofer",
+            "Clara Meister",
+            "Omer Goldman",
+            "Anna Korhonen",
+            "Edoardo M. Ponti"
+          ],
+          "published": "2026-12-16T13:53:58.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "information-theory",
+            "reinforcement-learning"
+          ],
+          "score": 6.449
+        },
+        {
+          "id": "fd-95d3ac20fd",
+          "title": "JevAgent: Bringing Decision Models into Agent Systems",
+          "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making.",
+          "url": "https://arxiv.org/abs/2612.26255",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Tao Zhang",
+            "Ziqi Zhang",
+            "Zongyang Ma",
+            "Kang Rong",
+            "Yuxin Yang",
+            "Nian Liu",
+            "Bing Li",
+            "Chunfeng Yuan",
+            "Dongnuan Cai",
+            "Yifan Sun",
+            "Fengyun Rao",
+            "Jing Lyu"
+          ],
+          "published": "2026-12-16T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "reinforcement-learning"
+          ],
+          "score": 6.063
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [

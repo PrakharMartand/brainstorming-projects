@@ -51,7 +51,8 @@ test('classify assigns fields and maths tags', () => {
 test('selectDaily keeps relevant items, drops off-topic and already-seen ones', async () => {
   const raw = [
     ...parseArxiv(await fx('arxiv.xml')),
-    ...parseRss(await fx('rss.xml'), { name: 'Quanta Magazine', kind: 'journalism' }),
+    // Same category filter the Quanta source applies in fetch-daily.mjs.
+    ...parseRss(await fx('rss.xml'), { name: 'Quanta Magazine', kind: 'journalism' }).filter((i) => i.categories.some((c) => /mathematic/i.test(c))),
     ...parseHfDaily(JSON.parse(await fx('hf.json'))),
   ];
   const picked = selectDaily(raw, { now: NOW });
@@ -87,4 +88,20 @@ test('mergeFeed replaces today, sorts newest first and keeps 7 days', () => {
   assert.equal(out.days.length, 7);
   assert.equal(out.days[0].date, '2026-12-10');
   assert.equal(out.generatedAt, NOW.toISOString());
+});
+
+test('selectDaily keeps curated sources without a field match and drops non-mathematical papers', () => {
+  const base = { authors: [], published: NOW.toISOString(), categories: [] };
+  const picked = selectDaily(
+    [
+      { ...base, title: 'A pleasant identity for the Bernoulli numbers', summary: 'Some remarks.', url: 'https://terrytao.wordpress.com/x', source: "Terence Tao's blog", sourceKind: 'research-blog' },
+      { ...base, title: 'An Open Image Generation Foundation Model', summary: 'We train a large language model for images with reinforcement learning.', url: 'https://arxiv.org/abs/2612.1', source: 'Hugging Face Daily Papers', sourceKind: 'paper-digest' },
+      { ...base, title: 'Regret bounds for language model routing', summary: 'We prove a theorem on bandit regret.', url: 'https://arxiv.org/abs/2612.2', source: 'Hugging Face Daily Papers', sourceKind: 'paper-digest' },
+    ],
+    { now: NOW },
+  );
+  const titles = picked.map((p) => p.title);
+  assert.ok(titles.includes('A pleasant identity for the Bernoulli numbers'));
+  assert.ok(titles.includes('Regret bounds for language model routing'));
+  assert.ok(!titles.includes('An Open Image Generation Foundation Model'));
 });

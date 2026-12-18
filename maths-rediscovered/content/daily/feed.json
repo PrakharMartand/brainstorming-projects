@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:19:24.610Z",
+  "generatedAt": "2026-12-18T12:56:10.237Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -11,7 +11,7 @@
       "name": "Terence Tao's blog",
       "url": "https://terrytao.wordpress.com/feed/",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "arXiv",
@@ -23,10 +23,229 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 33
+      "count": 37
     }
   ],
   "days": [
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "id": "fd-b8048e464a",
+          "title": "Near-optimal PAC Learning for Low-rank MDPs",
+          "summary": "Low-rank Markov decision processes (MDPs) provide a general framework for reinforcement learning in large or continuous state spaces with unknown representations. However, whether near-optimal sample complexity can be achieved using only a maximum-likelihood estimation (MLE) oracle and polynomial additional computation remains unclear. In this work, we resolve this question for probably approximately correct (PAC) learning with known per-step rewards in $[0,1]$. We propose an uncertainty marking algorithm for both time-homogeneous and time-inhomogeneous MDPs.",
+          "url": "https://arxiv.org/abs/2612.28975",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Ruiquan Huang",
+            "Jiawen Cheng"
+          ],
+          "published": "2026-12-17T15:49:42.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "linear-algebra",
+            "reinforcement-learning",
+            "complexity"
+          ],
+          "score": 12.414
+        },
+        {
+          "id": "fd-afa5362d68",
+          "title": "Approximating the Values of Concurrent Stochastic Games in Polynomial Time",
+          "summary": "We study the value-approximation problem for two-player zero-sum concurrent stochastic games with a number of objectives, including mean payoff and parity. The game has finitely many states. In each round, the players choose their actions simultaneously and independently. The current state and the two actions determine the distribution of the next state. The value at a state is the supremum of the expected payoffs that the first player can guarantee from that state against all strategies of the second player.",
+          "url": "https://arxiv.org/abs/2612.28612",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Ali Asadi",
+            "Krishnendu Chatterjee",
+            "Rasmus Ibsen-Jensen",
+            "Patrick Totzke"
+          ],
+          "published": "2026-12-17T13:09:14.000Z",
+          "tags": [
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "games",
+            "complexity"
+          ],
+          "score": 11.139
+        },
+        {
+          "id": "fd-bb25ba417c",
+          "title": "Structure and Complexity of Optimal Locally Private Channels for M-ary Hypothesis Testing",
+          "summary": "Under local differential privacy, each person randomizes their data before sharing it, so no report reveals much about them. We ask how to choose the randomizing rule, called a channel, when one report must tell an analyst which of several hypotheses holds and the utility is an $f$-divergence of the report's distributions, such as the probability of a correct guess or the mutual information. For two hypotheses, the best channel is known to rank the data values by their likelihood ratio and report a randomized label for a block of the ranking.",
+          "url": "https://arxiv.org/abs/2612.28090",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Nikhil Ravi"
+          ],
+          "published": "2026-12-17T07:29:41.000Z",
+          "tags": [
+            "optimality",
+            "hypothesis",
+            "bounds"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 10.982
+        },
+        {
+          "id": "fd-6c871a5979",
+          "title": "The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL",
+          "summary": "In reinforcement learning with verifiable rewards, a pool of training tasks is often judged by the statistics of its correctness outcomes. We show that the success rate, the reward variance, and the fraction of sampled groups with mixed outcomes do not determine how fast policy gradient learns. In a selector model, a task of order $h$ consists of $h$ primitives, each requiring a choice among $d$ candidates; it succeeds with certainty when all choices are correct and otherwise succeeds by chance with a fixed probability.",
+          "url": "https://arxiv.org/abs/2612.28033",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Guhan Chen",
+            "Zixiong Yu",
+            "Bohan Li",
+            "Hejin Wang",
+            "Songtao Tian",
+            "Yexin Xie",
+            "Peng Yuan",
+            "Xiaojun Meng"
+          ],
+          "published": "2026-12-17T06:47:15.000Z",
+          "tags": [
+            "proof",
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 10.563
+        },
+        {
+          "id": "fd-02c8cce8e7",
+          "title": "Rényi entropy increments of weighted log-concave sums and differences",
+          "summary": "We study Rényi entropy increments of weighted sums and differences of independent log-concave random vectors. For weighted sums of independent copies, we establish a functional-to-geometric transfer principle that reduces optimal entropy-increment bounds to convolution inequalities for convex bodies. This principle yields improved dimension-linear bounds for both min-entropy and Shannon entropy. In particular, we relate weighted min-entropy increments to a weighted Kövner--Besicovitch measure of symmetry and obtain an exponential improvement in the upper bound for Hadwiger's covering problem.",
+          "url": "https://arxiv.org/abs/2612.29233",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zhen Fu",
+            "Jiange Li"
+          ],
+          "published": "2026-12-17T17:41:33.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "inequality",
+            "proof"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 10.065
+        },
+        {
+          "id": "fd-5ab13dedff",
+          "title": "Joint Discrete Diffusion",
+          "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling.",
+          "url": "https://arxiv.org/abs/2612.29437",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Andreas Bjerregaard",
+            "Ole Winther"
+          ],
+          "published": "2026-12-17T18:59:35.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 9.002
+        },
+        {
+          "id": "fd-55459963f8",
+          "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+          "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch).",
+          "url": "https://arxiv.org/abs/2612.27713",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Jian Hu",
+            "Yifan Zhang",
+            "Binfeng Xu",
+            "Hao Zhang",
+            "Linglin Jing",
+            "Shaokun Zhang",
+            "Yunheng Zou",
+            "Huiying Li",
+            "Jan Kautz",
+            "Yi Dong"
+          ],
+          "published": "2026-12-17T01:09:35.000Z",
+          "tags": [
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "reinforcement-learning"
+          ],
+          "score": 8.906
+        },
+        {
+          "id": "fd-2d98e433a0",
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+          "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown.",
+          "url": "https://arxiv.org/abs/2612.29327",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Sambal Shikhar",
+            "Lee Ming Xiang",
+            "Zhaksylyk Kabashev",
+            "Jean Lahoud",
+            "Sandesh Bharadwaj",
+            "Sunil Kumar Sahu",
+            "Onkar Pandit",
+            "Martin Takáč",
+            "Rao Muhammad Anwer",
+            "Federico Castanedo",
+            "Hisham Cholakkal"
+          ],
+          "published": "2026-12-17T18:27:25.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization"
+          ],
+          "score": 6.587
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "items": [

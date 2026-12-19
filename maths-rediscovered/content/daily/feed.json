@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:56:10.237Z",
+  "generatedAt": "2026-12-19T12:24:30.650Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -23,10 +23,214 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 37
+      "count": 38
     }
   ],
   "days": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "fd-1fcc921c8d",
+          "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
+          "summary": "Online prediction with expert advice is a fundamental problem in sequential decision making and machine learning. Over $T$ rounds with $N$ experts, standard algorithms such as multiplicative weights achieve the optimal regret $O(\\sqrt{T\\log N})$ relative to the best expert in hindsight. We ask: how many distinct experts must a learner use to achieve near-optimal regret? The learner observes the performance of all experts but may follow only those it has subscribed to, switching freely among them.",
+          "url": "https://arxiv.org/abs/2612.28113",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Hilal Asi",
+            "Vitaly Feldman",
+            "Satyen Kale",
+            "Tomer Koren",
+            "Mihir Singhal",
+            "Kunal Talwar"
+          ],
+          "published": "2026-12-17T07:47:07.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "reinforcement-learning"
+          ],
+          "score": 9.138
+        },
+        {
+          "id": "fd-3341337c39",
+          "title": "FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms",
+          "summary": "The Muon optimizer, which updates matrix parameters via orthogonalized gradient momentum, has recently surpassed the popular AdamW optimizer in pre-training large matrix-valued models. Meanwhile, its federated variants have been developed to solve distributed large models. However, these existing federated Muon algorithms still suffer from high state memory and high communication complexity in training large models. In the paper, thus, we propose a memory-efficient and communication-efficient federated Muon algorithms (FedLiMuon) algorithm for training large models.",
+          "url": "https://arxiv.org/abs/2612.28684",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zijun Ye",
+            "Feihu Huang"
+          ],
+          "published": "2026-12-17T13:40:16.000Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "llm-training",
+            "optimization",
+            "information-theory",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 8.502
+        },
+        {
+          "id": "fd-e5b80836fa",
+          "title": "Beyond Maximum Entropy in Stationary Online Matching",
+          "summary": "A stationary online matching algorithm produces the same distribution over matchings in every arrival order. Edges are active independently, with activation probabilities summing to at most one at each vertex. We give the first known stationary algorithm for general graphs that accepts each edge with probability at least 0.3718 given that it is active. On bipartite graphs, maximizing entropy with edge marginals proportional to activation probabilities is optimal. We prove the conjecture of Aminian, Niazadeh, and Nuti that this method guarantees $(\\sqrt{3}-1)/2\\approx0.3660$ on general graphs.",
+          "url": "https://arxiv.org/abs/2612.28287",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Hao Ru",
+            "Haofan Cao",
+            "Dikai Zhang",
+            "Qiancheng Zhao"
+          ],
+          "published": "2026-12-17T09:51:47.000Z",
+          "tags": [
+            "optimality",
+            "proof",
+            "conjecture",
+            "bounds"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "complexity"
+          ],
+          "score": 8.396
+        },
+        {
+          "id": "fd-73866c4118",
+          "title": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
+          "summary": "After $n$ trials on a new task, should we try again or take a fallback with known success probability $p$? Each task has a success rate drawn independently from an unknown population and produces conditionally independent Bernoulli trials at that rate. The law of $n+1$ outcomes identifies the optimal decision after $n$ trials, yet efficient learning can require order $n$ extra trials per task. Splitting length-$n$ records achieves regret $\\varepsilon=a/\\sqrt n$ relative to the population oracle at cost $O_a(\\varepsilon^{-2})$ for every fixed $a>0$.",
+          "url": "https://arxiv.org/abs/2612.27957",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zehao Lin",
+            "Erenkai Zhu",
+            "Xixuan Hao",
+            "Chenxu Du",
+            "Qishuai Wen",
+            "Yihang Sun",
+            "Linyun Liu",
+            "Tianxiao Xu",
+            "Chunyu Li",
+            "Helan Hu",
+            "Juncheng Zhang",
+            "Zhenkai Ding"
+          ],
+          "published": "2026-12-17T05:40:41.000Z",
+          "tags": [
+            "optimality"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "games",
+            "complexity"
+          ],
+          "score": 8.28
+        },
+        {
+          "id": "fd-4ea0b341fb",
+          "title": "Optimal Transport, Signaling Structure and Global Bounds for Witsenhausen's Counterexample",
+          "summary": "In Witsenhausen's counterexample, one controller (the sender) moves the state and the other (the receiver) estimates it from a noisy observation. The receiver's estimation problem depends only on the distribution of the state after the sender acts. While optimal transport determines the minimum control cost for any prescribed distribution, choosing the distribution itself is more difficult because even a small change can alter the receiver's best estimate at every observation. To study such changes, we develop a variational framework based on a calculus for Gaussian mixtures.",
+          "url": "https://arxiv.org/abs/2612.29310",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Thanin Quartz",
+            "Ivan O. Shevchenko",
+            "Hans De Sterck",
+            "Jun Liu"
+          ],
+          "published": "2026-12-17T18:17:18.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "counterexample"
+          ],
+          "domains": [
+            "probability",
+            "reinforcement-learning"
+          ],
+          "score": 8.23
+        },
+        {
+          "id": "fd-085eabf18c",
+          "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+          "summary": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry.",
+          "url": "https://arxiv.org/abs/2612.28819",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Ziwen Zhao",
+            "Haowei He",
+            "Shuangyong Song",
+            "Menglin Yang"
+          ],
+          "published": "2026-12-17T14:41:16.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "linear-algebra"
+          ],
+          "score": 5.83
+        },
+        {
+          "id": "fd-12c3e342d4",
+          "title": "AMoMo: The Future as a Query for World Motion Models",
+          "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D.",
+          "url": "https://arxiv.org/abs/2612.29449",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Xiaoqian Liang",
+            "Hongyuan Chen",
+            "Yongshan Zhu",
+            "Binbin Huang",
+            "Anpei Chen"
+          ],
+          "published": "2026-12-17T18:59:59.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference"
+          ],
+          "score": 4.75
+        },
+        {
+          "id": "fd-481aecac4f",
+          "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+          "summary": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions.",
+          "url": "https://arxiv.org/abs/2612.29300",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Adilet Metinov"
+          ],
+          "published": "2026-12-17T18:13:16.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "probability"
+          ],
+          "score": 4.728
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "items": [

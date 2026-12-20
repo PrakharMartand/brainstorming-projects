@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:24:30.650Z",
+  "generatedAt": "2026-12-20T12:30:52.482Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -23,10 +23,197 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 38
+      "count": 35
     }
   ],
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "fd-35c1831109",
+          "title": "Finite-horizon win probabilities in Litt's game",
+          "summary": "Two players count overlapping occurrences of their respective words in the same random string. The words have equal length and the letters are independent and uniform on a finite alphabet. We prove that the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit $n_0$ onwards, and that the two are equally likely to win before it. At length $n_0$ the winning counts differ by exactly one string. For unequal autocorrelations each player's chance of a strict win stays below one half.",
+          "url": "https://arxiv.org/abs/2612.29309",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Vaios Laschos"
+          ],
+          "published": "2026-12-17T18:16:52.000Z",
+          "tags": [
+            "proof",
+            "conjecture",
+            "bounds",
+            "theorem"
+          ],
+          "domains": [
+            "optimization",
+            "probability"
+          ],
+          "score": 7.56
+        },
+        {
+          "id": "fd-2bd2c405dc",
+          "title": "Classical capacity of quantum channels: Optimal signals and regularization",
+          "summary": "The classical capacity of a quantum channel may exceed its one-use Holevo information because the sender can entangle inputs across channel uses. We study what the states in a one-use optimal ensemble can reveal about this increase. If the average input is full rank, we bound the increase using the difference between entanglement of formation and entanglement cost of its Stinespring output. The bound depends on the smallest input eigenvalue. Examples in fixed dimensions show that the state defect alone does not control the channel gain.",
+          "url": "https://arxiv.org/abs/2612.29236",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Siddhartha Das"
+          ],
+          "published": "2026-12-17T17:42:53.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "linear-algebra"
+          ],
+          "score": 7.544
+        },
+        {
+          "id": "fd-4292fbd9ec",
+          "title": "Narrowing the Fourth-Order Gap for the Gaussian Channel under a Maximal-Power Constraint",
+          "summary": "For the real AWGN channel under a maximal-power constraint, the best known bounds on $\\log M^*_{\\max}(n,\\varepsilon,P)$ agree up to the fourth-order term $S(P)\\,Q^{-1}(\\varepsilon)^2$ but leave a gap of $1+κ(P)$ nats in the constant term, where $κ(P)=\\frac12\\log(1+\\frac P2)-\\frac{P}{2(2+P)}$. The two parts of the gap have different origins. The single nat is an achievability loss caused by the union bound in random spherical coding.",
+          "url": "https://arxiv.org/abs/2612.29212",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Giorgio Taricco"
+          ],
+          "published": "2026-12-17T17:30:54.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability"
+          ],
+          "score": 7.539
+        },
+        {
+          "id": "fd-b134fceb1e",
+          "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+          "summary": "The performance of retrospective motion-correction methods is known to be determined by the availability of raw ($k$-space) acquisition data and prior information, yet a formal bound on reconstruction quality remains unexplored. We present a Fisher information bound following the Bayesian Cramér-Rao (van Trees) inequality, evaluated with measured or estimated coil sensitivities, noise level, and motion trajectory. Using Fisher information matrices, we formalize a lower bound on the minimum expected mean-squared error attainable given the signal model, acquisition, and prior distribution.",
+          "url": "https://arxiv.org/abs/2612.29145",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Alexandra G. Roberts",
+            "Tonmoy Hossain",
+            "Mark Olchanyi",
+            "Juan Eugenio Iglesias"
+          ],
+          "published": "2026-12-17T17:02:39.000Z",
+          "tags": [
+            "bounds",
+            "inequality"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 7.526
+        },
+        {
+          "id": "fd-3b261e4b9a",
+          "title": "Multiscale Metric Optimal Transport (MuMOT): scalable computation with certified cost accuracy for intrinsically low-dimensional distributions",
+          "summary": "We study unregularized optimal transport between discrete measures on metric spaces, with particular attention to point clouds concentrated near low-dimensional sets. We introduce Multiscale Metric Optimal Transport (MuMOT), which uses transport plans and dual potentials on successive partitions to select pairs of cells and certify the cost of a feasible plan on the original atoms.",
+          "url": "https://arxiv.org/abs/2612.28994",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Mauro Maggioni"
+          ],
+          "published": "2026-12-17T15:55:35.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "information-theory"
+          ],
+          "score": 7.495
+        },
+        {
+          "id": "fd-9a3a7634c6",
+          "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+          "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference.",
+          "url": "https://arxiv.org/abs/2612.29160",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Zhixuan Liu",
+            "Ziyue Xu",
+            "Yixing Zhang",
+            "Zhuoyu Wu",
+            "Yufan Deng",
+            "Ruiyang Si",
+            "Kewei Zhang",
+            "Zhen Dong",
+            "Yuqi Su",
+            "Daquan Zhou"
+          ],
+          "published": "2026-12-17T17:08:15.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "optimization"
+          ],
+          "score": 4.028
+        },
+        {
+          "id": "fd-695c5ed774",
+          "title": "PEAR-Go: Learning to Use Robots Efficiently",
+          "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs.",
+          "url": "https://arxiv.org/abs/2612.29072",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Zigeng Chen",
+            "Zhenxiong Tan",
+            "Ruonan Yu",
+            "Xinchao Wang"
+          ],
+          "published": "2026-12-17T16:26:37.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "reinforcement-learning"
+          ],
+          "score": 4.009
+        },
+        {
+          "id": "fd-500fe4f72a",
+          "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+          "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations.",
+          "url": "https://arxiv.org/abs/2612.29037",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yuanhao Guo",
+            "Junhao Tan",
+            "Hejun Zhang",
+            "Boxuan Dong",
+            "Bin Xiao",
+            "Junyi Hu",
+            "Zhenxiong Tan",
+            "Weihao Yu"
+          ],
+          "published": "2026-12-17T16:11:43.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference"
+          ],
+          "score": 4.002
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "items": [

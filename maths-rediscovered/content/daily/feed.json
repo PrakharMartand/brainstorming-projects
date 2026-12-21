@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:30:52.482Z",
+  "generatedAt": "2026-12-21T15:38:52.854Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -11,7 +11,7 @@
       "name": "Terence Tao's blog",
       "url": "https://terrytao.wordpress.com/feed/",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "arXiv",
@@ -23,10 +23,200 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 35
+      "count": 19
     }
   ],
   "days": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "fd-d156b1a31a",
+          "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
+          "summary": "Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information. Standard methods rank options by average reward, but finance, medicine, and safety-critical control care about lower-tail performance, average performance in the worst $α$ fraction of cases, formalized by the conditional value-at-risk. Quantum algorithms accelerate average-reward bandits, and risk-sensitive bandit theory is well developed classically, but the intersection has been empty.",
+          "url": "https://arxiv.org/abs/2612.30689",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Vidur Jannapureddy",
+            "Huan-Hsin Tseng"
+          ],
+          "published": "2026-12-18T13:11:17.000Z",
+          "tags": [
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "finance",
+            "complexity"
+          ],
+          "score": 11
+        },
+        {
+          "id": "fd-033a05d026",
+          "title": "A Stochastic Approximation Method with Gradient Reuse and Optimal Convergence Rates",
+          "summary": "We introduce a stochastic gradient method that attains a minimax-optimal rate in terms of stochastic gradient evaluations, using only a single new evaluation per iteration. CARGO (Corrected Aggregation of Reused Gradient Observations) exploits regularity of stochastic gradients by reusing previously computed sample information through a nearest-neighbor surrogate model with a correction at one fresh sample, yielding a conditionally unbiased estimator.",
+          "url": "https://arxiv.org/abs/2612.30759",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Caroline Geiersbach",
+            "Lukas Pflug",
+            "Andrian Uihlein"
+          ],
+          "published": "2026-12-18T13:37:57.000Z",
+          "tags": [
+            "optimality",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "games"
+          ],
+          "score": 9.8
+        },
+        {
+          "id": "fd-8007bf093b",
+          "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+          "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model.",
+          "url": "https://arxiv.org/abs/2612.30107",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Tenghan Zhong"
+          ],
+          "published": "2026-12-18T06:02:24.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "games",
+            "finance"
+          ],
+          "score": 9.8
+        },
+        {
+          "id": "fd-6a7b06740a",
+          "title": "Ridge regularization for spherical functional autoregressions",
+          "summary": "We study ridge-regularized estimation for spherical functional autoregressive (SPHAR) models with Gaussian isotropic innovations within each harmonic degree; independence across degrees is required only for the joint results (functional central limit theorems and lower bound). Exploiting the harmonic diagonalization induced by isotropy, we introduce an estimator with degree-dependent penalty and establish, via Stein--Malliavin calculus, quantitative Gaussian approximations in Wasserstein distance for the normalized ridge score and, under explicit remainder and bias conditions, asymptotic…",
+          "url": "https://arxiv.org/abs/2612.30812",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Claudio Durastanti",
+            "Anna Vidotto"
+          ],
+          "published": "2026-12-18T14:03:33.000Z",
+          "tags": [
+            "theorem",
+            "bounds",
+            "proof",
+            "optimality"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "games"
+          ],
+          "score": 8.6
+        },
+        {
+          "id": "fd-02201d2fe9",
+          "title": "General Arithmetic Circuit Lower Bounds for the Nisan-Wigderson Polynomial",
+          "summary": "Let $q$ be a prime power and $d$ an even integer with $2\\le d\\le q$. The Nisan-Wigderson polynomial in $dq$ variables encodes the evaluations of all univariate polynomials of degree less than $d/2$ at $d$ distinct points of $\\mathbb{F}_q$. Over every field, we prove a lower bound of $q^{(α-o(1))\\sqrt{d}}$ gates for general fan-in-two arithmetic circuits when $d\\to\\infty$ and $d\\sqrt{\\log d}=o(\\log q)$, where $α=(\\sqrt{2}/3)(1-\\sqrt{π/2-1})$. Affine inputs are free.",
+          "url": "https://arxiv.org/abs/2612.29936",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zetong Zhu",
+            "Jiankang Ren"
+          ],
+          "published": "2026-12-18T03:05:13.000Z",
+          "tags": [
+            "bounds",
+            "proof",
+            "theorem"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 8.6
+        },
+        {
+          "id": "fd-2c4ecd41af",
+          "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+          "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework.",
+          "url": "https://arxiv.org/abs/2612.30317",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Jinyu Tian"
+          ],
+          "published": "2026-12-18T00:00:00.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "probability"
+          ],
+          "score": 5.5
+        },
+        {
+          "id": "fd-ccf5603f53",
+          "title": "AI and the Infinite Beach of Mathematics",
+          "summary": "[This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that OpenAI had possibly cracked the Navier–Stokes $1,000,000 prize problem, I remembered the cold morning in the San Juan […]",
+          "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+          "source": "Terence Tao's blog",
+          "sourceKind": "research-blog",
+          "authors": [
+            "Terence Tao"
+          ],
+          "published": "2026-12-21T04:19:09.000Z",
+          "tags": [],
+          "domains": [
+            "optimization"
+          ],
+          "score": 5.385
+        },
+        {
+          "id": "fd-87fb6a10da",
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment.",
+          "url": "https://arxiv.org/abs/2612.31328",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Ethan Mendes",
+            "Syrine Belakaria",
+            "Alan Ritter",
+            "Jennifer Neville",
+            "Jihoon Tack"
+          ],
+          "published": "2026-12-18T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "probability",
+            "reinforcement-learning"
+          ],
+          "score": 5.1
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "items": [
@@ -1262,128 +1452,6 @@
             "reinforcement-learning"
           ],
           "score": 5.1
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "items": [
-        {
-          "id": "fd-39ca54296e",
-          "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-          "summary": "AI-assisted proofs construct a unique Yang–Mills field over short distances — partial progress on one of the Millennium Prize Problems. One of the proofs has grown to 1,400 pages; whether the field is unique over long distances remains open, and experts expect that understanding the details will take months.",
-          "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-          "source": "Quanta Magazine",
-          "sourceKind": "journalism",
-          "authors": [],
-          "published": "2026-12-09T15:00:00Z",
-          "tags": [
-            "millennium-problem",
-            "proof"
-          ],
-          "domains": [
-            "complexity"
-          ],
-          "score": 7.774
-        },
-        {
-          "id": "fd-51933b3b31",
-          "title": "On the convergence of proximal algorithms for weakly-convex min-max optimization",
-          "summary": "Gives a simplified proof of convergence for alternating gradient descent–ascent on weakly-convex min-max problems, and allows a wider range of admissible step sizes — the optimisation setting behind adversarial training and GAN-style objectives.",
-          "url": "https://link.springer.com/article/10.1007/s10589-026-00865-2",
-          "source": "Computational Optimization and Applications",
-          "sourceKind": "journal",
-          "authors": [],
-          "published": "2026-12-06T00:00:00Z",
-          "tags": [
-            "proof"
-          ],
-          "domains": [
-            "optimization",
-            "games"
-          ],
-          "score": 5
-        },
-        {
-          "id": "fd-43eb161760",
-          "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-          "summary": "A widely studied benchmark of fairness and envy in fair division cannot always be achieved, a counterexample shows. Follow-up work used SAT-solver methods to find a simpler counterexample.",
-          "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-          "source": "Quanta Magazine",
-          "sourceKind": "journalism",
-          "authors": [
-            "Erica Klarreich"
-          ],
-          "published": "2026-12-02T15:00:00Z",
-          "tags": [
-            "counterexample"
-          ],
-          "domains": [
-            "games"
-          ],
-          "score": 6.6
-        },
-        {
-          "id": "fd-69201cb64f",
-          "title": "Using Anthropic AI, mathematician claims to have solved Riemann hypothesis",
-          "summary": "A mathematician announced a claimed proof of the Riemann hypothesis developed with the help of an AI model, a claim that has left mathematicians weighing what it means to be outperformed by AI on the most famous open problem in the field.",
-          "url": "https://www.washingtonpost.com/technology/2026/11/20/using-anthropic-ai-mathematician-claims-have-solved-riemann-hypothesis/",
-          "source": "The Washington Post",
-          "sourceKind": "news",
-          "authors": [],
-          "published": "2026-11-20T12:00:00Z",
-          "tags": [
-            "riemann",
-            "hypothesis",
-            "proof"
-          ],
-          "domains": [
-            "complexity"
-          ],
-          "score": 6
-        },
-        {
-          "id": "fd-64eebc7044",
-          "title": "AI has its own style in mathematical proving",
-          "summary": "AI-generated proofs are more similar to one another than to human proofs (mean pairwise Jaccard similarity ≈0.68 among AI runs versus ≈0.37 between AI and human proofs). About 40% of AI citations point to foundational elements — definitions, common notions and postulates — compared with 13% in human proofs: a “building from the ground up” style that is robust to prompting.",
-          "url": "https://arxiv.org/abs/2611.16527",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Xiaokai Li",
-            "Ziyu Zhou",
-            "Qibin Cheng",
-            "Yangcheng Wu",
-            "An Zeng",
-            "Ying Fan"
-          ],
-          "published": "2026-11-12T00:00:00Z",
-          "tags": [
-            "proof"
-          ],
-          "domains": [
-            "complexity"
-          ],
-          "score": 5
-        },
-        {
-          "id": "fd-6d39fa1244",
-          "title": "When Proofs Are Abundant, What Is a Paper For? Intension and Scientific Chains of Thought in the Age of AI Mathematics",
-          "summary": "Argues that a research paper is more than a verified result: it declares why a problem was chosen and how a proof decomposes into weak and strong links. Examines five roles AI can play in research and concludes that, when proofs become abundant, the scarce resource is a community’s shared understanding of why a result matters.",
-          "url": "https://arxiv.org/abs/2611.12943",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Charles-Albert Lehalle"
-          ],
-          "published": "2026-11-04T00:00:00Z",
-          "tags": [
-            "proof"
-          ],
-          "domains": [
-            "complexity"
-          ],
-          "score": 3.4
         }
       ]
     }

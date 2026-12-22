@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21T15:38:52.854Z",
+  "generatedAt": "2026-12-22T14:14:30.321Z",
   "sources": [
     {
       "name": "Quanta Magazine",
       "url": "https://api.quantamagazine.org/feed/",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Terence Tao's blog",
       "url": "https://terrytao.wordpress.com/feed/",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "arXiv",
@@ -23,10 +23,214 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 19
+      "count": 29
     }
   ],
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "fd-1cd42bb6c4",
+          "title": "Demand-Private Coded Caching in the Large-Cache Regime",
+          "summary": "How much cache memory is needed to attain the single-user cut-set bound when each user's demand must remain private from every other user? We study a server holding N independent files and serving K non-colluding users, each with normalized cache size M. For N,K >= 3, we show that the optimal delivery rate equals 1-M/N if and only if M >= N[1+(K-1)(N-1)]/[1+K(N-1)]. We also determine the adjacent linear segment of the optimal memory-rate tradeoff below this threshold, thereby characterizing the exact rate over two consecutive segments for general N,K >= 3.",
+          "url": "https://arxiv.org/abs/2612.34606",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Yangbo Xu",
+            "Daming Cao",
+            "Xiaoyi Chen",
+            "Yinfei Xu"
+          ],
+          "published": "2026-12-21T11:54:57.000Z",
+          "tags": [
+            "bounds",
+            "optimality",
+            "inequality"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 11.069
+        },
+        {
+          "id": "fd-60cb39c330",
+          "title": "Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits",
+          "summary": "We study stochastic matroid semi-bandits with Bernoulli rewards, where the learner accesses a loopless matroid only through an independence oracle. We show that a learner can attain the optimal logarithmic regret coefficient of the known-matroid problem with only finitely many queries in expectation over an infinite horizon. Our algorithm, ECR-KL, stores a basis and assigns each outside arm an exchange partner, a basis arm that it can replace. Each basis arm and the outside arms assigned to it form a group, and choosing one arm per group always gives a basis.",
+          "url": "https://arxiv.org/abs/2612.34328",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Nam Nguyen",
+            "Tuan Dam"
+          ],
+          "published": "2026-12-21T08:59:12.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "complexity"
+          ],
+          "score": 10.987
+        },
+        {
+          "id": "fd-284dc594ea",
+          "title": "Query-Length Optimization for Optimal Prefix Codes in Random Access Storage",
+          "summary": "Huffman coding minimizes expected codeword length, but this classical criterion does not generally determine a unique prefix code. Codes that are equivalent in compression efficiency can have different prefix-tree structures and, consequently, different costs for identifying codeword boundaries. In random access, once the decoder is positioned at the beginning of an intervening variable-length codeword, skipping it requires only its length rather than full symbol recovery, and the length can sometimes be determined from a prefix shorter than the complete codeword.",
+          "url": "https://arxiv.org/abs/2612.35128",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Teng Lu",
+            "Xuan He",
+            "Sian-Jheng Lin",
+            "Xiaohu Tang",
+            "Xiao Ma"
+          ],
+          "published": "2026-12-21T16:24:50.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory",
+            "complexity"
+          ],
+          "score": 10.394
+        },
+        {
+          "id": "fd-ebe4d50943",
+          "title": "A Brascamp--Lieb inequality for the Gaussian relative entropy power",
+          "summary": "We introduce and develop a general framework for inequalities involving Gaussian relative entropy power. Our approach draws on three recent works. The first is the Gaussian relative entropy power inequality of Aishwarya and Li, whose motivation came from the Gaussian Brunn--Minkowski inequality. The second is the general framework of Aras and Courtade for inequalities involving Shannon entropy power. The third is the work of Milman, Nakamura and Tsuji on the forward--reverse Brascamp--Lieb inequality with Gaussian weights and its application to convex geometry.",
+          "url": "https://arxiv.org/abs/2612.35500",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Bader Ammari",
+            "Shohei Nakamura",
+            "Hiroshi Tsuji"
+          ],
+          "published": "2026-12-21T18:56:07.000Z",
+          "tags": [
+            "inequality",
+            "theorem"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 10.064
+        },
+        {
+          "id": "fd-4a87fc0861",
+          "title": "Inner product is hard for randomized PP protocols",
+          "summary": "We prove that randomized PP protocols for inner product modulo two on $n$ bits per party have cost $Ω(n^{1/4})$ at error $1/3$. Consequently $\\mathsf{BP}\\cdot\\mathsf{PP}^{\\mathrm{cc}}\\subsetneq\\mathsf{PP}\\cdot\\mathsf{PP}^{\\mathrm{cc}}$. If an integer matrix without zero entries agrees in sign with the Walsh-Hadamard matrix on at least two thirds of the entries, its real rank $r$ and largest absolute entry $U$ satisfy $\\log(2+r)\\log(2+U)=Ω(\\sqrt n)$.",
+          "url": "https://arxiv.org/abs/2612.35214",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Henning Wunderlich"
+          ],
+          "published": "2026-12-21T16:59:01.000Z",
+          "tags": [
+            "proof",
+            "theorem",
+            "counterexample",
+            "conjecture"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 10.009
+        },
+        {
+          "id": "fd-0c31ac9173",
+          "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+          "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement.",
+          "url": "https://arxiv.org/abs/2612.32252",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Lai Wei",
+            "Xiangyu Zou",
+            "Linghe Kong",
+            "Weiran Huang"
+          ],
+          "published": "2026-12-19T00:00:00.000Z",
+          "tags": [
+            "riemann",
+            "hypothesis",
+            "proof",
+            "theorem"
+          ],
+          "domains": [
+            "llm-training"
+          ],
+          "score": 6.7
+        },
+        {
+          "id": "fd-4df1b73fa6",
+          "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+          "summary": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features.",
+          "url": "https://arxiv.org/abs/2612.34300",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Mingming Ha",
+            "Jianxi Feng",
+            "Linxun Chen",
+            "Lei Liang",
+            "Guanchen Wang",
+            "Zhaojie Liu",
+            "BaoLin Ye",
+            "Xiao Liang",
+            "Yanan Niu",
+            "Han Li",
+            "Wenwu Ou"
+          ],
+          "published": "2026-12-21T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "linear-algebra"
+          ],
+          "score": 6.038
+        },
+        {
+          "id": "fd-bf6b86a84e",
+          "title": "Ichnia: From General to Medical Deep Research",
+          "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research.",
+          "url": "https://arxiv.org/abs/2612.34550",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "The Ichnia Project Team"
+          ],
+          "published": "2026-12-21T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "information-theory",
+            "reinforcement-learning"
+          ],
+          "score": 6.038
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
@@ -1237,218 +1441,6 @@
           "domains": [
             "llm-training",
             "llm-inference",
-            "reinforcement-learning"
-          ],
-          "score": 5.1
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "items": [
-        {
-          "id": "fd-84fc544efe",
-          "title": "Distributionally Robust Regret in Linear-Quadratic Control",
-          "summary": "We study the finite-horizon linear-quadratic regulator (LQR) problem with known dynamics, fully observed states, and disturbances drawn independently from one unknown law shared across stages. Admissible laws have mean and covariance in a Gelbrich ball around nominal moments. We evaluate a policy by its worst-case ex-ante regret, defined as the supremum over admissible laws of the difference between its expected total cost and that of the optimal causal controller that knows the law.",
-          "url": "https://arxiv.org/abs/2612.17705",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Lukas-Benedikt Fiechtner",
-            "Jose Blanchet"
-          ],
-          "published": "2026-12-10T21:49:25.000Z",
-          "tags": [
-            "optimality",
-            "lemma",
-            "counterexample"
-          ],
-          "domains": [
-            "optimization",
-            "linear-algebra",
-            "reinforcement-learning",
-            "games"
-          ],
-          "score": 9.8
-        },
-        {
-          "id": "fd-ab14205ec8",
-          "title": "Second-Order Asymptotics of the Maximum Weighted Sum Rate for Discrete Memoryless Multiple-Access Channels",
-          "summary": "We characterize the second-order asymptotics for the weighted sum rate for a broad class of two-user discrete memoryless multiple-access channels. For every fixed average error probability $\\varepsilon\\in(0,1)$, our converse matches the second-order inner bound derived by Scarlett et al. (IEEE Trans. on Inform. Th., 2015) using constant composition codes. The main difficulty in the converse is to exploit the independence of the two users' codewords while controlling the dependence between symbols within each codeword.",
-          "url": "https://arxiv.org/abs/2612.18352",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Recep Can Yavas",
-            "Vincent Y. F. Tan"
-          ],
-          "published": "2026-12-11T11:18:36.000Z",
-          "tags": [
-            "bounds"
-          ],
-          "domains": [
-            "llm-inference",
-            "probability",
-            "information-theory",
-            "linear-algebra"
-          ],
-          "score": 9.129
-        },
-        {
-          "id": "fd-f5f9c01cba",
-          "title": "Quantitative Particle Approximation of Equilibrium for Density-Dependent Diffusions",
-          "summary": "We study a quantitative particle approximation of the stationary law $π$ of density-dependent diffusions with radial confinement. Our construction uses clipped polynomial approximations based on leave-one-out annular counts. Under suitable assumptions on the coefficients, we bound the Rényi divergence of the $N$-interacting particle law relative to $π^{\\otimes N}$, showing that the contribution of the initial discrepancy decays exponentially in time, while the sampling and reconstruction errors are uniformly bounded in time.",
-          "url": "https://arxiv.org/abs/2612.18962",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Denis Belomestny",
-            "Ekaterina Morozova"
-          ],
-          "published": "2026-12-11T18:26:51.000Z",
-          "tags": [
-            "bounds",
-            "proof",
-            "inequality"
-          ],
-          "domains": [
-            "llm-inference",
-            "information-theory",
-            "games"
-          ],
-          "score": 8.928
-        },
-        {
-          "id": "fd-d9a00d1386",
-          "title": "Best Arm Identification with Biased Contexts",
-          "summary": "We study active mitigation of selection bias in statistical learning. That is sequential maximization over a set $\\mathcal{A}$ of the expectation of a reward function $R(a,X)$ w.r.t. a r.v. $X$ drawn from a target distribution $P_T$ possibly different from the (supposedly dominating) source distribution $P_S$ under which rewards are observed.",
-          "url": "https://arxiv.org/abs/2612.18944",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "James Cheshire",
-            "Stephan Clémençon"
-          ],
-          "published": "2026-12-11T18:11:39.000Z",
-          "tags": [
-            "bounds",
-            "proof",
-            "optimality"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "reinforcement-learning",
-            "complexity"
-          ],
-          "score": 8.521
-        },
-        {
-          "id": "fd-b97c1b1044",
-          "title": "CRYSTAL: Cluster-geometry-inspired Spectral Algorithm for Binary Latent Feature Models",
-          "summary": "Binary latent feature models arise in many statistical settings, including educational cognitive diagnosis, recommendation systems, ecology, and overlapping community detection. Each observational unit may simultaneously possess multiple latent features, leading to up to $2^K$ distinct latent profiles given $K$ binary features. This combinatorial structure creates prohibitive computational and statistical challenges, and existing likelihood-based or Bayesian methods struggle with even moderate latent dimensions.",
-          "url": "https://arxiv.org/abs/2612.18930",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Yuqi Gu",
-            "Chengzhu Huang",
-            "Zhiyu Xu"
-          ],
-          "published": "2026-12-11T18:01:37.000Z",
-          "tags": [
-            "provable",
-            "proof",
-            "bounds"
-          ],
-          "domains": [
-            "llm-inference",
-            "probability",
-            "linear-algebra"
-          ],
-          "score": 8.116
-        },
-        {
-          "id": "fd-282e4d5b03",
-          "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
-          "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training.",
-          "url": "https://arxiv.org/abs/2612.18631",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Hikari Otsuka",
-            "Daiki Chijiwa",
-            "Daichi Fujiki",
-            "Susumu Takeuchi",
-            "Masato Motomura"
-          ],
-          "published": "2026-12-11T00:00:00.000Z",
-          "tags": [
-            "proof"
-          ],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "probability"
-          ],
-          "score": 5.9
-        },
-        {
-          "id": "fd-384f3dd62a",
-          "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
-          "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework.",
-          "url": "https://arxiv.org/abs/2612.18943",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Shengming Yin",
-            "Zhening Liu",
-            "Ningyuan Tang",
-            "Zekai Zhang",
-            "Yanran Zhang",
-            "Chenyang Zhu",
-            "Kun Yan",
-            "Xiao Xu",
-            "Jiahao Li",
-            "Kaiyuan Gao",
-            "Yuxiang Chen",
-            "Jie Zhang"
-          ],
-          "published": "2026-12-11T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "reinforcement-learning"
-          ],
-          "score": 5.1
-        },
-        {
-          "id": "fd-e667c58042",
-          "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-          "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs.",
-          "url": "https://arxiv.org/abs/2612.18324",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Tianle Liang",
-            "Chong Deng",
-            "Yifu Chen",
-            "Shengpeng Ji",
-            "Yijun Chen",
-            "Jingyu Lu",
-            "Qian Chen",
-            "Xiangang Li",
-            "Xiaoda Yang",
-            "Changhao Pan",
-            "Yangzhuo Li",
-            "Fan Zhuo"
-          ],
-          "published": "2026-12-11T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "optimization",
             "reinforcement-learning"
           ],
           "score": 5.1

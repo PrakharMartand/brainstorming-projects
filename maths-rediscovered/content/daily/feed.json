@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:14:30.321Z",
+  "generatedAt": "2026-12-23T13:57:36.447Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -23,10 +23,224 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 29
+      "count": 40
     }
   ],
   "days": [
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "id": "fd-c903afbe38",
+          "title": "Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration",
+          "summary": "How many queries does convex minimization require when dimension and accuracy vary together? For an $L$-smooth convex function with a minimizer within distance $D$ of the start, let $K=D\\sqrt{L/δ}$ for target error $δ$. We obtain matching bounds of order $1+n\\log(1+K/n)$ for one plus the minimax query count. Under $μ$-strong convexity with $L/μ\\ge2$, the dimension becomes $\\min\\{n,\\sqrt{L/μ}\\}$. A distribution on nested cubes gives the lower bounds for randomized algorithms receiving exact values and gradients.",
+          "url": "https://arxiv.org/abs/2612.37288",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Mark Obozov",
+            "Alexander Gasnikov"
+          ],
+          "published": "2026-12-22T15:28:30.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "conjecture"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "games",
+            "complexity"
+          ],
+          "score": 11.175
+        },
+        {
+          "id": "fd-0ebbe45eb7",
+          "title": "Bias-Optimal Neural Universal Search With Large Language Models",
+          "summary": "Universal Search (US) is an asymptotically optimal search technique for all computational problems with quickly verifiable solutions [20]. Given some problem, the US-based Bias-Optimal Search [32] and the Optimal Ordered Problem Solver (OOPS) [33] start from a probability distribution over self-delimiting, possibly nonhalting programs that compute solution candidates. The runtime allocated to each program test is essentially the program's probability times the total search time so far.",
+          "url": "https://arxiv.org/abs/2612.37003",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Jürgen Schmidhuber",
+            "Yanning Dai",
+            "Yifan Xu",
+            "Wenyi Wang",
+            "Firas Laakom",
+            "Li Nanbo",
+            "Yuhui Wang"
+          ],
+          "published": "2026-12-22T13:15:58.000Z",
+          "tags": [
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "information-theory"
+          ],
+          "score": 11.114
+        },
+        {
+          "id": "fd-f1699bef7a",
+          "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+          "summary": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix operators to factual retrieval and multi-hop reasoning exposes a fundamental Smoothness---Recall Paradox: a rank-$D_{\\mathrm{eff}}$ static operator achieves $1 - O(1/M)$ output cosine similarity on diffuse queries as prefix length $M$ grows, yet incurs an irreducible $Ω((1 - D_{\\mathrm{eff}}/M)\\mathrm{Var}(V))$ mean-squared error on sharp verbatim lookup,…",
+          "url": "https://arxiv.org/abs/2612.37426",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Xiaoyu Li",
+            "Chiwun Yang",
+            "Penghao Jiang",
+            "Zheng Gao",
+            "Jiaojiao Jiang"
+          ],
+          "published": "2026-12-22T16:31:31.000Z",
+          "tags": [
+            "proof",
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 10.805
+        },
+        {
+          "id": "fd-832c53ba5d",
+          "title": "High-Order Perturbation and Inference for Low-Rank Models: A Unified and Deterministic Framework",
+          "summary": "Low-rank models arise in a wide range of problems, including principal component analysis, the Procrustes problem, and low-rank matrix recovery. Many such problems can be formulated as the minimization of a nonconvex empirical objective over a matrix manifold, where the objective admits a decomposition into population and perturbation components. Classical perturbation theory primarily studies the estimation error, namely, how close an empirical global minimizer is to its population counterpart.",
+          "url": "https://arxiv.org/abs/2612.36419",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Ziliang Samuel Zhong",
+            "Shuyang Ling"
+          ],
+          "published": "2026-12-22T07:02:29.000Z",
+          "tags": [
+            "riemann",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 10.141
+        },
+        {
+          "id": "fd-d8b1097eff",
+          "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+          "summary": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits---infinite width, infinitesimal steps, and uniform hypothesis suprema---fragment these questions by projecting away the finite-scale terms that drive learning.",
+          "url": "https://arxiv.org/abs/2612.37603",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Takuo Hamaguchi"
+          ],
+          "published": "2026-12-22T17:59:58.000Z",
+          "tags": [
+            "hypothesis",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "complexity"
+          ],
+          "score": 10.046
+        },
+        {
+          "id": "fd-e70a31f20d",
+          "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+          "summary": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison.",
+          "url": "https://arxiv.org/abs/2612.33016",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Jiacheng Sang",
+            "Shicheng Liu",
+            "Marquita Ellis",
+            "Monica S. Lam"
+          ],
+          "published": "2026-12-20T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "finance",
+            "complexity"
+          ],
+          "score": 7.5
+        },
+        {
+          "id": "fd-af37927c0c",
+          "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+          "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use.",
+          "url": "https://arxiv.org/abs/2612.36899",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "DreamX Team",
+            "Yong Wang",
+            "Xiangxiang Chu",
+            "Ziyu Ma",
+            "Bin He",
+            "Xuecai Hu",
+            "Renda Li",
+            "Yiming Hu",
+            "Hailang Huang",
+            "Fei Wei",
+            "Guangchao Guo",
+            "Zhihao Chen"
+          ],
+          "published": "2026-12-22T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "complexity"
+          ],
+          "score": 6.046
+        },
+        {
+          "id": "fd-94ff511d95",
+          "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+          "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination.",
+          "url": "https://arxiv.org/abs/2612.36781",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Zeyuan He",
+            "Tianjia Liu",
+            "Yang-Tian Sun",
+            "Zehuan Huang",
+            "Rui Wang",
+            "Yan-Pei Cao",
+            "Li Jiang",
+            "Xiaojuan Qi"
+          ],
+          "published": "2026-12-22T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization"
+          ],
+          "score": 6.046
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "items": [
@@ -1234,216 +1448,6 @@
             "reinforcement-learning"
           ],
           "score": 6.063
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "items": [
-        {
-          "id": "fd-f153234c51",
-          "title": "Universal linear images of entropy and rank cones",
-          "summary": "For every output dimension $d$, a fixed number of random variables suffices to realize the conic hull of any computably enumerable set of rational vectors as an exact integer linear image of the almost-entropic cone. The same matrix works for linear ranks over every field. Taking closures yields precisely the closed cones generated by computably enumerable rational sets. We encode a tree of computations by local information inequalities and bound the error accumulated over all branches. For a fixed source cone, closedness of three-dimensional images is $Π^1_1$-complete.",
-          "url": "https://arxiv.org/abs/2612.24922",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Ruiyang Chen"
-          ],
-          "published": "2026-12-15T17:20:47.000Z",
-          "tags": [
-            "inequality",
-            "bounds",
-            "proof",
-            "theorem"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "information-theory",
-            "linear-algebra",
-            "complexity"
-          ],
-          "score": 11.533
-        },
-        {
-          "id": "fd-a2719d9bdc",
-          "title": "Intrinsic Geometry for Gaussian Anti-Concentration, Bootstrap and Approximations",
-          "summary": "We investigate Gaussian anti-concentration, Gaussian comparison, central limit theorems, and the Gaussian multiplier bootstrap in high dimensions, focusing on the intrinsic geometry of the problem. This approach yields bounds in which dimension enters only through intrinsic geometric quantities rather than explicitly through the coordinate count, so the rates adapt automatically to the strength of dependence among coordinates.",
-          "url": "https://arxiv.org/abs/2612.24214",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Victor Chernozhukov",
-            "Yuta Koike"
-          ],
-          "published": "2026-12-15T10:51:20.000Z",
-          "tags": [
-            "theorem",
-            "bounds"
-          ],
-          "domains": [
-            "llm-inference",
-            "optimization",
-            "probability",
-            "linear-algebra"
-          ],
-          "score": 10.953
-        },
-        {
-          "id": "fd-c3613e8a54",
-          "title": "Online Inverse Linear Optimization: Optimal-Order Regret with Horizon-Independent Work",
-          "summary": "We study online inverse linear optimization, in which a learner repeatedly recommends an action from a menu and then observes the choice of an expert who maximizes an unknown linear utility over the same menu. When the utility and the actions lie in the unit ball of $\\mathbb{R}^d$, the optimal regret is of order $\\sqrt d$, independent of the number of rounds. Known learners with this regret, however, spend work per round that grows with the number of rounds.",
-          "url": "https://arxiv.org/abs/2612.23967",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Zheyu Zhou"
-          ],
-          "published": "2026-12-15T08:02:44.000Z",
-          "tags": [
-            "optimality",
-            "bounds"
-          ],
-          "domains": [
-            "optimization",
-            "linear-algebra",
-            "reinforcement-learning",
-            "complexity"
-          ],
-          "score": 10.875
-        },
-        {
-          "id": "fd-cbb0f270ff",
-          "title": "Undecidability of bag query containment and unconditional linear information inequalities",
-          "summary": "We prove that containment of Boolean conjunctive queries is co-r.e.-complete under both bag and bag-set semantics, answering a question of Chaudhuri and Vardi from 1993. The same reduction works for connected, $α$-acyclic queries over a fixed finite schema. The central step proves co-r.e.-completeness of validity for a single unconditional linear information inequality, even with a fixed number of random variables. A finite list of entropy terms describes a two-stack machine. Along a run, a conditional-entropy potential doubles at each step up to a linearly growing error.",
-          "url": "https://arxiv.org/abs/2612.24918",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Ruiyang Chen"
-          ],
-          "published": "2026-12-15T17:20:29.000Z",
-          "tags": [
-            "inequality",
-            "proof",
-            "counterexample"
-          ],
-          "domains": [
-            "probability",
-            "information-theory",
-            "complexity"
-          ],
-          "score": 9.933
-        },
-        {
-          "id": "fd-6525866073",
-          "title": "Query Complexity and Noise Sensitivity Share a Threshold in the Binary Perceptron",
-          "summary": "We prove that two tasks for the Gaussian binary perceptron have the same load threshold. The first is to find a solution using $o(N^2)$ adaptive exact linear measurements. The second is to select a solution that remains predictable whenever the noise level vanishes. Given a noisy copy of the matrix, the predictor must recover all but a small fixed fraction of the selected signs. We require high probability of success in both tasks. Even with unlimited computation, the common threshold is the regular capacity (about $0.7624$) derived in our companion paper (arXiv:2612.20896).",
-          "url": "https://arxiv.org/abs/2612.24697",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Dong Zhang",
-            "Hao Sun"
-          ],
-          "published": "2026-12-15T15:37:47.000Z",
-          "tags": [
-            "proof",
-            "inequality",
-            "optimality",
-            "bounds"
-          ],
-          "domains": [
-            "probability",
-            "linear-algebra",
-            "complexity"
-          ],
-          "score": 9.885
-        },
-        {
-          "id": "fd-d9c8ba3a97",
-          "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-          "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming.",
-          "url": "https://arxiv.org/abs/2612.24800",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Guangran Cheng",
-            "Youqing Fang",
-            "Xincong Hu",
-            "Lingkai Kong",
-            "Xintian Shen",
-            "Hanyu Sun",
-            "Yanan Sun",
-            "Yinhao Tang",
-            "Yue Wu",
-            "Yicheng Xu",
-            "Lin Yang",
-            "Zhuo Zhang"
-          ],
-          "published": "2026-12-15T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "optimization",
-            "linear-algebra"
-          ],
-          "score": 5.951
-        },
-        {
-          "id": "fd-587e8dc08b",
-          "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-          "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training.",
-          "url": "https://arxiv.org/abs/2612.21257",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Tianle Niu",
-            "Junjie Chen",
-            "Yuhang Han",
-            "Qinming Zhou",
-            "Delin Mao",
-            "Haocong He",
-            "Xi Fang",
-            "Qingyan Wei",
-            "Duo Xu",
-            "Kang An",
-            "Chenxu Du",
-            "Siheng Chen"
-          ],
-          "published": "2026-12-14T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "optimization",
-            "reinforcement-learning"
-          ],
-          "score": 5.285
-        },
-        {
-          "id": "fd-161ec5281f",
-          "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
-          "summary": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present Delta-Softmax Attention, equipping full attention with key-selective erasure via a thresholded cosine kernel. Its interference-free erasure capacity scales exponentially with dimension while co-aged persistent facts have zero decay.",
-          "url": "https://arxiv.org/abs/2612.20844",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Ping Guo",
-            "Tiantian Zhang",
-            "Rui Zhang",
-            "Xiaotian Song",
-            "Xi Lin",
-            "Mingxuan Yuan"
-          ],
-          "published": "2026-12-13T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "reinforcement-learning"
-          ],
-          "score": 5.1
         }
       ]
     }

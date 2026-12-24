@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-23T13:57:36.447Z",
+  "generatedAt": "2026-12-24T14:00:31.549Z",
   "sources": [
     {
       "name": "Quanta Magazine",
       "url": "https://api.quantamagazine.org/feed/",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "Terence Tao's blog",
       "url": "https://terrytao.wordpress.com/feed/",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "arXiv",
@@ -27,6 +27,229 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "fd-e11dd94061",
+          "title": "Renewable sparse tensor-on-tensor regression with modewise subspace correction",
+          "summary": "Low-rank tensor regression reduces coefficient complexity but leaves the quadratic storage cost of historical Gram matrices unresolved. We propose modewise renewable tensor regression with subspace correction (MRT-SC) for sparse tensor-on-tensor regression with streaming data. Combining additive modewise second moments with empirical Gram actions on a fixed multilinear subspace yields a positive semidefinite Gram surrogate that preserves the loss and gradient along retained directions, maintains range compatibility under singular designs and enables matrix-free computation.",
+          "url": "https://arxiv.org/abs/2612.39497",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Wenxing Guo",
+            "Linglong Kong",
+            "Bei Jiang",
+            "Hongsheng Dai"
+          ],
+          "published": "2026-12-23T16:54:28.000Z",
+          "tags": [
+            "bounds",
+            "proof"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory",
+            "linear-algebra",
+            "finance",
+            "complexity"
+          ],
+          "score": 13.214
+        },
+        {
+          "id": "fd-8676e910e2",
+          "title": "Minimax Convergence Rates for Synchronous RVI Q-learning in Weakly Communicating MDPs",
+          "summary": "We study the finite-time performance of synchronous relative value iteration (RVI) $Q$-learning on finite average-reward Markov decision processes (MDPs). The previous best bound on the expected suboptimality of the greedy policy with respect to the last $Q$-iterate was $O(n^{-1/10+ε})$, $ε>0$, for unichain MDPs. We improve on this result in three ways. First, with stepsizes $α_n=(n+K_0)^{-2/3}$, we sharpen the rate to $O(\\sqrt{\\log(|\\mathcal{S}||\\mathcal{A}|)}\\,(1+\\log(n))\\,n^{-1/6})$, where $|\\mathcal{S}|$ and $|\\mathcal{A}|$ are the numbers of states and actions.",
+          "url": "https://arxiv.org/abs/2612.38720",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Avik Kar",
+            "Siddharth Chandak",
+            "Rahul Singh",
+            "Shalabh Bhatnagar"
+          ],
+          "published": "2026-12-23T09:44:22.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 12.215
+        },
+        {
+          "id": "fd-c806e948a9",
+          "title": "Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning",
+          "summary": "With Riemannian flow matching, a vision-language-action policy can learn end-effector rotations directly on the rotation group. Improving such a policy through reinforcement learning requires a way to use its rotational flow as the reference for critic-guided updates. Direct application of Euclidean Q-adjoint matching poses two difficulties. Its Gaussian sampling rule depends on the probability path used during training, and its backward equation omits the rotation of the frame in which angular velocities are expressed.",
+          "url": "https://arxiv.org/abs/2612.38580",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Wuhao Wang",
+            "Aoxiang Liu",
+            "Zhiyong Chen"
+          ],
+          "published": "2026-12-23T08:33:44.000Z",
+          "tags": [
+            "riemann",
+            "proof",
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "reinforcement-learning",
+            "complexity"
+          ],
+          "score": 11.382
+        },
+        {
+          "id": "fd-6496a268d7",
+          "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+          "summary": "We study the first-order query complexity of finding an $\\varepsilon$-stationary point of an unconstrained nonconvex function with a $β$-Hölder continuous gradient. For $β=1$ and $d=7$, we prove that any randomized algorithm requires $Ω(\\varepsilon^{-2})$ queries in the worst case to succeed with probability at least $1/2$ on every instance. This shows that gradient descent is minimax optimal in every dimension $d\\ge 7$, even when each query returns both the function value and the gradient.",
+          "url": "https://arxiv.org/abs/2612.39689",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Huanjian Zhou",
+            "Chengchang Liu",
+            "Taiji Suzuki"
+          ],
+          "published": "2026-12-23T18:30:30.000Z",
+          "tags": [
+            "optimality",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "games",
+            "complexity"
+          ],
+          "score": 11.258
+        },
+        {
+          "id": "fd-28a4a7786c",
+          "title": "Towards Minimax Optimal Regret Bounds for Stochastic Contextual MDPs",
+          "summary": "We study regret minimization in stochastic Contextual Markov Decision Processes (CMDPs), where the learner accesses finite realizable function classes $\\mathcal{F}$ and $\\mathcal{P}$ through offline regression oracles for the squared loss and the log loss. In this setting, the best known regret bound that is tight in the numbers of states $|S|$ and actions $|A|$ scales as $H^4$ in the horizon $H$, while the best known lower bound assumes known dynamics and scales as $\\sqrt{H}$.",
+          "url": "https://arxiv.org/abs/2612.39355",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Orin Levy",
+            "Aviv Rosenberg",
+            "Alon Cohen",
+            "Yishay Mansour"
+          ],
+          "published": "2026-12-23T15:33:01.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "proof"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 11.176
+        },
+        {
+          "id": "fd-bf1113e2a0",
+          "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+          "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the harmful textual instruction is kept unchanged, while no fixed prefix or response pattern is enforced.",
+          "url": "https://arxiv.org/abs/2605.10764",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Mengqi He",
+            "Xinyu Tian",
+            "Xin Shen",
+            "Shu Zou",
+            "Jinhong Ni",
+            "Zhaoyuan Yang",
+            "Weikang Li",
+            "Xuesong Li",
+            "Jing Zhang"
+          ],
+          "published": "2026-12-21T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 7.5
+        },
+        {
+          "id": "fd-8fc1126678",
+          "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+          "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution.",
+          "url": "https://arxiv.org/abs/2612.38455",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Weijie Wang",
+            "Donny Y. Chen",
+            "Zeyu Zhang",
+            "Duochao Shi",
+            "Akide Liu",
+            "Biao Wu",
+            "Jianfei Cai",
+            "Bohan Zhuang"
+          ],
+          "published": "2026-12-23T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 7.244
+        },
+        {
+          "id": "fd-96c7632a28",
+          "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+          "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.",
+          "url": "https://arxiv.org/abs/2612.38888",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Thomas De Min",
+            "Dawid J. Kopiczko",
+            "Stéphane Lathuilière",
+            "Elisa Ricci",
+            "Massimiliano Mancini",
+            "Yuki M. Asano"
+          ],
+          "published": "2026-12-23T00:00:00.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability"
+          ],
+          "score": 6.844
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "items": [
@@ -1242,212 +1465,6 @@
             "optimization"
           ],
           "score": 6.587
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "items": [
-        {
-          "id": "fd-13ee99142e",
-          "title": "Structural Limits of Parallel Search in Continuous Chain-of-Thought",
-          "summary": "We introduce a unified theory of single-vector continuous-thought recurrence in Transformers to resolve an apparent contradiction in the 2025--2026 latent-reasoning literature. Constructive analyses prove that continuous thoughts can execute parallel breadth-first search by superposition and learn it under gradient flow, whereas empirical audits report single-threaded collapse, mixture washout, or width-limited search restricted to models trained from scratch.",
-          "url": "https://arxiv.org/abs/2612.26327",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Dinh Minh Hai",
-            "Pham Tien Kha"
-          ],
-          "published": "2026-12-16T10:40:56.000Z",
-          "tags": [
-            "proof"
-          ],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "optimization",
-            "information-theory",
-            "games"
-          ],
-          "score": 11.46
-        },
-        {
-          "id": "fd-47481e892e",
-          "title": "Iterating semi-discrete JKO steps by stochastic approximation",
-          "summary": "We propose a scheme that iterates semi-discrete Jordan-Kinderlehrer-Otto (JKO) steps by stochastic approximation only, and analyse it for the Fokker-Planck equation, which can be seen as the Wasserstein gradient flow of the relative entropy with respect to the standard Gaussian. Each JKO step is solved through its Kantorovich semi-dual formulation, written as an expectation against the Gaussian equilibrium. When the current iterate is a uniform discrete measure supported on N points, this formulation becomes the minimisation of a smooth convex functional on R^N.",
-          "url": "https://arxiv.org/abs/2612.26235",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Thomas O. Gallou{ë}t",
-            "Quentin Giton",
-            "Ziad Kobeissi"
-          ],
-          "published": "2026-12-16T09:42:40.000Z",
-          "tags": [
-            "bounds",
-            "proof"
-          ],
-          "domains": [
-            "llm-inference",
-            "optimization",
-            "probability",
-            "information-theory",
-            "games"
-          ],
-          "score": 11.433
-        },
-        {
-          "id": "fd-d6bb16d47b",
-          "title": "Entropy Dissipation and Exponential Convergence for Adaptive Biasing Dynamics",
-          "summary": "We compare two nonlinear Fokker--Planck equations, corresponding to mean-field idealizations of an Adaptive Biasing Potential (ABP) and a partially biased Adaptive Biasing Force (ABF) method, with a common stationary measure. Such adaptive methods are used in computational statistical physics for the enhanced sampling of thermodynamic ensembles. In a minimal setting, under the assumption that conditional and marginal logarithmic Sobolev inequalities hold, we prove long-time exponential decay of a common free energy functional, with explicit lower bounds on the rates.",
-          "url": "https://arxiv.org/abs/2612.26619",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Noé Blassel",
-            "Louis Carillo",
-            "Antonin Coatantiec",
-            "Jean-Baptiste Himbert",
-            "Tony Lelièvre"
-          ],
-          "published": "2026-12-16T14:07:54.000Z",
-          "tags": [
-            "inequality",
-            "proof",
-            "bounds",
-            "optimality"
-          ],
-          "domains": [
-            "llm-inference",
-            "optimization",
-            "probability",
-            "information-theory"
-          ],
-          "score": 11.156
-        },
-        {
-          "id": "fd-8500ea6a22",
-          "title": "Dimension-Dependent Best-Iterate Convergence of Optimistic Multiplicative Weights",
-          "summary": "How does the number of actions affect the best iterate of Optimistic Multiplicative Weights Update (OMWU) in two-player zero-sum matrix games? From repeated uniform initialization with a small fixed step size, Lazarsfeld et al. (2026) proved an $O(\\sqrt{\\log T / T})$ uniform best-iterate duality-gap bound for $2 \\times 2$ games with an interior Nash equilibrium and conjectured that an $\\widetilde{O}(T^{-1/2})$ uniform rate persists in general fixed dimensions. We show that dimension and horizon separate sharply.",
-          "url": "https://arxiv.org/abs/2612.26146",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Zhen Zou"
-          ],
-          "published": "2026-12-16T08:40:01.000Z",
-          "tags": [
-            "proof",
-            "bounds",
-            "conjecture",
-            "optimality"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "linear-algebra",
-            "games"
-          ],
-          "score": 11.004
-        },
-        {
-          "id": "fd-ab45ea33b9",
-          "title": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
-          "summary": "Recovering a generating dictionary from unlabeled noisy mixtures is a central problem in blind source separation and sparse recovery. However, nearly coincident atoms can make calibration severely ill-conditioned. We therefore study how the minimax recovery rate depends on atom separation and whether it can be attained without knowing the separation. We observe $N$ independent mixtures of a fixed, known number $m$ of Bernoulli--Gaussian sources. The shared activation probability and Gaussian noise covariance are unknown.",
-          "url": "https://arxiv.org/abs/2612.26997",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Guan-Ju Peng"
-          ],
-          "published": "2026-12-16T17:20:18.000Z",
-          "tags": [
-            "bounds",
-            "proof"
-          ],
-          "domains": [
-            "probability",
-            "linear-algebra",
-            "games",
-            "complexity"
-          ],
-          "score": 10.445
-        },
-        {
-          "id": "fd-39f090d56a",
-          "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-          "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it.",
-          "url": "https://arxiv.org/abs/2612.25078",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Yasmin Moslem",
-            "John D. Kelleher"
-          ],
-          "published": "2026-12-15T00:00:00.000Z",
-          "tags": [
-            "bounds"
-          ],
-          "domains": [
-            "llm-training",
-            "llm-inference"
-          ],
-          "score": 8.197
-        },
-        {
-          "id": "fd-f10bf33b4b",
-          "title": "Implicit Neural Tokenizers",
-          "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization.",
-          "url": "https://arxiv.org/abs/2612.26601",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Benjamin Minixhofer",
-            "Clara Meister",
-            "Omer Goldman",
-            "Anna Korhonen",
-            "Edoardo M. Ponti"
-          ],
-          "published": "2026-12-16T13:53:58.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "information-theory",
-            "reinforcement-learning"
-          ],
-          "score": 6.449
-        },
-        {
-          "id": "fd-95d3ac20fd",
-          "title": "JevAgent: Bringing Decision Models into Agent Systems",
-          "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making.",
-          "url": "https://arxiv.org/abs/2612.26255",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Tao Zhang",
-            "Ziqi Zhang",
-            "Zongyang Ma",
-            "Kang Rong",
-            "Yuxin Yang",
-            "Nian Liu",
-            "Bing Li",
-            "Chunfeng Yuan",
-            "Dongnuan Cai",
-            "Yifan Sun",
-            "Fengyun Rao",
-            "Jing Lyu"
-          ],
-          "published": "2026-12-16T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "reinforcement-learning"
-          ],
-          "score": 6.063
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:00:31.549Z",
+  "generatedAt": "2026-12-25T13:58:07.818Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -11,7 +11,7 @@
       "name": "Terence Tao's blog",
       "url": "https://terrytao.wordpress.com/feed/",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "arXiv",
@@ -23,10 +23,230 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 40
+      "count": 39
     }
   ],
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "fd-3b54bae76b",
+          "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+          "summary": "In sequential decision-making tasks, such as adaptive clinical trials, we aim to identify a reward-maximising policy over possible decisions while abiding by safety and resource constraints, which might not be known a priori. We study these problems in terms of identifying a safe and optimal policy with a fixed confidence level in the multi-armed bandit setting, where pulling each arm yields correlated, noisy reward and cost signals. First, we characterise the statistical instability of exactly identifying the safely optimal policy.",
+          "url": "https://arxiv.org/abs/2612.41198",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Udvas Das",
+            "Achraf Azize",
+            "Debabrota Basu"
+          ],
+          "published": "2026-12-24T16:16:29.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "proof"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "reinforcement-learning"
+          ],
+          "score": 11.197
+        },
+        {
+          "id": "fd-bcc93829b4",
+          "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+          "summary": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget.",
+          "url": "https://arxiv.org/abs/2612.40434",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Sebastian Sonntag"
+          ],
+          "published": "2026-12-24T06:49:26.000Z",
+          "tags": [
+            "bounds",
+            "hypothesis",
+            "proof",
+            "optimality"
+          ],
+          "domains": [
+            "probability",
+            "games",
+            "finance",
+            "complexity"
+          ],
+          "score": 10.935
+        },
+        {
+          "id": "fd-14f1953503",
+          "title": "The Zhang-Yeung Inequality via Convexity and Optimal Transport",
+          "summary": "Zhang and Yeung's ingenious 1998 proof of the first unconditional non-Shannon-type information inequality passes from four random variables to six. The inequality itself gives little indication of how to choose the two auxiliary variables. We give two proofs within a common variational framework. We factor the joint law into an input distribution and a channel and vary one factor at a time. Fixing the channel reveals a convexity property implicit in both the original proof and the single-copy proof of Dougherty, Freiling, and Zeger.",
+          "url": "https://arxiv.org/abs/2612.41194",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Fan Cheng",
+            "Raymond W. Yeung",
+            "Yun Shen",
+            "Kenneth W. Shum",
+            "Sheng Yang",
+            "Lin Zhou"
+          ],
+          "published": "2026-12-24T16:10:23.000Z",
+          "tags": [
+            "inequality",
+            "optimality",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 9.995
+        },
+        {
+          "id": "fd-4e276be516",
+          "title": "Geometric Ricci condition for free difference quotients",
+          "summary": "We study the free difference quotient Laplacian associated with a self-adjoint tuple admitting Lipschitz conjugate variables in the sense of Dabrowski (2014). We prove that the intrinsic curvature-dimension condition $\\mathrm{CD}(K,\\infty)$, introduced by the first author (2026) and expressed as a lower bound on the noncommutative Jacobian of the conjugate variables, implies the geometric Ricci condition $\\mathrm{GRic}(K)$ in the sense of Li, Junge and LaRacuente (2025).",
+          "url": "https://arxiv.org/abs/2612.40824",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Charles-Philippe Diez",
+            "Melchior Wirth"
+          ],
+          "published": "2026-12-24T11:35:18.000Z",
+          "tags": [
+            "proof",
+            "bounds",
+            "inequality"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 9.867
+        },
+        {
+          "id": "fd-272379c771",
+          "title": "Score-Only Sampling with Squared-Logarithmic Query Complexity",
+          "summary": "We study sampling using estimates of the scores of Gaussian-smoothed data distributions, with mean-square error measured under the true smoothed distributions. For any target on $\\mathbb R^d$ with a known finite second-moment bound $M_2^2$ and any $0<δ<\\frac 14$, we construct a sampler with deterministic query complexity $O\\!\\left(dL+\\min\\left\\{d,D_*+L\\right\\}L^2\\right)$, where $L=\\log\\frac{ed(1+M_2^2)}δ$ and $D_*\\in[1,d]$ bounds the covering parameter at the final noise level.",
+          "url": "https://arxiv.org/abs/2612.40584",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Qihui Ge",
+            "Zhihua Zhang"
+          ],
+          "published": "2026-12-24T08:40:57.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "complexity"
+          ],
+          "score": 9.786
+        },
+        {
+          "id": "fd-1ed9ae6783",
+          "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+          "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation.",
+          "url": "https://arxiv.org/abs/2612.39594",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Kazuki Fujii",
+            "Hayate Iso",
+            "Yueying Li",
+            "Pavani Majety",
+            "Pantea Zardoshti",
+            "Zichao Yue",
+            "Shreya Gupta",
+            "Rahul Raman",
+            "Akash Mehra",
+            "Parth Mannan",
+            "Terry Kong",
+            "Jon Barker"
+          ],
+          "published": "2026-12-23T00:00:00.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "probability"
+          ],
+          "score": 8.179
+        },
+        {
+          "id": "fd-aad0577e95",
+          "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+          "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome.",
+          "url": "https://arxiv.org/abs/2612.39173",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Haobo Li",
+            "Yanhong Zeng",
+            "Zeyu Lou",
+            "ZePeng Lin",
+            "Haoran Qian",
+            "Qin Zhao",
+            "Zhihao Xie",
+            "Yujun Shen",
+            "Zhipeng Zhang"
+          ],
+          "published": "2026-12-24T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "reinforcement-learning"
+          ],
+          "score": 7.245
+        },
+        {
+          "id": "fd-8c9ce31a50",
+          "title": "Nesterov Policy Optimization",
+          "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.",
+          "url": "https://arxiv.org/abs/2612.41057",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yuzhong Zhao",
+            "Lingjie Jiang",
+            "Yilin Jia",
+            "Xun Wu",
+            "Daixuan Cheng",
+            "Tengchao Lv",
+            "Zhiliang Peng",
+            "Shaohan Huang",
+            "Li Dong",
+            "Lei Cui",
+            "Furu Wei"
+          ],
+          "published": "2026-12-24T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "reinforcement-learning"
+          ],
+          "score": 7.245
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -1246,225 +1466,6 @@
             "probability"
           ],
           "score": 4.728
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "items": [
-        {
-          "id": "fd-b8048e464a",
-          "title": "Near-optimal PAC Learning for Low-rank MDPs",
-          "summary": "Low-rank Markov decision processes (MDPs) provide a general framework for reinforcement learning in large or continuous state spaces with unknown representations. However, whether near-optimal sample complexity can be achieved using only a maximum-likelihood estimation (MLE) oracle and polynomial additional computation remains unclear. In this work, we resolve this question for probably approximately correct (PAC) learning with known per-step rewards in $[0,1]$. We propose an uncertainty marking algorithm for both time-homogeneous and time-inhomogeneous MDPs.",
-          "url": "https://arxiv.org/abs/2612.28975",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Ruiquan Huang",
-            "Jiawen Cheng"
-          ],
-          "published": "2026-12-17T15:49:42.000Z",
-          "tags": [
-            "optimality",
-            "bounds"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "linear-algebra",
-            "reinforcement-learning",
-            "complexity"
-          ],
-          "score": 12.414
-        },
-        {
-          "id": "fd-afa5362d68",
-          "title": "Approximating the Values of Concurrent Stochastic Games in Polynomial Time",
-          "summary": "We study the value-approximation problem for two-player zero-sum concurrent stochastic games with a number of objectives, including mean payoff and parity. The game has finitely many states. In each round, the players choose their actions simultaneously and independently. The current state and the two actions determine the distribution of the next state. The value at a state is the supremum of the expected payoffs that the first player can guarantee from that state against all strategies of the second player.",
-          "url": "https://arxiv.org/abs/2612.28612",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Ali Asadi",
-            "Krishnendu Chatterjee",
-            "Rasmus Ibsen-Jensen",
-            "Patrick Totzke"
-          ],
-          "published": "2026-12-17T13:09:14.000Z",
-          "tags": [
-            "bounds",
-            "optimality"
-          ],
-          "domains": [
-            "probability",
-            "linear-algebra",
-            "games",
-            "complexity"
-          ],
-          "score": 11.139
-        },
-        {
-          "id": "fd-bb25ba417c",
-          "title": "Structure and Complexity of Optimal Locally Private Channels for M-ary Hypothesis Testing",
-          "summary": "Under local differential privacy, each person randomizes their data before sharing it, so no report reveals much about them. We ask how to choose the randomizing rule, called a channel, when one report must tell an analyst which of several hypotheses holds and the utility is an $f$-divergence of the report's distributions, such as the probability of a correct guess or the mutual information. For two hypotheses, the best channel is known to rank the data values by their likelihood ratio and report a randomized label for a block of the ranking.",
-          "url": "https://arxiv.org/abs/2612.28090",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Nikhil Ravi"
-          ],
-          "published": "2026-12-17T07:29:41.000Z",
-          "tags": [
-            "optimality",
-            "hypothesis",
-            "bounds"
-          ],
-          "domains": [
-            "probability",
-            "information-theory",
-            "linear-algebra",
-            "complexity"
-          ],
-          "score": 10.982
-        },
-        {
-          "id": "fd-6c871a5979",
-          "title": "The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL",
-          "summary": "In reinforcement learning with verifiable rewards, a pool of training tasks is often judged by the statistics of its correctness outcomes. We show that the success rate, the reward variance, and the fraction of sampled groups with mixed outcomes do not determine how fast policy gradient learns. In a selector model, a task of order $h$ consists of $h$ primitives, each requiring a choice among $d$ candidates; it succeeds with certainty when all choices are correct and otherwise succeeds by chance with a fixed probability.",
-          "url": "https://arxiv.org/abs/2612.28033",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Guhan Chen",
-            "Zixiong Yu",
-            "Bohan Li",
-            "Hejin Wang",
-            "Songtao Tian",
-            "Yexin Xie",
-            "Peng Yuan",
-            "Xiaojun Meng"
-          ],
-          "published": "2026-12-17T06:47:15.000Z",
-          "tags": [
-            "proof",
-            "optimality"
-          ],
-          "domains": [
-            "llm-training",
-            "optimization",
-            "probability",
-            "reinforcement-learning",
-            "games"
-          ],
-          "score": 10.563
-        },
-        {
-          "id": "fd-02c8cce8e7",
-          "title": "Rényi entropy increments of weighted log-concave sums and differences",
-          "summary": "We study Rényi entropy increments of weighted sums and differences of independent log-concave random vectors. For weighted sums of independent copies, we establish a functional-to-geometric transfer principle that reduces optimal entropy-increment bounds to convolution inequalities for convex bodies. This principle yields improved dimension-linear bounds for both min-entropy and Shannon entropy. In particular, we relate weighted min-entropy increments to a weighted Kövner--Besicovitch measure of symmetry and obtain an exponential improvement in the upper bound for Hadwiger's covering problem.",
-          "url": "https://arxiv.org/abs/2612.29233",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Zhen Fu",
-            "Jiange Li"
-          ],
-          "published": "2026-12-17T17:41:33.000Z",
-          "tags": [
-            "optimality",
-            "bounds",
-            "inequality",
-            "proof"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "information-theory"
-          ],
-          "score": 10.065
-        },
-        {
-          "id": "fd-5ab13dedff",
-          "title": "Joint Discrete Diffusion",
-          "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling.",
-          "url": "https://arxiv.org/abs/2612.29437",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Andreas Bjerregaard",
-            "Ole Winther"
-          ],
-          "published": "2026-12-17T18:59:35.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "probability",
-            "information-theory",
-            "linear-algebra"
-          ],
-          "score": 9.002
-        },
-        {
-          "id": "fd-55459963f8",
-          "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-          "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch).",
-          "url": "https://arxiv.org/abs/2612.27713",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Jian Hu",
-            "Yifan Zhang",
-            "Binfeng Xu",
-            "Hao Zhang",
-            "Linglin Jing",
-            "Shaokun Zhang",
-            "Yunheng Zou",
-            "Huiying Li",
-            "Jan Kautz",
-            "Yi Dong"
-          ],
-          "published": "2026-12-17T01:09:35.000Z",
-          "tags": [
-            "proof",
-            "bounds"
-          ],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "probability",
-            "reinforcement-learning"
-          ],
-          "score": 8.906
-        },
-        {
-          "id": "fd-2d98e433a0",
-          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-          "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown.",
-          "url": "https://arxiv.org/abs/2612.29327",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Sambal Shikhar",
-            "Lee Ming Xiang",
-            "Zhaksylyk Kabashev",
-            "Jean Lahoud",
-            "Sandesh Bharadwaj",
-            "Sunil Kumar Sahu",
-            "Onkar Pandit",
-            "Martin Takáč",
-            "Rao Muhammad Anwer",
-            "Federico Castanedo",
-            "Hisham Cholakkal"
-          ],
-          "published": "2026-12-17T18:27:25.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "optimization"
-          ],
-          "score": 6.587
         }
       ]
     }

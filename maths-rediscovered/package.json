@@ -11,25 +11,28 @@
     "typecheck": "tsc -b",
     "test": "node --test scripts/tests/*.test.mjs",
     "feed:fetch": "node scripts/fetch-daily.mjs",
-    "intake": "node scripts/intake.mjs"
+    "intake": "node scripts/intake.mjs",
+    "test:objects": "node scripts/check-objects.mjs",
+    "objects": "node scripts/render-objects.mjs"
   },
   "engines": {
     "node": ">=20"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1",
-    "@fontsource/source-serif-4": "^5.3.2",
     "katex": "^0.16.47",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.30.6"
+    "react-router-dom": "^6.30.6",
+    "three": "^0.185.1"
   },
   "devDependencies": {
     "@types/katex": "^0.16.8",
     "@types/node": "^26.6.11",
     "@types/react": "^18.3.32",
     "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.185.4",
     "@vitejs/plugin-react": "^4.7.0",
     "typescript": "^5.9.3",
     "vite": "^5.4.21"

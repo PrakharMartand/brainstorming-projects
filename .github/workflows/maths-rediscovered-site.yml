@@ -66,6 +66,8 @@ jobs:
           cache-dependency-path: maths-rediscovered/package-lock.json
       - run: npm ci
       - run: npm test
+      - name: Check every 3D object
+        run: npm run test:objects
       - name: Build
         run: npm run build
         env:
@@ -78,7 +80,8 @@ jobs:
 
   deploy:
     needs: build
-    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    # always(): build may follow a skipped refresh-feed job (push events), which would otherwise skip this job too.
+    if: always() && needs.build.result == 'success' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     environment:
       name: github-pages

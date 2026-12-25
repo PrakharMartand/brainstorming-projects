@@ -96,3 +96,20 @@ export function Prose({ text, className }: { text: string; className?: string })
 export function InlineProse({ text }: { text: string }) {
   return <>{segments(text, 'il')}</>;
 }
+
+/** Titles and abstracts from outside feeds: renders `$…$` maths, leaves all other text untouched. */
+export function MathText({ text }: { text: string }) {
+  const parts = text.split(/\$([^$\n]{1,120}?)\$/g);
+  return (
+    <>
+      {parts.map((p, i) => {
+        if (i % 2 === 0) return p;
+        try {
+          return <span key={i} dangerouslySetInnerHTML={{ __html: katex.renderToString(p, { throwOnError: true, strict: 'ignore', trust: false }) }} />;
+        } catch {
+          return `$${p}$`;
+        }
+      })}
+    </>
+  );
+}

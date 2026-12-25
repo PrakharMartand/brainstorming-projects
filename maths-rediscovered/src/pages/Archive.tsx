@@ -1,27 +1,29 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { COMMUNITY, THEOREMS } from '../content';
 import { IconExternal, IconSearch } from '../components/Icons';
+import { ObjectView } from '../components/ObjectView';
 import { InlineProse } from '../components/Prose';
-import { DOMAINS, DOMAIN_ORDER, SOURCE_KIND_LABEL, STATUS } from '../lib/domains';
-import { formatDate } from '../lib/format';
+import { Slab } from '../components/Slab';
+import { COMMUNITY, THEOREMS } from '../content';
+import { ROOMS, roomOf } from '../content/rooms';
 import { SITE } from '../lib/config';
-import type { Domain, Theorem } from '../types';
+import { DOMAINS } from '../lib/domains';
+import { reducedMotion, roomVars } from '../lib/wall';
+import type { Theorem } from '../types';
 
-type Sort = 'catalog' | 'year-asc' | 'year-desc' | 'title';
-
-function haystack(t: Theorem) {
-  return [t.title, ...(t.aka ?? []), t.oneLiner, ...t.authors, ...t.domains.map((d) => DOMAINS[d].label), t.inAI.summary]
-    .join(' ')
-    .toLowerCase();
-}
+const hay = new Map(
+  THEOREMS.map((t) => [
+    t.slug,
+    [t.title, ...(t.aka ?? []), t.oneLiner, ...t.authors, roomOf(t).name, ...t.domains.map((d) => DOMAINS[d].label), ...t.uses.map((u) => u.area), t.inAI.summary].join(' ').toLowerCase(),
+  ]),
+);
+const years = (t: Theorem) => t.yearLabel ?? String(t.year);
 
 export function Archive() {
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
-  const domain = (params.get('field') as Domain | null) ?? null;
-  const status = params.get('status');
-  const sort = (params.get('sort') as Sort | null) ?? 'catalog';
+  const room = params.get('room');
+  const list = params.get('view') === 'list';
   const input = useRef<HTMLInputElement>(null);
 
   const set = (k: string, v: string | null) => {
@@ -31,9 +33,21 @@ export function Archive() {
     setParams(next, { replace: true });
   };
 
+  const hits = useMemo(() => {
+    const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    return THEOREMS.filter((t) => words.every((w) => hay.get(t.slug)!.includes(w)));
+  }, [q]);
+
+  useEffect(() => {
+    if (!room) return;
+    // After the layout's scroll-to-top on navigation.
+    const id = requestAnimationFrame(() => document.getElementById(`room-${room}`)?.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth' }));
+    return () => cancelAnimationFrame(id);
+  }, [room]);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === '/' && document.activeElement?.tagName !== 'INPUT') {
+      if (e.key === '/' && !(e.target as HTMLElement).closest('input, textarea')) {
         e.preventDefault();
         input.current?.focus();
       }
@@ -42,149 +56,81 @@ export function Archive() {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  const index = useMemo(() => THEOREMS.map((t) => ({ t, hay: haystack(t) })), []);
-
-  const results = useMemo(() => {
-    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
-    const list = index
-      .filter(({ t, hay }) => (!domain || t.domains.includes(domain)) && (!status || t.status === status) && terms.every((w) => hay.includes(w)))
-      .map(({ t }) => t);
-    const sorted = [...list];
-    if (sort === 'year-asc') sorted.sort((a, b) => a.year - b.year);
-    if (sort === 'year-desc') sorted.sort((a, b) => b.year - a.year);
-    if (sort === 'title') sorted.sort((a, b) => a.title.localeCompare(b.title));
-    return sorted;
-  }, [index, q, domain, status, sort]);
-
-  const counts = useMemo(() => {
-    const c = {} as Record<Domain, number>;
-    THEOREMS.forEach((t) => t.domains.forEach((d) => (c[d] = (c[d] ?? 0) + 1)));
-    return c;
-  }, []);
-
   return (
-    <div className="container">
-      <section style={{ padding: '44px 0 24px' }}>
-        <div className="eyebrow">The catalogue</div>
-        <h1 style={{ fontSize: 'clamp(34px, 4.4vw, 52px)', margin: '10px 0 12px' }}>Archive of working theorems</h1>
-        <p className="lede">
-          Every entry carries a formal statement, a readable proof, its history, how it is used inside today's AI and
-          trading systems, a live diagram, video explainers and primary sources.
-        </p>
-      </section>
+    <>
+      <header className="wrap page-head">
+        <h1>The collection</h1>
+        <p>In the 1880s, universities bought plaster models of mathematical surfaces so that students could turn a theorem over in their hands. These twenty are built the same way, from the equations themselves. Red marks what each theorem says.</p>
+        <div className="tools">
+          <label className="search">
+            <span className="visually-hidden">Search the collection</span>
+            <IconSearch size={18} />
+            <input ref={input} id="collection-search" type="search" placeholder="Search theorems, people or uses" value={q} onChange={(e) => set('q', e.target.value || null)} />
+          </label>
+          <div className="switch" role="group" aria-label="View">
+            <button aria-pressed={!list} onClick={() => set('view', null)}>Rooms</button>
+            <button aria-pressed={list} onClick={() => set('view', 'list')}>List</button>
+          </div>
+        </div>
+        <p className="visually-hidden" aria-live="polite">{hits.length} of {THEOREMS.length} shown</p>
+      </header>
 
-      <div className="archive-toolbar">
-        <label className="search">
-          <span className="visually-hidden">Search the archive</span>
-          <IconSearch />
-          <input
-            ref={input}
-            type="search"
-            placeholder="Search theorems, people, uses…"
-            value={q}
-            onChange={(e) => set('q', e.target.value || null)}
-          />
-          {!q && <kbd>/</kbd>}
-        </label>
-        <div className="filters" role="group" aria-label="Filter by field">
-          <button className="chip" aria-pressed={!domain} onClick={() => set('field', null)}>All</button>
-          {DOMAIN_ORDER.filter((d) => counts[d]).map((d) => (
-            <button key={d} className="chip" aria-pressed={domain === d} onClick={() => set('field', domain === d ? null : d)}>
-              {DOMAINS[d].label} <span className="muted">{counts[d]}</span>
-            </button>
+      {hits.length === 0 && <p className="wrap empty">Nothing in the collection matches “{q}”. Try a person, such as Shannon, or a use, such as trading.</p>}
+
+      {list ? (
+        <div className="wrap ledger">
+          {hits.map((t) => (
+            <Link key={t.slug} to={`/t/${t.slug}`} style={roomVars(roomOf(t))}>
+              <i />
+              <b>{t.title}</b>
+              <span>{t.authors.slice(0, 2).join(', ')}{t.authors.length > 2 ? ' and others' : ''}</span>
+              <span>{years(t)}{t.status === 'open' ? ', still open' : ''}</span>
+            </Link>
           ))}
         </div>
-        <div style={{ display: 'flex', gap: 8 }}>
-          <select className="select" aria-label="Status" value={status ?? ''} onChange={(e) => set('status', e.target.value || null)}>
-            <option value="">Any status</option>
-            {Object.entries(STATUS).map(([k, v]) => (
-              <option key={k} value={k}>{v.label}</option>
-            ))}
-          </select>
-          <select className="select" aria-label="Sort" value={sort} onChange={(e) => set('sort', e.target.value === 'catalog' ? null : e.target.value)}>
-            <option value="catalog">Catalogue no.</option>
-            <option value="year-asc">Oldest first</option>
-            <option value="year-desc">Newest first</option>
-            <option value="title">Title A–Z</option>
-          </select>
-        </div>
-      </div>
-
-      <p className="muted" style={{ fontSize: 13 }} aria-live="polite">
-        {results.length} of {THEOREMS.length} entries
-      </p>
-
-      {results.length === 0 ? (
-        <div className="empty" style={{ margin: '20px 0 60px' }}>No entries match. Clear a filter or try a broader term.</div>
       ) : (
-        <ol className="catalog-list">
-          {results.map((t) => (
-            <li key={t.slug}>
-              <Link to={`/t/${t.slug}`} className="catalog-row">
-                <div>
-                  <div className="catalog">{t.catalog}</div>
-                  <span className={`badge badge-${STATUS[t.status].tone}`} style={{ marginTop: 8 }}>{STATUS[t.status].label}</span>
+        ROOMS.map((r) => {
+          const here = hits.filter((t) => roomOf(t).id === r.id);
+          if (!here.length) return null;
+          return (
+            <section key={r.id} id={`room-${r.id}`} className="room" style={roomVars(r)} aria-labelledby={`h-${r.id}`}>
+              <div className="wrap">
+                <div className="room-head">
+                  <h2 id={`h-${r.id}`}>{r.name}</h2>
+                  <p>{r.blurb}</p>
                 </div>
-                <div>
-                  <h3>{t.title}</h3>
-                  {t.aka && <div className="aka">also: {t.aka.join(' · ')}</div>}
-                  <p><InlineProse text={t.oneLiner} /></p>
-                </div>
-                <div className="domains">
-                  {t.domains.map((d) => (
-                    <span className="tag" key={d}>{DOMAINS[d].label}</span>
+                <ul className={`shelf shelf-${here.length}`}>
+                  {here.map((t) => (
+                    <li key={t.slug}>
+                      <Link to={`/t/${t.slug}`}>
+                        <ObjectView viz={t.viz} name={t.title} />
+                        <h3>{t.title}</h3>
+                        <p><InlineProse text={t.oneLiner} /></p>
+                      </Link>
+                    </li>
                   ))}
-                </div>
-                <div className="year">
-                  {t.yearLabel ?? t.year}
-                  <small>{t.authors.slice(0, 2).join(', ')}{t.authors.length > 2 ? ' et al.' : ''}</small>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ol>
+                </ul>
+              </div>
+            </section>
+          );
+        })
       )}
 
-      <section className="section" id="community">
-        <div className="section-head">
-          <div>
-            <h2>Community additions</h2>
-            <p>
-              Findings proposed by readers from the daily feed, reviewed by a maintainer and merged through a pull
-              request. Each links to its review thread.
-            </p>
-          </div>
-          <a className="btn btn-sm" href={`${SITE.repoUrl}/issues?q=label%3A${SITE.submissionLabel}`} target="_blank" rel="noreferrer">
-            Review queue <IconExternal size={12} />
-          </a>
-        </div>
+      <section className="wrap community" id="community" aria-labelledby="h-community">
+        <h2 id="h-community">Added by readers</h2>
+        <p>
+          Findings that readers proposed and a maintainer approved. <a href={`${SITE.repoUrl}/issues?q=label%3A${SITE.submissionLabel}`} target="_blank" rel="noreferrer">See what is waiting for review <IconExternal size={14} /></a>
+        </p>
         {COMMUNITY.length === 0 ? (
-          <div className="empty">
-            No community additions merged yet. Save a finding on the <Link to="/">home page</Link> and propose it — it
-            lands here once approved.
-          </div>
+          <p className="empty">None yet. Save something from <Link to="/">today’s findings</Link> and propose it to be the first.</p>
         ) : (
-          <div className="finding-list">
+          <div className="slab-grid">
             {COMMUNITY.map((c) => (
-              <article className="finding" key={c.id}>
-                <div className="finding-meta">
-                  <span className="finding-source">{c.source}</span>
-                  <span className="badge badge-plain badge-neutral">{SOURCE_KIND_LABEL[c.sourceKind] ?? c.sourceKind}</span>
-                  <span>Added {formatDate(c.addedAt)}</span>
-                  <a href={`${SITE.repoUrl}/issues/${c.issue}`} target="_blank" rel="noreferrer">Review #{c.issue}</a>
-                </div>
-                <h4><a href={c.url} target="_blank" rel="noreferrer">{c.title}</a></h4>
-                <p>{c.summary}</p>
-                <div className="finding-tags">
-                  {c.domains.map((d) => (
-                    <span className="tag" key={d}>{DOMAINS[d]?.label ?? d}</span>
-                  ))}
-                </div>
-              </article>
+              <Slab key={c.id} item={c} foot={<a className="slab-btn" href={`${SITE.repoUrl}/issues/${c.issue}`} target="_blank" rel="noreferrer">Review thread</a>} />
             ))}
           </div>
         )}
       </section>
-    </div>
+    </>
   );
 }

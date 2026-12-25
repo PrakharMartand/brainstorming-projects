@@ -1,280 +1,218 @@
 import { Suspense, useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { BY_SLUG, THEOREMS } from '../content';
 import { IconArrow, IconExternal } from '../components/Icons';
+import { Layers } from '../components/Layers';
+import { ObjectView } from '../components/ObjectView';
 import { InlineProse, Prose, Tex } from '../components/Prose';
 import { VideoCard } from '../components/VideoCard';
-import { DOMAINS, STATUS } from '../lib/domains';
+import { BY_SLUG, THEOREMS } from '../content';
+import { OBJECTS } from '../content/objects';
+import { roomOf } from '../content/rooms';
+import { reducedMotion, roomVars, useWall } from '../lib/wall';
+import type { Theorem } from '../types';
 import { VIZ } from '../viz';
 import { NotFound } from './NotFound';
 
 const SECTIONS = [
-  ['overview', 'Statement'],
-  ['live', 'Live diagram'],
-  ['videos', 'Video explainers'],
-  ['history', 'History'],
-  ['uses', 'Where it is used'],
+  ['statement', 'Statement'],
+  ['try', 'Try it'],
   ['proof', 'Proof'],
-  ['in-ai', 'Inside AI systems'],
-  ['references', 'References'],
+  ['machines', 'Inside AI'],
+  ['uses', 'Uses'],
+  ['story', 'Story'],
+  ['sources', 'Sources'],
 ] as const;
 
-/** The active section is the last one whose top has passed a reading line below the sticky header. */
-function useActiveSection(ids: readonly string[], key: string | undefined) {
-  const [active, setActive] = useState(ids[0]);
+/** The section whose top last passed under the sticky bars. */
+function useActive(key: string | undefined) {
+  const [active, setActive] = useState<string>(SECTIONS[0][0]);
   useEffect(() => {
     let raf = 0;
     const update = () => {
       raf = 0;
-      const line = 140;
-      let current = ids[0];
-      for (const id of ids) {
-        const el = document.getElementById(id);
-        if (el && el.getBoundingClientRect().top <= line) current = id;
-      }
-      // At the very bottom, the last section is active even if it is short.
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = ids[ids.length - 1];
-      setActive(current);
+      let cur: string = SECTIONS[0][0];
+      for (const [id] of SECTIONS) if ((document.getElementById(id)?.getBoundingClientRect().top ?? 1e9) <= 170) cur = id;
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = SECTIONS[SECTIONS.length - 1][0];
+      setActive(cur);
     };
-    const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(update);
-    };
+    const ask = () => { raf ||= requestAnimationFrame(update); };
     update();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    return () => {
-      window.removeEventListener('scroll', onScroll);
-      window.removeEventListener('resize', onScroll);
-      cancelAnimationFrame(raf);
-    };
-  }, [ids, key]);
+    window.addEventListener('scroll', ask, { passive: true });
+    return () => { window.removeEventListener('scroll', ask); cancelAnimationFrame(raf); };
+  }, [key]);
   return active;
 }
-
-const ids = SECTIONS.map(([id]) => id);
 
 export function TheoremPage() {
   const { slug } = useParams();
   const t = slug ? BY_SLUG.get(slug) : undefined;
-  const active = useActiveSection(ids, slug);
+  // Keyed so the object, its dial and the live diagram all reset between theorems.
+  return t ? <Entry key={t.slug} t={t} /> : <NotFound />;
+}
+
+function Entry({ t }: { t: Theorem }) {
+  const room = roomOf(t);
+  const info = OBJECTS[t.viz];
+  const [dial, setDial] = useState(info.dial.rest);
+  const active = useActive(t.slug);
+  useWall(room);
 
   useEffect(() => {
-    if (t) document.title = `${t.title} — Maths Rediscovered`;
-    return () => {
-      document.title = 'Maths Rediscovered — An Archive of Working Theorems';
-    };
+    document.title = `${t.title} — Maths Rediscovered`;
+    return () => { document.title = 'Maths Rediscovered'; };
   }, [t]);
 
-  if (!t) return <NotFound />;
-
   const i = THEOREMS.indexOf(t);
-  const prev = THEOREMS[(i - 1 + THEOREMS.length) % THEOREMS.length];
   const next = THEOREMS[(i + 1) % THEOREMS.length];
   const Viz = VIZ[t.viz];
-  const st = STATUS[t.status];
+  const related = t.related.map((s) => BY_SLUG.get(s)).filter((r): r is Theorem => Boolean(r));
 
   return (
-    <article className="container">
-      <header className="entry-head">
-        <nav className="crumbs" aria-label="Breadcrumb">
-          <Link to="/archive">Archive</Link>
-          <span aria-hidden>/</span>
-          <Link to={`/archive?field=${t.domains[0]}`}>{DOMAINS[t.domains[0]].label}</Link>
-          <span aria-hidden>/</span>
-          <span className="catalog">{t.catalog}</span>
-        </nav>
-        <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
-          <span className="catalog">{t.catalog}</span>
-          <span className={`badge badge-${st.tone}`}>{st.label}</span>
+    <article style={roomVars(room)}>
+      <header className="entry-wall">
+        <div className="wrap">
+          <div className="entry-title">
+            <p><Link to={`/archive?room=${room.id}`}>{room.name}</Link>{t.status === 'open' && ' · open problem'}</p>
+            <h1>{t.title}</h1>
+            <p className="lead"><InlineProse text={t.oneLiner} /></p>
+            <dl>
+              <div><dt>{t.status === 'open' ? 'Posed' : 'Proved'}</dt><dd>{t.yearLabel ?? t.year}</dd></div>
+              <div><dt>{t.status === 'open' ? 'Posed by' : 'Credited to'}</dt><dd>{t.authors.join(', ')}</dd></div>
+              {t.aka && <div><dt>Also called</dt><dd>{t.aka.join(', ')}</dd></div>}
+            </dl>
+          </div>
+          <figure className="entry-object">
+            <ObjectView viz={t.viz} dial={dial} name={t.title} handle zoom={1.1} />
+            <figcaption>
+              <label htmlFor="object-dial">
+                <span>{info.dial.label}</span>
+                <output>{info.dial.read(dial)}</output>
+              </label>
+              <input id="object-dial" type="range" min={info.dial.min} max={info.dial.max} step={info.dial.step} value={dial} onChange={(e) => setDial(Number(e.target.value))} />
+              <p>{info.caption}</p>
+            </figcaption>
+          </figure>
         </div>
-        <h1>{t.title}</h1>
-        {t.aka && <div className="entry-aka">Also known as {t.aka.join(', ')}</div>}
-        <p className="lede"><InlineProse text={t.oneLiner} /></p>
-        <dl className="entry-facts">
-          <div>
-            <dt>{t.status === 'open' ? 'Posed' : 'Established'}</dt>
-            <dd>{t.yearLabel ?? t.year}</dd>
-          </div>
-          <div>
-            <dt>Credited to</dt>
-            <dd>{t.authors.join(', ')}</dd>
-          </div>
-          <div>
-            <dt>Fields</dt>
-            <dd style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-              {t.domains.map((d) => (
-                <Link key={d} className="tag" to={`/archive?field=${d}`}>{DOMAINS[d].label}</Link>
-              ))}
-            </dd>
-          </div>
-        </dl>
       </header>
 
-      <div className="entry-layout">
-        <nav className="toc" aria-label="On this page">
-          <div className="eyebrow">On this page</div>
-          <ol>
-            {SECTIONS.map(([id, label], n) => (
-              <li key={id}>
-                <a href={`#${id}`} className={active === id ? 'active' : undefined} onClick={(e) => {
-                  e.preventDefault();
-                  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
-                }}>
-                  <span className="toc-num">{String(n + 1).padStart(2, '0')}</span>
-                  {label}
-                </a>
-              </li>
-            ))}
-          </ol>
-        </nav>
+      <nav className="entry-nav" aria-label="On this page">
+        <div className="wrap">
+          {SECTIONS.map(([id, label]) => (
+            <a
+              key={id}
+              href={`#${id}`}
+              aria-current={active === id || undefined}
+              onClick={(e) => {
+                // The router owns the URL hash, so scroll rather than navigate.
+                e.preventDefault();
+                document.getElementById(id)?.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth' });
+              }}
+            >
+              {label}
+            </a>
+          ))}
+        </div>
+      </nav>
 
-        <div>
-          <section className="entry-section" id="overview" aria-labelledby="h-overview">
-            <header><span className="num">01</span><h2 id="h-overview">Statement</h2></header>
-            <div className="statement">
-              <div className="eyebrow">{t.status === 'proven' ? 'Theorem' : t.status === 'open' ? 'Conjecture' : 'Statement'}</div>
-              <Tex tex={t.statement} display />
-              {t.statementNote && <div className="statement-note"><InlineProse text={t.statementNote} /></div>}
-            </div>
-            <h3 style={{ fontSize: 20, margin: '6px 0 10px' }}>Intuition</h3>
-            <Prose text={t.intuition} />
-          </section>
+      <section id="statement" className="wrap part statement-part" aria-labelledby="h-statement">
+        <h2 id="h-statement" className="visually-hidden">Statement</h2>
+        <div className="statement">
+          <Tex tex={t.statement} display />
+        </div>
+        <div className="two">
+          <Prose text={t.intuition} />
+          {t.statementNote && <aside><h3>The fine print</h3><Prose text={t.statementNote} /></aside>}
+        </div>
+      </section>
 
-          <section className="entry-section" id="live" aria-labelledby="h-live">
-            <header><span className="num">02</span><h2 id="h-live">Live diagram</h2></header>
-            <div className="viz">
-              <div className="viz-bar">
-                <span className="viz-live">Live · computed in your browser</span>
-                <span className="catalog">{t.catalog} / fig. 1</span>
-              </div>
-              <Suspense fallback={<div style={{ padding: 40 }} className="muted">Loading diagram…</div>}>
-                <Viz />
-              </Suspense>
-              <div className="viz-caption"><InlineProse text={t.vizCaption} /></div>
-            </div>
-          </section>
+      <section id="try" className="part part-soft" aria-labelledby="h-try">
+        <div className="wrap">
+          <h2 id="h-try">Try it</h2>
+          <div className="viz">
+            <Suspense fallback={<div className="viz-wait">Loading the diagram…</div>}><Viz /></Suspense>
+          </div>
+          <div className="viz-caption"><Prose text={t.vizCaption} /></div>
+        </div>
+      </section>
 
-          <section className="entry-section" id="videos" aria-labelledby="h-videos">
-            <header><span className="num">03</span><h2 id="h-videos">Video explainers</h2></header>
-            <div className="videos">
-              {t.videos.map((v) => (
-                <VideoCard key={v.id} video={v} />
-              ))}
-            </div>
-          </section>
+      <section id="proof" className="wrap part" aria-labelledby="h-proof">
+        <h2 id="h-proof">{t.status === 'open' ? 'What has been proved' : 'Proof'}</h2>
+        <div className="lead"><Prose text={t.proof.approach} /></div>
+        <ol className="proof">
+          {t.proof.steps.map((s) => (
+            <li key={s.title}>
+              <h3><InlineProse text={s.title} /></h3>
+              <Prose text={s.body} />
+            </li>
+          ))}
+        </ol>
+        {t.proof.remark && <aside className="remark"><Prose text={t.proof.remark} /></aside>}
+      </section>
 
-          <section className="entry-section" id="history" aria-labelledby="h-history">
-            <header><span className="num">04</span><h2 id="h-history">History</h2></header>
+      <section id="machines" className="part part-wall" aria-labelledby="h-machines">
+        <div className="wrap">
+          <h2 id="h-machines">Inside AI systems</h2>
+          <div className="lead"><Prose text={t.inAI.summary} /></div>
+          <Layers stages={t.inAI.pipeline} />
+          {t.inAI.code && (
+            <details className="code">
+              <summary>{t.inAI.code.caption}</summary>
+              <pre tabIndex={0}><code>{t.inAI.code.source.trim()}</code></pre>
+            </details>
+          )}
+        </div>
+      </section>
+
+      <section id="uses" className="wrap part" aria-labelledby="h-uses">
+        <h2 id="h-uses">Where it is used</h2>
+        <ul className="uses">
+          {t.uses.map((u) => (
+            <li key={u.area}><h3>{u.area}</h3><Prose text={u.detail} /></li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="story" className="part part-soft" aria-labelledby="h-story">
+        <div className="wrap">
+          <h2 id="h-story">Story</h2>
+          <div className="two two-even">
             <Prose text={t.history.summary} />
             <ol className="timeline">
               {t.history.timeline.map((e) => (
-                <li key={e.year + e.event}>
-                  <span className="when">{e.year}</span>
-                  <span className="what"><InlineProse text={e.event} /></span>
-                </li>
+                <li key={e.year + e.event}><b>{e.year}</b><span><InlineProse text={e.event} /></span></li>
               ))}
             </ol>
-          </section>
-
-          <section className="entry-section" id="uses" aria-labelledby="h-uses">
-            <header><span className="num">05</span><h2 id="h-uses">Where it is used</h2></header>
-            <ul className="uses">
-              {t.uses.map((u) => (
-                <li key={u.area}>
-                  <h4>{u.area}</h4>
-                  <Prose text={u.detail} />
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          <section className="entry-section" id="proof" aria-labelledby="h-proof">
-            <header><span className="num">06</span><h2 id="h-proof">Proof</h2></header>
-            <div className="proof">
-              <div className="proof-approach"><Prose text={t.proof.approach} /></div>
-              <ol className="proof-steps">
-                {t.proof.steps.map((s, n) => (
-                  <li key={s.title}>
-                    <details className="proof-step" open={n < 2}>
-                      <summary>{s.title}</summary>
-                      <Prose text={s.body} />
-                    </details>
-                  </li>
-                ))}
-              </ol>
-              {t.status !== 'open' && <div className="qed">∎</div>}
-              {t.proof.remark && (
-                <div className="remark"><Prose text={t.proof.remark} /></div>
-              )}
-            </div>
-          </section>
-
-          <section className="entry-section" id="in-ai" aria-labelledby="h-ai">
-            <header><span className="num">07</span><h2 id="h-ai">Inside AI systems</h2></header>
-            <Prose text={t.inAI.summary} />
-            <ol className="pipeline">
-              {t.inAI.pipeline.map((p, n) => (
-                <li key={p.stage}>
-                  <span className="dot">{n + 1}</span>
-                  <span className="stage">{p.stage}</span>
-                  <Prose text={p.detail} className="prose" />
-                </li>
-              ))}
-            </ol>
-            {t.inAI.code && (
-              <figure className="code-block" style={{ margin: 0 }}>
-                <header>
-                  <span>{t.inAI.code.caption}</span>
-                  <span className="catalog">{t.inAI.code.language}</span>
-                </header>
-                <pre><code>{t.inAI.code.source.trim()}</code></pre>
-              </figure>
-            )}
-          </section>
-
-          <section className="entry-section" id="references" aria-labelledby="h-refs">
-            <header><span className="num">08</span><h2 id="h-refs">References</h2></header>
-            <ol className="refs">
-              {t.references.map((r) => (
-                <li key={r.url}>
-                  <a href={r.url} target="_blank" rel="noreferrer">
-                    {r.label} <IconExternal size={11} />
-                  </a>
-                  <span className="kind">{r.kind}</span>
-                </li>
-              ))}
-            </ol>
-
-            {t.related.length > 0 && (
-              <>
-                <h3 style={{ fontSize: 20, margin: '34px 0 12px' }}>Related entries</h3>
-                <div className="related">
-                  {t.related
-                    .map((s) => BY_SLUG.get(s))
-                    .filter(Boolean)
-                    .map((r) => (
-                      <Link key={r!.slug} to={`/t/${r!.slug}`}>
-                        <span className="catalog">{r!.catalog}</span>
-                        <strong>{r!.title}</strong>
-                      </Link>
-                    ))}
-                </div>
-              </>
-            )}
-
-            <nav className="entry-nav" aria-label="Adjacent entries">
-              <Link to={`/t/${prev.slug}`}>
-                <span className="catalog"><IconArrow dir="left" size={11} /> {prev.catalog}</span>
-                <strong>{prev.title}</strong>
-              </Link>
-              <Link to={`/t/${next.slug}`} className="next">
-                <span className="catalog">{next.catalog} <IconArrow size={11} /></span>
-                <strong>{next.title}</strong>
-              </Link>
-            </nav>
-          </section>
+          </div>
+          <h3 className="videos-head">Watch it explained</h3>
+          <div className="videos">{t.videos.map((v) => <VideoCard key={v.id} video={v} />)}</div>
         </div>
-      </div>
+      </section>
+
+      <section id="sources" className="wrap part" aria-labelledby="h-sources">
+        <h2 id="h-sources">Sources</h2>
+        <ul className="refs">
+          {t.references.map((r) => (
+            <li key={r.url}><a href={r.url} target="_blank" rel="noreferrer">{r.label} <IconExternal size={13} /></a></li>
+          ))}
+        </ul>
+      </section>
+
+      {related.length > 0 && (
+        <section className="wrap part related" aria-labelledby="h-related">
+          <h2 id="h-related">Close by</h2>
+          <ul>
+            {related.map((r) => (
+              <li key={r.slug} style={roomVars(roomOf(r))}>
+                <Link to={`/t/${r.slug}`}><ObjectView viz={r.viz} name={r.title} /><b>{r.title}</b></Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <Link className="entry-next" to={`/t/${next.slug}`} style={roomVars(roomOf(next))}>
+        <span className="wrap"><span>Next in the collection</span><b>{next.title} <IconArrow size={30} /></b></span>
+      </Link>
     </article>
   );
 }

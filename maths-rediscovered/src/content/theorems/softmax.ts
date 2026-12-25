@@ -58,7 +58,7 @@ Physicists met this first: a system in contact with a heat bath at temperature $
         body: t`The objective is at most $T\log Z = T\log\sum_j e^{z_j/T}$, attained uniquely at $p = q = \operatorname{softmax}(z/T)$.`,
       },
       {
-        title: 'Limits in $T$',
+        title: t`Limits in $T$`,
         body: t`If $z_1$ is the unique maximum, $q_1 = 1/\big(1+\sum_{j>1}e^{-(z_1-z_j)/T}\big)\to 1$ as $T\to 0$. As $T\to\infty$, $e^{z_i/T}\to 1$ for every $i$, so $q\to$ uniform.`,
       },
     ],

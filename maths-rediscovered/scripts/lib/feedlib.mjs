@@ -19,7 +19,7 @@ export const DOMAINS = [
 /** Keyword → domain map. Patterns are matched case-insensitively on title + summary. */
 const DOMAIN_RULES = [
   ['llm-training', /\b(language model|llms?\b|transformer|pre-?train|fine-?tun|rlhf|scaling law|tokeni[sz]|distillation|in-context)/i],
-  ['llm-inference', /\b(decoding|sampling|inference|attention|kv[- ]cache|speculative|quanti[sz]ation|retrieval|context length|positional)/i],
+  ['llm-inference', /\b(decoding|token sampling|llm inference|attention (mechanism|head|layer)|self-attention|kv[- ]cache|speculative|quanti[sz]ation|retrieval[- ]augmented|context (length|window)|positional (encoding|embedding))/i],
   ['optimization', /\b(optimi[sz]ation|gradient|convex|stochastic approximation|sgd\b|adam\b|convergence rate|saddle|non-?convex|loss landscape)/i],
   ['probability', /\b(probabilit|random|stochastic|martingale|concentration|markov chain|brownian|central limit|bayes|statistic|estimator|hypothesis test)/i],
   ['information-theory', /\b(entropy|information[- ]theor|mutual information|compression|coding theorem|channel capacity|kullback|divergence)/i],
@@ -178,13 +178,21 @@ export function finalise(item, now = new Date()) {
  * Picks today's items: relevant ones only, unseen in previous days, capped per
  * source so the feed stays varied.
  */
+const CURATED = new Set(['journalism', 'journal', 'research-blog']);
+
 export function selectDaily(rawItems, { seenIds = new Set(), now = new Date(), caps = {}, maxItems = 14, minScore = 4 } = {}) {
   const perSource = {};
   const seen = new Set(seenIds);
   return rawItems
     .filter((i) => i.title && /^https:\/\//.test(i.url))
+    .filter((i) => {
+      // Edited sources (journalism, journals, research blogs) are already maths-focused: keep them.
+      if (CURATED.has(i.sourceKind)) return true;
+      // Preprints and paper digests must state a mathematical result and touch an archive field.
+      const { domains, mathSignal } = classify(i);
+      return mathSignal > 0 && domains.length > 0 && score(i, now) >= minScore;
+    })
     .map((i) => finalise(i, now))
-    .filter((i) => i.domains.length > 0 && i.score >= minScore)
     .sort((a, b) => b.score - a.score)
     .filter((i) => {
       if (seen.has(i.id)) return false;

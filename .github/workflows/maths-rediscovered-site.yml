@@ -66,6 +66,8 @@ jobs:
           cache-dependency-path: maths-rediscovered/package-lock.json
       - run: npm ci
       - run: npm test
+      - name: Check every 3D object
+        run: npm run test:objects
       - name: Build
         run: npm run build
         env:

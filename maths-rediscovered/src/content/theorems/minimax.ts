@@ -57,7 +57,7 @@ This is why penalty takers mix their shots and why poker players must bluff at t
         body: t`Let $\bar x = \frac1T\sum x_t$, $\bar y = \frac1T\sum y_t$. Then $\min_y\max_x x^\top Ay\le\max_x x^\top A\bar y = \max_x\frac1T\sum_t x^\top Ay_t\le\frac1T\sum_t x_t^\top Ay_t+\epsilon_T = \frac1T\sum_t\min_y x_t^\top Ay+\epsilon_T\le\min_y\bar x^\top Ay+\epsilon_T\le\max_x\min_y x^\top Ay+\epsilon_T$. (The penultimate step: a minimum of a sum is at least the sum of minima.)`,
       },
       {
-        title: 'Let $T\to\infty$',
+        title: t`Let $T\to\infty$`,
         body: t`$\epsilon_T\to0$, so $\min_y\max_x\le\max_x\min_y$. Together with weak duality, equality holds; $\bar x$ and $\bar y$ are $\epsilon_T$-optimal strategies.`,
       },
     ],

@@ -30,69 +30,34 @@ export function Layout({ children }: { children: ReactNode }) {
   return (
     <>
       <a href="#main" className="skip-link">Skip to content</a>
-      <header className="masthead">
-        <div className="container masthead-inner">
-          <Link to="/" className="brand" aria-label="Maths Rediscovered — home">
-            <span className="brand-mark">Maths <em>Rediscovered</em></span>
-            <span className="brand-sub">An archive of working theorems</span>
-          </Link>
-          <nav className="nav" aria-label="Primary">
-            <NavLink to="/" end>
-              <span className="nav-label-long">Today's findings</span>
-              <span className="nav-label-short">Today</span>
-            </NavLink>
-            <NavLink to="/archive">Archive</NavLink>
-            <NavLink to="/saved">
-              Saved{savedCount > 0 && <span className="count">{savedCount}</span>}
-            </NavLink>
+      <header className="bar">
+        <div className="wrap">
+          <Link to="/" className="mark">Maths Rediscovered</Link>
+          <nav aria-label="Main">
+            <NavLink to="/" end>Today</NavLink>
+            <NavLink to="/archive" className={({ isActive }) => (isActive || pathname.startsWith('/t/') ? 'active' : '')}>Collection</NavLink>
+            <NavLink to="/saved">Saved{savedCount > 0 && <span className="count" key={savedCount}>{savedCount}</span>}</NavLink>
             <NavLink to="/about">About</NavLink>
           </nav>
-          <button
-            className="icon-btn"
-            onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-            aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
-            title="Toggle theme"
-          >
-            {theme === 'dark' ? <IconSun /> : <IconMoon />}
+          <button className="theme" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}>
+            {theme === 'dark' ? <IconSun size={18} /> : <IconMoon size={18} />}
           </button>
         </div>
       </header>
       <main id="main">{children}</main>
-      <footer className="footer">
-        <div className="container footer-grid">
-          <div>
-            <div className="brand-mark" style={{ fontSize: 18, color: 'var(--ink)' }}>
-              Maths <em>Rediscovered</em>
-            </div>
-            <p style={{ maxWidth: '46ch' }}>
-              A curated library of the theorems that quietly run modern AI, markets and game-playing systems — each with
-              its history, a proof, a live diagram and primary references.
-            </p>
-          </div>
-          <div>
-            <h4>Library</h4>
-            <ul>
-              <li><Link to="/archive">Full catalogue</Link></li>
-              <li><Link to="/">Today's findings</Link></li>
-              <li><Link to="/saved">Your saved items</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h4>Project</h4>
-            <ul>
-              <li><Link to="/about">How curation works</Link></li>
-              <li>
-                <a href={`${SITE.repoUrl}/tree/HEAD/${SITE.appDir}`} target="_blank" rel="noreferrer">
-                  <IconGithub size={12} /> Source on GitHub
-                </a>
-              </li>
-              <li>
-                <a href={`${SITE.repoUrl}/issues?q=label%3A${SITE.submissionLabel}`} target="_blank" rel="noreferrer">
-                  Review queue
-                </a>
-              </li>
-            </ul>
-          </div>
+      <footer className="foot">
+        <div className="wrap">
+          <p><b>Maths Rediscovered</b> The theorems behind language models, markets and game engines, each with a proof, its history and an object to turn over in your hands.</p>
+          <ul>
+            <li><Link to="/">Today’s findings</Link></li>
+            <li><Link to="/archive">The collection</Link></li>
+            <li><Link to="/saved">Saved</Link></li>
+            <li><Link to="/about">How it works</Link></li>
+          </ul>
+          <ul>
+            <li><a href={`${SITE.repoUrl}/tree/HEAD/${SITE.appDir}`} target="_blank" rel="noreferrer"><IconGithub size={14} /> Source code</a></li>
+            <li><a href={`${SITE.repoUrl}/issues?q=label%3A${SITE.submissionLabel}`} target="_blank" rel="noreferrer">Findings under review</a></li>
+          </ul>
         </div>
       </footer>
     </>

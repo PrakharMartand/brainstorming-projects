@@ -44,7 +44,7 @@ Practical reinforcement learning — Q-learning, DQN, temporal-difference value 
         body: t`For any functions $f,g$ of $a$: $|\max_a f(a) - \max_a g(a)|\le\max_a|f(a)-g(a)|$. (If $\max f\ge\max g$, then $\max f - \max g = f(a^\star) - \max g\le f(a^\star)-g(a^\star)$ where $a^\star$ maximises $f$.)`,
       },
       {
-        title: '$\mathcal T$ is a $\gamma$-contraction',
+        title: t`$\mathcal T$ is a $\gamma$-contraction`,
         body: t`For each $s$: $|(\mathcal TV)(s)-(\mathcal TW)(s)|\le\max_a\gamma\big|\sum_{s'}P(s'\mid s,a)(V(s')-W(s'))\big|\le\gamma\|V-W\|_\infty$, because the $P(\cdot\mid s,a)$ are probability weights. Take the sup over $s$.`,
       },
       {

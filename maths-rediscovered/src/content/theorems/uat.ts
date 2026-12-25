@@ -52,7 +52,7 @@ The theorem is an existence result. It says nothing about how many neurons are n
         body: t`Choose $\eta < 1/(2N)$ so windows do not overlap. Inside the window of $t_i$, only the $i$-th term is mid-switch and it moves between $s$'s two neighbouring values, which differ by less than $\varepsilon/2$; all other terms are within $\delta$ of their steps. Choosing $\delta$ small and $k$ large gives $\|s-g\|_\infty < \varepsilon/2$, hence $\|f-g\|_\infty<\varepsilon$. And $g$ is a one-hidden-layer network with $N$ units.`,
       },
       {
-        title: 'Lift to $d$ dimensions via ridge functions',
+        title: t`Lift to $d$ dimensions via ridge functions`,
         body: t`Functions $\cos(w^\top x)$ and $\sin(w^\top x)$ form an algebra that separates points, so by Stone–Weierstrass their linear span is dense in $C(K)$. Each is a ridge function $h(w^\top x)$ of one variable, and step 1–3 approximate $h$ on the bounded interval $\{w^\top x: x\in K\}$ by a sum of $\sigma(k(w^\top x - t))$. Summing gives a one-hidden-layer network approximating $f$ uniformly on $K$.`,
       },
     ],

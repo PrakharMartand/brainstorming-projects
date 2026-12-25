@@ -5,6 +5,7 @@ import { SITE } from '../lib/config';
 import { savedStore } from '../lib/store';
 import { githubFormUrl, submitViaEndpoint } from '../lib/submissions';
 import { IconGithub } from './Icons';
+import { MathText } from './Prose';
 
 /**
  * Shown after a reader saves a finding. Saving is local and instant; proposing
@@ -47,8 +48,7 @@ export function ProposeModal({ item, onClose }: { item: FeedItem; onClose: () =>
     <div className="modal-backdrop" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
       <div className="modal" role="dialog" aria-modal="true" aria-labelledby="propose-title">
         <header>
-          <div className="eyebrow">Saved to your library</div>
-          <h2 id="propose-title">{done ? 'Proposal filed' : 'Add it to the public archive too?'}</h2>
+          <h2 id="propose-title">{done ? (done.issue ? 'Proposal filed' : 'One step left') : 'Saved. Add it to the archive too?'}</h2>
         </header>
         <div className="modal-body">
           {done ? (
@@ -57,7 +57,7 @@ export function ProposeModal({ item, onClose }: { item: FeedItem; onClose: () =>
                 {done.issue ? (
                   <>Review issue <a href={`${SITE.repoUrl}/issues/${done.issue}`} target="_blank" rel="noreferrer">#{done.issue}</a> was opened for the maintainers.</>
                 ) : (
-                  <>A pre-filled review issue opened in a new tab — press <strong>Create</strong> there to file it.</>
+                  <>A pre-filled review issue opened in a new tab. Press <strong>Create</strong> there to file it.</>
                 )}
               </p>
               <p>You can follow its review status any time from <Link to="/saved" onClick={onClose}>Saved</Link>. Once it is approved and merged it appears in the archive for everyone.</p>
@@ -65,18 +65,15 @@ export function ProposeModal({ item, onClose }: { item: FeedItem; onClose: () =>
           ) : (
             <>
               <p>
-                <strong>{item.title}</strong> is now in your personal library on this device. You can also propose it for
-                the shared archive:
+                <strong><MathText text={item.title} /></strong> is kept in this browser. You can also propose it for everyone:
               </p>
               <ol>
-                <li>A review issue is filed on the project's GitHub repository.</li>
-                <li>A maintainer checks the source and labels it <em>approved</em>.</li>
-                <li>A bot opens a pull request adding the entry; when it merges, the entry goes live.</li>
+                <li>A review request opens on the project’s GitHub page.</li>
+                <li>A maintainer checks the source.</li>
+                <li>Once approved, it joins the archive.</li>
               </ol>
               {!SITE.submitEndpoint && (
-                <p className="muted" style={{ fontSize: 13 }}>
-                  Filing uses a pre-filled GitHub issue form, so you will need a GitHub account.
-                </p>
+                <p className="muted">You will need a GitHub account: the form opens there, already filled in.</p>
               )}
               {error && <p style={{ color: 'var(--accent)' }}>{error}</p>}
             </>
@@ -84,12 +81,12 @@ export function ProposeModal({ item, onClose }: { item: FeedItem; onClose: () =>
         </div>
         <footer>
           {done ? (
-            <button ref={firstBtn} className="btn btn-primary" onClick={onClose}>Done</button>
+            <button ref={firstBtn} className="btn btn-ink" onClick={onClose}>Done</button>
           ) : (
             <>
-              <button ref={firstBtn} className="btn btn-ghost" onClick={onClose}>Keep it private</button>
-              <button className="btn btn-primary" onClick={propose} disabled={busy}>
-                <IconGithub size={14} /> {busy ? 'Filing…' : 'Propose for the archive'}
+              <button ref={firstBtn} className="btn btn-quiet" onClick={onClose}>Keep it private</button>
+              <button className="btn btn-ink" onClick={propose} disabled={busy}>
+                <IconGithub size={14} /> {busy ? 'Filing…' : 'Propose it'}
               </button>
             </>
           )}

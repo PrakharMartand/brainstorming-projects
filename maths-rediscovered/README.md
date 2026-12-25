@@ -3,45 +3,47 @@
 An archive library of the theorems that quietly run modern AI, trading systems and game engines — plus a daily
 feed of new, reliable mathematical findings that readers can save and propose for the archive.
 
-Every archive entry contains:
+## The idea
 
-| Section | What it holds |
+In the 1880s, universities bought sets of plaster models of mathematical surfaces so that students could turn a theorem
+over in their hands. Every theorem here is a 3D object in that spirit, computed in the browser from its own equations.
+Plaster is the setting; **red is always what the theorem asserts**. Each object has one dial, and moving it recomputes
+the shape.
+
+## The seven rooms
+
+| Room | Theorems (and what the object is) |
 | --- | --- |
-| Statement | The formal statement (KaTeX) and a plain-language intuition |
-| Live diagram | An interactive model computed in the browser — sliders, simulations, solvers |
-| Video explainers | Click-to-load YouTube explainers (no third-party player loads until you press play) |
-| History | A short history plus a dated timeline |
-| Where it is used | Real-world uses across AI, finance, games and engineering |
-| Proof | A complete proof where it fits, otherwise a faithful outline with the key estimates |
-| Inside AI systems | A step-by-step pipeline showing where the result does work in production, with a code sketch |
-| References | Original papers (DOI / arXiv), textbooks and lecture notes |
+| Chance | Bayes (blocks of probability), central limit theorem (a ridge becoming a bell), Hoeffding (a narrowing horn), Markov chains / PageRank (columns of time spent) |
+| Information | Shannon source coding (a Huffman tree hung as a balanced mobile), KL divergence (the cost, point by point), softmax (the peak of score + temperature × entropy) |
+| Learning | Universal approximation (steps fitting a surface), backpropagation (rods as thick as their gradient), gradient descent (a path down a valley) |
+| Space | Eckart–Young (an egg and what survives of it), Johnson–Lindenstrauss (a cloud and its shadow), rotary position embedding (a double helix) |
+| Strategy | Bellman (value as terrain), UCB (columns and masts), minimax (the saddle of a penalty kick), Zermelo (the three fates of chess) |
+| Markets | Kelly (the ridge of best stakes), Itô and Black–Scholes (a price sheet unbending) |
+| Limits | P versus NP, still open (a maze and its route) |
 
-## The catalogue (20 entries)
+## Pages
 
-| No. | Entry | Live diagram |
-| --- | --- | --- |
-| MR-001 | Bayes' theorem | Area diagram of base-rate effects (LLM detector, diagnostics, spam) |
-| MR-002 | Central limit theorem | Standardised sample means vs. the normal curve, with Berry–Esseen bound |
-| MR-003 | Hoeffding's inequality | 40 simulated benchmark runs inside the confidence band |
-| MR-004 | Markov chain convergence (Perron–Frobenius) | PageRank random surfer converging to π |
-| MR-005 | Shannon's source coding theorem | Live Huffman coding; block coding approaching entropy |
-| MR-006 | Gibbs' inequality & KL divergence | Forward vs. reverse KL fits (mass-covering vs. mode-seeking) |
-| MR-007 | Softmax as the maximum-entropy distribution | Next-token temperature + nucleus sampling |
-| MR-008 | Universal approximation theorem | The constructive proof: steep sigmoids tracing a target |
-| MR-009 | Backpropagation & the cheap gradient principle | Computational graph with forward/backward values and a finite-difference check |
-| MR-010 | Convergence of gradient descent | Ill-conditioned bowl, step size, momentum, and the O(1/k) bound |
-| MR-011 | Eckart–Young–Mirsky theorem | In-browser SVD of an image; measured error = tail energy |
-| MR-012 | Johnson–Lindenstrauss lemma | Random projection of 1,000-D points, distortion histogram |
-| MR-013 | Rotary position embedding identity (RoPE) | Rotating q/k vectors; shift invariance; long-range decay |
-| MR-014 | Bellman optimality via Banach's fixed point | Value iteration on a slippery gridworld, γᵏ contraction |
-| MR-015 | Logarithmic regret of UCB (Lai–Robbins) | UCB1 vs. ε-greedy vs. greedy regret curves |
-| MR-016 | Von Neumann's minimax theorem | Mixed-strategy lower envelope for 2×2 zero-sum games |
-| MR-017 | Zermelo's theorem (determinacy of chess) | Tic-tac-toe solved by backward induction; alpha–beta savings |
-| MR-018 | The Kelly criterion | Growth-rate curve and simulated half/full/double-Kelly bettors |
-| MR-019 | Itô's lemma & Black–Scholes | GBM paths and Monte Carlo converging to the closed form |
-| MR-020 | P versus NP (and Cook–Levin) — *open* | 3-SAT: instant verification vs. exponential search |
+- **Today** (`/`): the whole collection on plinths, which you drag through; the day's findings as coloured slabs, with
+  the past week one click away; the rooms as a corridor of doorways.
+- **Collection** (`/archive`): room by room, or as a list, with search.
+- **A theorem** (`/t/<slug>`): the object with its dial, the formal statement and intuition, an interactive diagram, the
+  proof, where it sits inside AI systems, uses, history and videos, and sources.
+- **Saved** (`/saved`): your bookmarks and the review progress of anything you proposed.
 
-Entries live in `src/content/theorems/*.ts` (typed by `src/types.ts`); diagrams in `src/viz/` (one lazy-loaded chunk each).
+## Where things live
+
+| Path | What it holds |
+| --- | --- |
+| `src/content/theorems/*.ts` | The entries, typed by `src/types.ts` |
+| `src/content/rooms.ts` | Rooms, their colours, and which room each theorem and finding belongs to |
+| `src/content/objects.ts` | Each object's caption, dial and resting view |
+| `src/three/models.ts` | The maths and geometry of all 20 objects |
+| `src/three/engine.ts` | One shared WebGL renderer; draws only when something changes |
+| `src/viz/` | The interactive 2D diagrams, one lazily loaded chunk each |
+| `public/objects/` | Pre-rendered pictures shown while WebGL loads or where it is missing |
+
+Adding a theorem is type-checked end to end: without a room, an object and a caption, the build fails.
 
 ## Daily findings
 
@@ -79,6 +81,8 @@ deploys. The committed feed is a manually verified seed until the first schedule
 npm install
 npm run dev          # http://localhost:5173
 npm test             # feed parser + intake validation tests
+npm run test:objects # builds every 3D object across its dial range
+npm run objects      # re-render public/objects/ after changing a model (needs Playwright)
 npm run build        # type-check and production build into dist/
 npm run feed:fetch   # refresh content/daily/feed.json from the live sources
 ```

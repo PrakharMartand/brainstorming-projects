@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T06:39:02.973Z",
+  "generatedAt": "2026-12-25T13:58:07.818Z",
   "sources": [
     {
       "name": "Quanta Magazine",
       "url": "https://api.quantamagazine.org/feed/",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "Terence Tao's blog",
@@ -23,216 +23,1055 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 8
+      "count": 39
     }
   ],
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-25",
       "items": [
         {
-          "id": "fd-84fc544efe",
-          "title": "Distributionally Robust Regret in Linear-Quadratic Control",
-          "summary": "We study the finite-horizon linear-quadratic regulator (LQR) problem with known dynamics, fully observed states, and disturbances drawn independently from one unknown law shared across stages. Admissible laws have mean and covariance in a Gelbrich ball around nominal moments. We evaluate a policy by its worst-case ex-ante regret, defined as the supremum over admissible laws of the difference between its expected total cost and that of the optimal causal controller that knows the law.",
-          "url": "https://arxiv.org/abs/2612.17705",
+          "id": "fd-3b54bae76b",
+          "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+          "summary": "In sequential decision-making tasks, such as adaptive clinical trials, we aim to identify a reward-maximising policy over possible decisions while abiding by safety and resource constraints, which might not be known a priori. We study these problems in terms of identifying a safe and optimal policy with a fixed confidence level in the multi-armed bandit setting, where pulling each arm yields correlated, noisy reward and cost signals. First, we characterise the statistical instability of exactly identifying the safely optimal policy.",
+          "url": "https://arxiv.org/abs/2612.41198",
           "source": "arXiv",
           "sourceKind": "preprint",
           "authors": [
-            "Lukas-Benedikt Fiechtner",
-            "Jose Blanchet"
+            "Udvas Das",
+            "Achraf Azize",
+            "Debabrota Basu"
           ],
-          "published": "2026-12-10T21:49:25.000Z",
+          "published": "2026-12-24T16:16:29.000Z",
           "tags": [
             "optimality",
-            "lemma",
-            "counterexample"
-          ],
-          "domains": [
-            "optimization",
-            "linear-algebra",
-            "reinforcement-learning",
-            "games"
-          ],
-          "score": 9.8
-        },
-        {
-          "id": "fd-ab14205ec8",
-          "title": "Second-Order Asymptotics of the Maximum Weighted Sum Rate for Discrete Memoryless Multiple-Access Channels",
-          "summary": "We characterize the second-order asymptotics for the weighted sum rate for a broad class of two-user discrete memoryless multiple-access channels. For every fixed average error probability $\\varepsilon\\in(0,1)$, our converse matches the second-order inner bound derived by Scarlett et al. (IEEE Trans. on Inform. Th., 2015) using constant composition codes. The main difficulty in the converse is to exploit the independence of the two users' codewords while controlling the dependence between symbols within each codeword.",
-          "url": "https://arxiv.org/abs/2612.18352",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Recep Can Yavas",
-            "Vincent Y. F. Tan"
-          ],
-          "published": "2026-12-11T11:18:36.000Z",
-          "tags": [
-            "bounds"
+            "bounds",
+            "proof"
           ],
           "domains": [
             "llm-inference",
             "probability",
             "information-theory",
-            "linear-algebra"
+            "reinforcement-learning"
           ],
-          "score": 9.129
+          "score": 11.197
         },
         {
-          "id": "fd-f5f9c01cba",
-          "title": "Quantitative Particle Approximation of Equilibrium for Density-Dependent Diffusions",
-          "summary": "We study a quantitative particle approximation of the stationary law $π$ of density-dependent diffusions with radial confinement. Our construction uses clipped polynomial approximations based on leave-one-out annular counts. Under suitable assumptions on the coefficients, we bound the Rényi divergence of the $N$-interacting particle law relative to $π^{\\otimes N}$, showing that the contribution of the initial discrepancy decays exponentially in time, while the sampling and reconstruction errors are uniformly bounded in time.",
-          "url": "https://arxiv.org/abs/2612.18962",
+          "id": "fd-bcc93829b4",
+          "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+          "summary": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget.",
+          "url": "https://arxiv.org/abs/2612.40434",
           "source": "arXiv",
           "sourceKind": "preprint",
           "authors": [
-            "Denis Belomestny",
-            "Ekaterina Morozova"
+            "Sebastian Sonntag"
           ],
-          "published": "2026-12-11T18:26:51.000Z",
+          "published": "2026-12-24T06:49:26.000Z",
           "tags": [
             "bounds",
-            "proof",
-            "inequality"
-          ],
-          "domains": [
-            "llm-inference",
-            "information-theory",
-            "games"
-          ],
-          "score": 8.928
-        },
-        {
-          "id": "fd-d9a00d1386",
-          "title": "Best Arm Identification with Biased Contexts",
-          "summary": "We study active mitigation of selection bias in statistical learning. That is sequential maximization over a set $\\mathcal{A}$ of the expectation of a reward function $R(a,X)$ w.r.t. a r.v. $X$ drawn from a target distribution $P_T$ possibly different from the (supposedly dominating) source distribution $P_S$ under which rewards are observed.",
-          "url": "https://arxiv.org/abs/2612.18944",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "James Cheshire",
-            "Stephan Clémençon"
-          ],
-          "published": "2026-12-11T18:11:39.000Z",
-          "tags": [
-            "bounds",
+            "hypothesis",
             "proof",
             "optimality"
           ],
           "domains": [
-            "optimization",
             "probability",
-            "reinforcement-learning",
+            "games",
+            "finance",
             "complexity"
           ],
-          "score": 8.521
+          "score": 10.935
         },
         {
-          "id": "fd-b97c1b1044",
-          "title": "CRYSTAL: Cluster-geometry-inspired Spectral Algorithm for Binary Latent Feature Models",
-          "summary": "Binary latent feature models arise in many statistical settings, including educational cognitive diagnosis, recommendation systems, ecology, and overlapping community detection. Each observational unit may simultaneously possess multiple latent features, leading to up to $2^K$ distinct latent profiles given $K$ binary features. This combinatorial structure creates prohibitive computational and statistical challenges, and existing likelihood-based or Bayesian methods struggle with even moderate latent dimensions.",
-          "url": "https://arxiv.org/abs/2612.18930",
+          "id": "fd-14f1953503",
+          "title": "The Zhang-Yeung Inequality via Convexity and Optimal Transport",
+          "summary": "Zhang and Yeung's ingenious 1998 proof of the first unconditional non-Shannon-type information inequality passes from four random variables to six. The inequality itself gives little indication of how to choose the two auxiliary variables. We give two proofs within a common variational framework. We factor the joint law into an input distribution and a channel and vary one factor at a time. Fixing the channel reveals a convexity property implicit in both the original proof and the single-copy proof of Dougherty, Freiling, and Zeger.",
+          "url": "https://arxiv.org/abs/2612.41194",
           "source": "arXiv",
           "sourceKind": "preprint",
           "authors": [
-            "Yuqi Gu",
-            "Chengzhu Huang",
-            "Zhiyu Xu"
+            "Fan Cheng",
+            "Raymond W. Yeung",
+            "Yun Shen",
+            "Kenneth W. Shum",
+            "Sheng Yang",
+            "Lin Zhou"
           ],
-          "published": "2026-12-11T18:01:37.000Z",
+          "published": "2026-12-24T16:10:23.000Z",
           "tags": [
-            "provable",
+            "inequality",
+            "optimality",
             "proof",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 9.995
+        },
+        {
+          "id": "fd-4e276be516",
+          "title": "Geometric Ricci condition for free difference quotients",
+          "summary": "We study the free difference quotient Laplacian associated with a self-adjoint tuple admitting Lipschitz conjugate variables in the sense of Dabrowski (2014). We prove that the intrinsic curvature-dimension condition $\\mathrm{CD}(K,\\infty)$, introduced by the first author (2026) and expressed as a lower bound on the noncommutative Jacobian of the conjugate variables, implies the geometric Ricci condition $\\mathrm{GRic}(K)$ in the sense of Li, Junge and LaRacuente (2025).",
+          "url": "https://arxiv.org/abs/2612.40824",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Charles-Philippe Diez",
+            "Melchior Wirth"
+          ],
+          "published": "2026-12-24T11:35:18.000Z",
+          "tags": [
+            "proof",
+            "bounds",
+            "inequality"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 9.867
+        },
+        {
+          "id": "fd-272379c771",
+          "title": "Score-Only Sampling with Squared-Logarithmic Query Complexity",
+          "summary": "We study sampling using estimates of the scores of Gaussian-smoothed data distributions, with mean-square error measured under the true smoothed distributions. For any target on $\\mathbb R^d$ with a known finite second-moment bound $M_2^2$ and any $0<δ<\\frac 14$, we construct a sampler with deterministic query complexity $O\\!\\left(dL+\\min\\left\\{d,D_*+L\\right\\}L^2\\right)$, where $L=\\log\\frac{ed(1+M_2^2)}δ$ and $D_*\\in[1,d]$ bounds the covering parameter at the final noise level.",
+          "url": "https://arxiv.org/abs/2612.40584",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Qihui Ge",
+            "Zhihua Zhang"
+          ],
+          "published": "2026-12-24T08:40:57.000Z",
+          "tags": [
             "bounds"
           ],
           "domains": [
             "llm-inference",
             "probability",
-            "linear-algebra"
+            "complexity"
           ],
-          "score": 8.116
+          "score": 9.786
         },
         {
-          "id": "fd-282e4d5b03",
-          "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
-          "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training.",
-          "url": "https://arxiv.org/abs/2612.18631",
+          "id": "fd-1ed9ae6783",
+          "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+          "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation.",
+          "url": "https://arxiv.org/abs/2612.39594",
           "source": "Hugging Face Daily Papers",
           "sourceKind": "paper-digest",
           "authors": [
-            "Hikari Otsuka",
-            "Daiki Chijiwa",
-            "Daichi Fujiki",
-            "Susumu Takeuchi",
-            "Masato Motomura"
+            "Kazuki Fujii",
+            "Hayate Iso",
+            "Yueying Li",
+            "Pavani Majety",
+            "Pantea Zardoshti",
+            "Zichao Yue",
+            "Shreya Gupta",
+            "Rahul Raman",
+            "Akash Mehra",
+            "Parth Mannan",
+            "Terry Kong",
+            "Jon Barker"
           ],
-          "published": "2026-12-11T00:00:00.000Z",
+          "published": "2026-12-23T00:00:00.000Z",
           "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "probability"
+          ],
+          "score": 8.179
+        },
+        {
+          "id": "fd-aad0577e95",
+          "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+          "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome.",
+          "url": "https://arxiv.org/abs/2612.39173",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Haobo Li",
+            "Yanhong Zeng",
+            "Zeyu Lou",
+            "ZePeng Lin",
+            "Haoran Qian",
+            "Qin Zhao",
+            "Zhihao Xie",
+            "Yujun Shen",
+            "Zhipeng Zhang"
+          ],
+          "published": "2026-12-24T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "reinforcement-learning"
+          ],
+          "score": 7.245
+        },
+        {
+          "id": "fd-8c9ce31a50",
+          "title": "Nesterov Policy Optimization",
+          "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.",
+          "url": "https://arxiv.org/abs/2612.41057",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yuzhong Zhao",
+            "Lingjie Jiang",
+            "Yilin Jia",
+            "Xun Wu",
+            "Daixuan Cheng",
+            "Tengchao Lv",
+            "Zhiliang Peng",
+            "Shaohan Huang",
+            "Li Dong",
+            "Lei Cui",
+            "Furu Wei"
+          ],
+          "published": "2026-12-24T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "reinforcement-learning"
+          ],
+          "score": 7.245
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "fd-e11dd94061",
+          "title": "Renewable sparse tensor-on-tensor regression with modewise subspace correction",
+          "summary": "Low-rank tensor regression reduces coefficient complexity but leaves the quadratic storage cost of historical Gram matrices unresolved. We propose modewise renewable tensor regression with subspace correction (MRT-SC) for sparse tensor-on-tensor regression with streaming data. Combining additive modewise second moments with empirical Gram actions on a fixed multilinear subspace yields a positive semidefinite Gram surrogate that preserves the loss and gradient along retained directions, maintains range compatibility under singular designs and enables matrix-free computation.",
+          "url": "https://arxiv.org/abs/2612.39497",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Wenxing Guo",
+            "Linglong Kong",
+            "Bei Jiang",
+            "Hongsheng Dai"
+          ],
+          "published": "2026-12-23T16:54:28.000Z",
+          "tags": [
+            "bounds",
             "proof"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory",
+            "linear-algebra",
+            "finance",
+            "complexity"
+          ],
+          "score": 13.214
+        },
+        {
+          "id": "fd-8676e910e2",
+          "title": "Minimax Convergence Rates for Synchronous RVI Q-learning in Weakly Communicating MDPs",
+          "summary": "We study the finite-time performance of synchronous relative value iteration (RVI) $Q$-learning on finite average-reward Markov decision processes (MDPs). The previous best bound on the expected suboptimality of the greedy policy with respect to the last $Q$-iterate was $O(n^{-1/10+ε})$, $ε>0$, for unichain MDPs. We improve on this result in three ways. First, with stepsizes $α_n=(n+K_0)^{-2/3}$, we sharpen the rate to $O(\\sqrt{\\log(|\\mathcal{S}||\\mathcal{A}|)}\\,(1+\\log(n))\\,n^{-1/6})$, where $|\\mathcal{S}|$ and $|\\mathcal{A}|$ are the numbers of states and actions.",
+          "url": "https://arxiv.org/abs/2612.38720",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Avik Kar",
+            "Siddharth Chandak",
+            "Rahul Singh",
+            "Shalabh Bhatnagar"
+          ],
+          "published": "2026-12-23T09:44:22.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 12.215
+        },
+        {
+          "id": "fd-c806e948a9",
+          "title": "Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning",
+          "summary": "With Riemannian flow matching, a vision-language-action policy can learn end-effector rotations directly on the rotation group. Improving such a policy through reinforcement learning requires a way to use its rotational flow as the reference for critic-guided updates. Direct application of Euclidean Q-adjoint matching poses two difficulties. Its Gaussian sampling rule depends on the probability path used during training, and its backward equation omits the rotation of the frame in which angular velocities are expressed.",
+          "url": "https://arxiv.org/abs/2612.38580",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Wuhao Wang",
+            "Aoxiang Liu",
+            "Zhiyong Chen"
+          ],
+          "published": "2026-12-23T08:33:44.000Z",
+          "tags": [
+            "riemann",
+            "proof",
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "reinforcement-learning",
+            "complexity"
+          ],
+          "score": 11.382
+        },
+        {
+          "id": "fd-6496a268d7",
+          "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+          "summary": "We study the first-order query complexity of finding an $\\varepsilon$-stationary point of an unconstrained nonconvex function with a $β$-Hölder continuous gradient. For $β=1$ and $d=7$, we prove that any randomized algorithm requires $Ω(\\varepsilon^{-2})$ queries in the worst case to succeed with probability at least $1/2$ on every instance. This shows that gradient descent is minimax optimal in every dimension $d\\ge 7$, even when each query returns both the function value and the gradient.",
+          "url": "https://arxiv.org/abs/2612.39689",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Huanjian Zhou",
+            "Chengchang Liu",
+            "Taiji Suzuki"
+          ],
+          "published": "2026-12-23T18:30:30.000Z",
+          "tags": [
+            "optimality",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "games",
+            "complexity"
+          ],
+          "score": 11.258
+        },
+        {
+          "id": "fd-28a4a7786c",
+          "title": "Towards Minimax Optimal Regret Bounds for Stochastic Contextual MDPs",
+          "summary": "We study regret minimization in stochastic Contextual Markov Decision Processes (CMDPs), where the learner accesses finite realizable function classes $\\mathcal{F}$ and $\\mathcal{P}$ through offline regression oracles for the squared loss and the log loss. In this setting, the best known regret bound that is tight in the numbers of states $|S|$ and actions $|A|$ scales as $H^4$ in the horizon $H$, while the best known lower bound assumes known dynamics and scales as $\\sqrt{H}$.",
+          "url": "https://arxiv.org/abs/2612.39355",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Orin Levy",
+            "Aviv Rosenberg",
+            "Alon Cohen",
+            "Yishay Mansour"
+          ],
+          "published": "2026-12-23T15:33:01.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "proof"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 11.176
+        },
+        {
+          "id": "fd-bf1113e2a0",
+          "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+          "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the harmful textual instruction is kept unchanged, while no fixed prefix or response pattern is enforced.",
+          "url": "https://arxiv.org/abs/2605.10764",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Mengqi He",
+            "Xinyu Tian",
+            "Xin Shen",
+            "Shu Zou",
+            "Jinhong Ni",
+            "Zhaoyuan Yang",
+            "Weikang Li",
+            "Xuesong Li",
+            "Jing Zhang"
+          ],
+          "published": "2026-12-21T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 7.5
+        },
+        {
+          "id": "fd-8fc1126678",
+          "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+          "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution.",
+          "url": "https://arxiv.org/abs/2612.38455",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Weijie Wang",
+            "Donny Y. Chen",
+            "Zeyu Zhang",
+            "Duochao Shi",
+            "Akide Liu",
+            "Biao Wu",
+            "Jianfei Cai",
+            "Bohan Zhuang"
+          ],
+          "published": "2026-12-23T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 7.244
+        },
+        {
+          "id": "fd-96c7632a28",
+          "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+          "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.",
+          "url": "https://arxiv.org/abs/2612.38888",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Thomas De Min",
+            "Dawid J. Kopiczko",
+            "Stéphane Lathuilière",
+            "Elisa Ricci",
+            "Massimiliano Mancini",
+            "Yuki M. Asano"
+          ],
+          "published": "2026-12-23T00:00:00.000Z",
+          "tags": [
+            "bounds"
           ],
           "domains": [
             "llm-training",
             "llm-inference",
             "probability"
           ],
-          "score": 5.9
+          "score": 6.844
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "id": "fd-c903afbe38",
+          "title": "Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration",
+          "summary": "How many queries does convex minimization require when dimension and accuracy vary together? For an $L$-smooth convex function with a minimizer within distance $D$ of the start, let $K=D\\sqrt{L/δ}$ for target error $δ$. We obtain matching bounds of order $1+n\\log(1+K/n)$ for one plus the minimax query count. Under $μ$-strong convexity with $L/μ\\ge2$, the dimension becomes $\\min\\{n,\\sqrt{L/μ}\\}$. A distribution on nested cubes gives the lower bounds for randomized algorithms receiving exact values and gradients.",
+          "url": "https://arxiv.org/abs/2612.37288",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Mark Obozov",
+            "Alexander Gasnikov"
+          ],
+          "published": "2026-12-22T15:28:30.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "conjecture"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "games",
+            "complexity"
+          ],
+          "score": 11.175
         },
         {
-          "id": "fd-384f3dd62a",
-          "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
-          "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework.",
-          "url": "https://arxiv.org/abs/2612.18943",
+          "id": "fd-0ebbe45eb7",
+          "title": "Bias-Optimal Neural Universal Search With Large Language Models",
+          "summary": "Universal Search (US) is an asymptotically optimal search technique for all computational problems with quickly verifiable solutions [20]. Given some problem, the US-based Bias-Optimal Search [32] and the Optimal Ordered Problem Solver (OOPS) [33] start from a probability distribution over self-delimiting, possibly nonhalting programs that compute solution candidates. The runtime allocated to each program test is essentially the program's probability times the total search time so far.",
+          "url": "https://arxiv.org/abs/2612.37003",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Jürgen Schmidhuber",
+            "Yanning Dai",
+            "Yifan Xu",
+            "Wenyi Wang",
+            "Firas Laakom",
+            "Li Nanbo",
+            "Yuhui Wang"
+          ],
+          "published": "2026-12-22T13:15:58.000Z",
+          "tags": [
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "information-theory"
+          ],
+          "score": 11.114
+        },
+        {
+          "id": "fd-f1699bef7a",
+          "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+          "summary": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix operators to factual retrieval and multi-hop reasoning exposes a fundamental Smoothness---Recall Paradox: a rank-$D_{\\mathrm{eff}}$ static operator achieves $1 - O(1/M)$ output cosine similarity on diffuse queries as prefix length $M$ grows, yet incurs an irreducible $Ω((1 - D_{\\mathrm{eff}}/M)\\mathrm{Var}(V))$ mean-squared error on sharp verbatim lookup,…",
+          "url": "https://arxiv.org/abs/2612.37426",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Xiaoyu Li",
+            "Chiwun Yang",
+            "Penghao Jiang",
+            "Zheng Gao",
+            "Jiaojiao Jiang"
+          ],
+          "published": "2026-12-22T16:31:31.000Z",
+          "tags": [
+            "proof",
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 10.805
+        },
+        {
+          "id": "fd-832c53ba5d",
+          "title": "High-Order Perturbation and Inference for Low-Rank Models: A Unified and Deterministic Framework",
+          "summary": "Low-rank models arise in a wide range of problems, including principal component analysis, the Procrustes problem, and low-rank matrix recovery. Many such problems can be formulated as the minimization of a nonconvex empirical objective over a matrix manifold, where the objective admits a decomposition into population and perturbation components. Classical perturbation theory primarily studies the estimation error, namely, how close an empirical global minimizer is to its population counterpart.",
+          "url": "https://arxiv.org/abs/2612.36419",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Ziliang Samuel Zhong",
+            "Shuyang Ling"
+          ],
+          "published": "2026-12-22T07:02:29.000Z",
+          "tags": [
+            "riemann",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 10.141
+        },
+        {
+          "id": "fd-d8b1097eff",
+          "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+          "summary": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits---infinite width, infinitesimal steps, and uniform hypothesis suprema---fragment these questions by projecting away the finite-scale terms that drive learning.",
+          "url": "https://arxiv.org/abs/2612.37603",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Takuo Hamaguchi"
+          ],
+          "published": "2026-12-22T17:59:58.000Z",
+          "tags": [
+            "hypothesis",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "complexity"
+          ],
+          "score": 10.046
+        },
+        {
+          "id": "fd-e70a31f20d",
+          "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+          "summary": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison.",
+          "url": "https://arxiv.org/abs/2612.33016",
           "source": "Hugging Face Daily Papers",
           "sourceKind": "paper-digest",
           "authors": [
-            "Shengming Yin",
-            "Zhening Liu",
-            "Ningyuan Tang",
-            "Zekai Zhang",
-            "Yanran Zhang",
-            "Chenyang Zhu",
-            "Kun Yan",
-            "Xiao Xu",
-            "Jiahao Li",
-            "Kaiyuan Gao",
-            "Yuxiang Chen",
-            "Jie Zhang"
+            "Jiacheng Sang",
+            "Shicheng Liu",
+            "Marquita Ellis",
+            "Monica S. Lam"
           ],
-          "published": "2026-12-11T00:00:00.000Z",
+          "published": "2026-12-20T00:00:00.000Z",
           "tags": [],
           "domains": [
             "llm-training",
             "llm-inference",
-            "reinforcement-learning"
+            "probability",
+            "finance",
+            "complexity"
           ],
-          "score": 5.1
+          "score": 7.5
         },
         {
-          "id": "fd-e667c58042",
-          "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-          "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs.",
-          "url": "https://arxiv.org/abs/2612.18324",
+          "id": "fd-af37927c0c",
+          "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+          "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use.",
+          "url": "https://arxiv.org/abs/2612.36899",
           "source": "Hugging Face Daily Papers",
           "sourceKind": "paper-digest",
           "authors": [
-            "Tianle Liang",
-            "Chong Deng",
-            "Yifu Chen",
-            "Shengpeng Ji",
-            "Yijun Chen",
-            "Jingyu Lu",
-            "Qian Chen",
-            "Xiangang Li",
-            "Xiaoda Yang",
-            "Changhao Pan",
-            "Yangzhuo Li",
-            "Fan Zhuo"
+            "DreamX Team",
+            "Yong Wang",
+            "Xiangxiang Chu",
+            "Ziyu Ma",
+            "Bin He",
+            "Xuecai Hu",
+            "Renda Li",
+            "Yiming Hu",
+            "Hailang Huang",
+            "Fei Wei",
+            "Guangchao Guo",
+            "Zhihao Chen"
           ],
-          "published": "2026-12-11T00:00:00.000Z",
+          "published": "2026-12-22T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "complexity"
+          ],
+          "score": 6.046
+        },
+        {
+          "id": "fd-94ff511d95",
+          "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+          "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination.",
+          "url": "https://arxiv.org/abs/2612.36781",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Zeyuan He",
+            "Tianjia Liu",
+            "Yang-Tian Sun",
+            "Zehuan Huang",
+            "Rui Wang",
+            "Yan-Pei Cao",
+            "Li Jiang",
+            "Xiaojuan Qi"
+          ],
+          "published": "2026-12-22T00:00:00.000Z",
           "tags": [],
           "domains": [
             "llm-training",
+            "llm-inference",
+            "optimization"
+          ],
+          "score": 6.046
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "fd-1cd42bb6c4",
+          "title": "Demand-Private Coded Caching in the Large-Cache Regime",
+          "summary": "How much cache memory is needed to attain the single-user cut-set bound when each user's demand must remain private from every other user? We study a server holding N independent files and serving K non-colluding users, each with normalized cache size M. For N,K >= 3, we show that the optimal delivery rate equals 1-M/N if and only if M >= N[1+(K-1)(N-1)]/[1+K(N-1)]. We also determine the adjacent linear segment of the optimal memory-rate tradeoff below this threshold, thereby characterizing the exact rate over two consecutive segments for general N,K >= 3.",
+          "url": "https://arxiv.org/abs/2612.34606",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Yangbo Xu",
+            "Daming Cao",
+            "Xiaoyi Chen",
+            "Yinfei Xu"
+          ],
+          "published": "2026-12-21T11:54:57.000Z",
+          "tags": [
+            "bounds",
+            "optimality",
+            "inequality"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "information-theory",
+            "linear-algebra"
+          ],
+          "score": 11.069
+        },
+        {
+          "id": "fd-60cb39c330",
+          "title": "Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits",
+          "summary": "We study stochastic matroid semi-bandits with Bernoulli rewards, where the learner accesses a loopless matroid only through an independence oracle. We show that a learner can attain the optimal logarithmic regret coefficient of the known-matroid problem with only finitely many queries in expectation over an infinite horizon. Our algorithm, ECR-KL, stores a basis and assigns each outside arm an exchange partner, a basis arm that it can replace. Each basis arm and the outside arms assigned to it form a group, and choosing one arm per group always gives a basis.",
+          "url": "https://arxiv.org/abs/2612.34328",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Nam Nguyen",
+            "Tuan Dam"
+          ],
+          "published": "2026-12-21T08:59:12.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "complexity"
+          ],
+          "score": 10.987
+        },
+        {
+          "id": "fd-284dc594ea",
+          "title": "Query-Length Optimization for Optimal Prefix Codes in Random Access Storage",
+          "summary": "Huffman coding minimizes expected codeword length, but this classical criterion does not generally determine a unique prefix code. Codes that are equivalent in compression efficiency can have different prefix-tree structures and, consequently, different costs for identifying codeword boundaries. In random access, once the decoder is positioned at the beginning of an intervening variable-length codeword, skipping it requires only its length rather than full symbol recovery, and the length can sometimes be determined from a prefix shorter than the complete codeword.",
+          "url": "https://arxiv.org/abs/2612.35128",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Teng Lu",
+            "Xuan He",
+            "Sian-Jheng Lin",
+            "Xiaohu Tang",
+            "Xiao Ma"
+          ],
+          "published": "2026-12-21T16:24:50.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
             "optimization",
+            "probability",
+            "information-theory",
+            "complexity"
+          ],
+          "score": 10.394
+        },
+        {
+          "id": "fd-ebe4d50943",
+          "title": "A Brascamp--Lieb inequality for the Gaussian relative entropy power",
+          "summary": "We introduce and develop a general framework for inequalities involving Gaussian relative entropy power. Our approach draws on three recent works. The first is the Gaussian relative entropy power inequality of Aishwarya and Li, whose motivation came from the Gaussian Brunn--Minkowski inequality. The second is the general framework of Aras and Courtade for inequalities involving Shannon entropy power. The third is the work of Milman, Nakamura and Tsuji on the forward--reverse Brascamp--Lieb inequality with Gaussian weights and its application to convex geometry.",
+          "url": "https://arxiv.org/abs/2612.35500",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Bader Ammari",
+            "Shohei Nakamura",
+            "Hiroshi Tsuji"
+          ],
+          "published": "2026-12-21T18:56:07.000Z",
+          "tags": [
+            "inequality",
+            "theorem"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 10.064
+        },
+        {
+          "id": "fd-4a87fc0861",
+          "title": "Inner product is hard for randomized PP protocols",
+          "summary": "We prove that randomized PP protocols for inner product modulo two on $n$ bits per party have cost $Ω(n^{1/4})$ at error $1/3$. Consequently $\\mathsf{BP}\\cdot\\mathsf{PP}^{\\mathrm{cc}}\\subsetneq\\mathsf{PP}\\cdot\\mathsf{PP}^{\\mathrm{cc}}$. If an integer matrix without zero entries agrees in sign with the Walsh-Hadamard matrix on at least two thirds of the entries, its real rank $r$ and largest absolute entry $U$ satisfy $\\log(2+r)\\log(2+U)=Ω(\\sqrt n)$.",
+          "url": "https://arxiv.org/abs/2612.35214",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Henning Wunderlich"
+          ],
+          "published": "2026-12-21T16:59:01.000Z",
+          "tags": [
+            "proof",
+            "theorem",
+            "counterexample",
+            "conjecture"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 10.009
+        },
+        {
+          "id": "fd-0c31ac9173",
+          "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+          "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement.",
+          "url": "https://arxiv.org/abs/2612.32252",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Lai Wei",
+            "Xiangyu Zou",
+            "Linghe Kong",
+            "Weiran Huang"
+          ],
+          "published": "2026-12-19T00:00:00.000Z",
+          "tags": [
+            "riemann",
+            "hypothesis",
+            "proof",
+            "theorem"
+          ],
+          "domains": [
+            "llm-training"
+          ],
+          "score": 6.7
+        },
+        {
+          "id": "fd-4df1b73fa6",
+          "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+          "summary": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features.",
+          "url": "https://arxiv.org/abs/2612.34300",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Mingming Ha",
+            "Jianxi Feng",
+            "Linxun Chen",
+            "Lei Liang",
+            "Guanchen Wang",
+            "Zhaojie Liu",
+            "BaoLin Ye",
+            "Xiao Liang",
+            "Yanan Niu",
+            "Han Li",
+            "Wenwu Ou"
+          ],
+          "published": "2026-12-21T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "linear-algebra"
+          ],
+          "score": 6.038
+        },
+        {
+          "id": "fd-bf6b86a84e",
+          "title": "Ichnia: From General to Medical Deep Research",
+          "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research.",
+          "url": "https://arxiv.org/abs/2612.34550",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "The Ichnia Project Team"
+          ],
+          "published": "2026-12-21T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "information-theory",
+            "reinforcement-learning"
+          ],
+          "score": 6.038
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "fd-d156b1a31a",
+          "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
+          "summary": "Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information. Standard methods rank options by average reward, but finance, medicine, and safety-critical control care about lower-tail performance, average performance in the worst $α$ fraction of cases, formalized by the conditional value-at-risk. Quantum algorithms accelerate average-reward bandits, and risk-sensitive bandit theory is well developed classically, but the intersection has been empty.",
+          "url": "https://arxiv.org/abs/2612.30689",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Vidur Jannapureddy",
+            "Huan-Hsin Tseng"
+          ],
+          "published": "2026-12-18T13:11:17.000Z",
+          "tags": [
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "finance",
+            "complexity"
+          ],
+          "score": 11
+        },
+        {
+          "id": "fd-033a05d026",
+          "title": "A Stochastic Approximation Method with Gradient Reuse and Optimal Convergence Rates",
+          "summary": "We introduce a stochastic gradient method that attains a minimax-optimal rate in terms of stochastic gradient evaluations, using only a single new evaluation per iteration. CARGO (Corrected Aggregation of Reused Gradient Observations) exploits regularity of stochastic gradients by reusing previously computed sample information through a nearest-neighbor surrogate model with a correction at one fresh sample, yielding a conditionally unbiased estimator.",
+          "url": "https://arxiv.org/abs/2612.30759",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Caroline Geiersbach",
+            "Lukas Pflug",
+            "Andrian Uihlein"
+          ],
+          "published": "2026-12-18T13:37:57.000Z",
+          "tags": [
+            "optimality",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "games"
+          ],
+          "score": 9.8
+        },
+        {
+          "id": "fd-8007bf093b",
+          "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+          "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model.",
+          "url": "https://arxiv.org/abs/2612.30107",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Tenghan Zhong"
+          ],
+          "published": "2026-12-18T06:02:24.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "games",
+            "finance"
+          ],
+          "score": 9.8
+        },
+        {
+          "id": "fd-6a7b06740a",
+          "title": "Ridge regularization for spherical functional autoregressions",
+          "summary": "We study ridge-regularized estimation for spherical functional autoregressive (SPHAR) models with Gaussian isotropic innovations within each harmonic degree; independence across degrees is required only for the joint results (functional central limit theorems and lower bound). Exploiting the harmonic diagonalization induced by isotropy, we introduce an estimator with degree-dependent penalty and establish, via Stein--Malliavin calculus, quantitative Gaussian approximations in Wasserstein distance for the normalized ridge score and, under explicit remainder and bias conditions, asymptotic…",
+          "url": "https://arxiv.org/abs/2612.30812",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Claudio Durastanti",
+            "Anna Vidotto"
+          ],
+          "published": "2026-12-18T14:03:33.000Z",
+          "tags": [
+            "theorem",
+            "bounds",
+            "proof",
+            "optimality"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "games"
+          ],
+          "score": 8.6
+        },
+        {
+          "id": "fd-02201d2fe9",
+          "title": "General Arithmetic Circuit Lower Bounds for the Nisan-Wigderson Polynomial",
+          "summary": "Let $q$ be a prime power and $d$ an even integer with $2\\le d\\le q$. The Nisan-Wigderson polynomial in $dq$ variables encodes the evaluations of all univariate polynomials of degree less than $d/2$ at $d$ distinct points of $\\mathbb{F}_q$. Over every field, we prove a lower bound of $q^{(α-o(1))\\sqrt{d}}$ gates for general fan-in-two arithmetic circuits when $d\\to\\infty$ and $d\\sqrt{\\log d}=o(\\log q)$, where $α=(\\sqrt{2}/3)(1-\\sqrt{π/2-1})$. Affine inputs are free.",
+          "url": "https://arxiv.org/abs/2612.29936",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zetong Zhu",
+            "Jiankang Ren"
+          ],
+          "published": "2026-12-18T03:05:13.000Z",
+          "tags": [
+            "bounds",
+            "proof",
+            "theorem"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 8.6
+        },
+        {
+          "id": "fd-2c4ecd41af",
+          "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+          "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework.",
+          "url": "https://arxiv.org/abs/2612.30317",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Jinyu Tian"
+          ],
+          "published": "2026-12-18T00:00:00.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-training",
+            "probability"
+          ],
+          "score": 5.5
+        },
+        {
+          "id": "fd-ccf5603f53",
+          "title": "AI and the Infinite Beach of Mathematics",
+          "summary": "[This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that OpenAI had possibly cracked the Navier–Stokes $1,000,000 prize problem, I remembered the cold morning in the San Juan […]",
+          "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+          "source": "Terence Tao's blog",
+          "sourceKind": "research-blog",
+          "authors": [
+            "Terence Tao"
+          ],
+          "published": "2026-12-21T04:19:09.000Z",
+          "tags": [],
+          "domains": [
+            "optimization"
+          ],
+          "score": 5.385
+        },
+        {
+          "id": "fd-87fb6a10da",
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment.",
+          "url": "https://arxiv.org/abs/2612.31328",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Ethan Mendes",
+            "Syrine Belakaria",
+            "Alan Ritter",
+            "Jennifer Neville",
+            "Jihoon Tack"
+          ],
+          "published": "2026-12-18T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "probability",
             "reinforcement-learning"
           ],
           "score": 5.1
@@ -240,124 +1079,393 @@
       ]
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-20",
       "items": [
         {
-          "id": "fd-39ca54296e",
-          "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-          "summary": "AI-assisted proofs construct a unique Yang–Mills field over short distances — partial progress on one of the Millennium Prize Problems. One of the proofs has grown to 1,400 pages; whether the field is unique over long distances remains open, and experts expect that understanding the details will take months.",
-          "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-          "source": "Quanta Magazine",
-          "sourceKind": "journalism",
-          "authors": [],
-          "published": "2026-12-09T15:00:00Z",
-          "tags": [
-            "millennium-problem",
-            "proof"
+          "id": "fd-35c1831109",
+          "title": "Finite-horizon win probabilities in Litt's game",
+          "summary": "Two players count overlapping occurrences of their respective words in the same random string. The words have equal length and the letters are independent and uniform on a finite alphabet. We prove that the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit $n_0$ onwards, and that the two are equally likely to win before it. At length $n_0$ the winning counts differ by exactly one string. For unequal autocorrelations each player's chance of a strict win stays below one half.",
+          "url": "https://arxiv.org/abs/2612.29309",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Vaios Laschos"
           ],
-          "domains": [
-            "complexity"
-          ],
-          "score": 7.774
-        },
-        {
-          "id": "fd-51933b3b31",
-          "title": "On the convergence of proximal algorithms for weakly-convex min-max optimization",
-          "summary": "Gives a simplified proof of convergence for alternating gradient descent–ascent on weakly-convex min-max problems, and allows a wider range of admissible step sizes — the optimisation setting behind adversarial training and GAN-style objectives.",
-          "url": "https://link.springer.com/article/10.1007/s10589-026-00865-2",
-          "source": "Computational Optimization and Applications",
-          "sourceKind": "journal",
-          "authors": [],
-          "published": "2026-12-06T00:00:00Z",
+          "published": "2026-12-17T18:16:52.000Z",
           "tags": [
-            "proof"
+            "proof",
+            "conjecture",
+            "bounds",
+            "theorem"
           ],
           "domains": [
             "optimization",
-            "games"
+            "probability"
           ],
-          "score": 5
+          "score": 7.56
         },
         {
-          "id": "fd-43eb161760",
-          "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-          "summary": "A widely studied benchmark of fairness and envy in fair division cannot always be achieved, a counterexample shows. Follow-up work used SAT-solver methods to find a simpler counterexample.",
-          "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-          "source": "Quanta Magazine",
-          "sourceKind": "journalism",
+          "id": "fd-2bd2c405dc",
+          "title": "Classical capacity of quantum channels: Optimal signals and regularization",
+          "summary": "The classical capacity of a quantum channel may exceed its one-use Holevo information because the sender can entangle inputs across channel uses. We study what the states in a one-use optimal ensemble can reveal about this increase. If the average input is full rank, we bound the increase using the difference between entanglement of formation and entanglement cost of its Stinespring output. The bound depends on the smallest input eigenvalue. Examples in fixed dimensions show that the state defect alone does not control the channel gain.",
+          "url": "https://arxiv.org/abs/2612.29236",
+          "source": "arXiv",
+          "sourceKind": "preprint",
           "authors": [
-            "Erica Klarreich"
+            "Siddhartha Das"
           ],
-          "published": "2026-12-02T15:00:00Z",
+          "published": "2026-12-17T17:42:53.000Z",
           "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "linear-algebra"
+          ],
+          "score": 7.544
+        },
+        {
+          "id": "fd-4292fbd9ec",
+          "title": "Narrowing the Fourth-Order Gap for the Gaussian Channel under a Maximal-Power Constraint",
+          "summary": "For the real AWGN channel under a maximal-power constraint, the best known bounds on $\\log M^*_{\\max}(n,\\varepsilon,P)$ agree up to the fourth-order term $S(P)\\,Q^{-1}(\\varepsilon)^2$ but leave a gap of $1+κ(P)$ nats in the constant term, where $κ(P)=\\frac12\\log(1+\\frac P2)-\\frac{P}{2(2+P)}$. The two parts of the gap have different origins. The single nat is an achievability loss caused by the union bound in random spherical coding.",
+          "url": "https://arxiv.org/abs/2612.29212",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Giorgio Taricco"
+          ],
+          "published": "2026-12-17T17:30:54.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability"
+          ],
+          "score": 7.539
+        },
+        {
+          "id": "fd-b134fceb1e",
+          "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+          "summary": "The performance of retrospective motion-correction methods is known to be determined by the availability of raw ($k$-space) acquisition data and prior information, yet a formal bound on reconstruction quality remains unexplored. We present a Fisher information bound following the Bayesian Cramér-Rao (van Trees) inequality, evaluated with measured or estimated coil sensitivities, noise level, and motion trajectory. Using Fisher information matrices, we formalize a lower bound on the minimum expected mean-squared error attainable given the signal model, acquisition, and prior distribution.",
+          "url": "https://arxiv.org/abs/2612.29145",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Alexandra G. Roberts",
+            "Tonmoy Hossain",
+            "Mark Olchanyi",
+            "Juan Eugenio Iglesias"
+          ],
+          "published": "2026-12-17T17:02:39.000Z",
+          "tags": [
+            "bounds",
+            "inequality"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 7.526
+        },
+        {
+          "id": "fd-3b261e4b9a",
+          "title": "Multiscale Metric Optimal Transport (MuMOT): scalable computation with certified cost accuracy for intrinsically low-dimensional distributions",
+          "summary": "We study unregularized optimal transport between discrete measures on metric spaces, with particular attention to point clouds concentrated near low-dimensional sets. We introduce Multiscale Metric Optimal Transport (MuMOT), which uses transport plans and dual potentials on successive partitions to select pairs of cells and certify the cost of a feasible plan on the original atoms.",
+          "url": "https://arxiv.org/abs/2612.28994",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Mauro Maggioni"
+          ],
+          "published": "2026-12-17T15:55:35.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "information-theory"
+          ],
+          "score": 7.495
+        },
+        {
+          "id": "fd-9a3a7634c6",
+          "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+          "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference.",
+          "url": "https://arxiv.org/abs/2612.29160",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Zhixuan Liu",
+            "Ziyue Xu",
+            "Yixing Zhang",
+            "Zhuoyu Wu",
+            "Yufan Deng",
+            "Ruiyang Si",
+            "Kewei Zhang",
+            "Zhen Dong",
+            "Yuqi Su",
+            "Daquan Zhou"
+          ],
+          "published": "2026-12-17T17:08:15.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "optimization"
+          ],
+          "score": 4.028
+        },
+        {
+          "id": "fd-695c5ed774",
+          "title": "PEAR-Go: Learning to Use Robots Efficiently",
+          "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs.",
+          "url": "https://arxiv.org/abs/2612.29072",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Zigeng Chen",
+            "Zhenxiong Tan",
+            "Ruonan Yu",
+            "Xinchao Wang"
+          ],
+          "published": "2026-12-17T16:26:37.000Z",
+          "tags": [],
+          "domains": [
+            "llm-inference",
+            "reinforcement-learning"
+          ],
+          "score": 4.009
+        },
+        {
+          "id": "fd-500fe4f72a",
+          "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+          "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations.",
+          "url": "https://arxiv.org/abs/2612.29037",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yuanhao Guo",
+            "Junhao Tan",
+            "Hejun Zhang",
+            "Boxuan Dong",
+            "Bin Xiao",
+            "Junyi Hu",
+            "Zhenxiong Tan",
+            "Weihao Yu"
+          ],
+          "published": "2026-12-17T16:11:43.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference"
+          ],
+          "score": 4.002
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "fd-1fcc921c8d",
+          "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
+          "summary": "Online prediction with expert advice is a fundamental problem in sequential decision making and machine learning. Over $T$ rounds with $N$ experts, standard algorithms such as multiplicative weights achieve the optimal regret $O(\\sqrt{T\\log N})$ relative to the best expert in hindsight. We ask: how many distinct experts must a learner use to achieve near-optimal regret? The learner observes the performance of all experts but may follow only those it has subscribed to, switching freely among them.",
+          "url": "https://arxiv.org/abs/2612.28113",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Hilal Asi",
+            "Vitaly Feldman",
+            "Satyen Kale",
+            "Tomer Koren",
+            "Mihir Singhal",
+            "Kunal Talwar"
+          ],
+          "published": "2026-12-17T07:47:07.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "reinforcement-learning"
+          ],
+          "score": 9.138
+        },
+        {
+          "id": "fd-3341337c39",
+          "title": "FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms",
+          "summary": "The Muon optimizer, which updates matrix parameters via orthogonalized gradient momentum, has recently surpassed the popular AdamW optimizer in pre-training large matrix-valued models. Meanwhile, its federated variants have been developed to solve distributed large models. However, these existing federated Muon algorithms still suffer from high state memory and high communication complexity in training large models. In the paper, thus, we propose a memory-efficient and communication-efficient federated Muon algorithms (FedLiMuon) algorithm for training large models.",
+          "url": "https://arxiv.org/abs/2612.28684",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zijun Ye",
+            "Feihu Huang"
+          ],
+          "published": "2026-12-17T13:40:16.000Z",
+          "tags": [
+            "proof"
+          ],
+          "domains": [
+            "llm-training",
+            "optimization",
+            "information-theory",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 8.502
+        },
+        {
+          "id": "fd-e5b80836fa",
+          "title": "Beyond Maximum Entropy in Stationary Online Matching",
+          "summary": "A stationary online matching algorithm produces the same distribution over matchings in every arrival order. Edges are active independently, with activation probabilities summing to at most one at each vertex. We give the first known stationary algorithm for general graphs that accepts each edge with probability at least 0.3718 given that it is active. On bipartite graphs, maximizing entropy with edge marginals proportional to activation probabilities is optimal. We prove the conjecture of Aminian, Niazadeh, and Nuti that this method guarantees $(\\sqrt{3}-1)/2\\approx0.3660$ on general graphs.",
+          "url": "https://arxiv.org/abs/2612.28287",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Hao Ru",
+            "Haofan Cao",
+            "Dikai Zhang",
+            "Qiancheng Zhao"
+          ],
+          "published": "2026-12-17T09:51:47.000Z",
+          "tags": [
+            "optimality",
+            "proof",
+            "conjecture",
+            "bounds"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "complexity"
+          ],
+          "score": 8.396
+        },
+        {
+          "id": "fd-73866c4118",
+          "title": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
+          "summary": "After $n$ trials on a new task, should we try again or take a fallback with known success probability $p$? Each task has a success rate drawn independently from an unknown population and produces conditionally independent Bernoulli trials at that rate. The law of $n+1$ outcomes identifies the optimal decision after $n$ trials, yet efficient learning can require order $n$ extra trials per task. Splitting length-$n$ records achieves regret $\\varepsilon=a/\\sqrt n$ relative to the population oracle at cost $O_a(\\varepsilon^{-2})$ for every fixed $a>0$.",
+          "url": "https://arxiv.org/abs/2612.27957",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zehao Lin",
+            "Erenkai Zhu",
+            "Xixuan Hao",
+            "Chenxu Du",
+            "Qishuai Wen",
+            "Yihang Sun",
+            "Linyun Liu",
+            "Tianxiao Xu",
+            "Chunyu Li",
+            "Helan Hu",
+            "Juncheng Zhang",
+            "Zhenkai Ding"
+          ],
+          "published": "2026-12-17T05:40:41.000Z",
+          "tags": [
+            "optimality"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "games",
+            "complexity"
+          ],
+          "score": 8.28
+        },
+        {
+          "id": "fd-4ea0b341fb",
+          "title": "Optimal Transport, Signaling Structure and Global Bounds for Witsenhausen's Counterexample",
+          "summary": "In Witsenhausen's counterexample, one controller (the sender) moves the state and the other (the receiver) estimates it from a noisy observation. The receiver's estimation problem depends only on the distribution of the state after the sender acts. While optimal transport determines the minimum control cost for any prescribed distribution, choosing the distribution itself is more difficult because even a small change can alter the receiver's best estimate at every observation. To study such changes, we develop a variational framework based on a calculus for Gaussian mixtures.",
+          "url": "https://arxiv.org/abs/2612.29310",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Thanin Quartz",
+            "Ivan O. Shevchenko",
+            "Hans De Sterck",
+            "Jun Liu"
+          ],
+          "published": "2026-12-17T18:17:18.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
             "counterexample"
           ],
           "domains": [
-            "games"
+            "probability",
+            "reinforcement-learning"
           ],
-          "score": 6.6
+          "score": 8.23
         },
         {
-          "id": "fd-69201cb64f",
-          "title": "Using Anthropic AI, mathematician claims to have solved Riemann hypothesis",
-          "summary": "A mathematician announced a claimed proof of the Riemann hypothesis developed with the help of an AI model, a claim that has left mathematicians weighing what it means to be outperformed by AI on the most famous open problem in the field.",
-          "url": "https://www.washingtonpost.com/technology/2026/11/20/using-anthropic-ai-mathematician-claims-have-solved-riemann-hypothesis/",
-          "source": "The Washington Post",
-          "sourceKind": "news",
-          "authors": [],
-          "published": "2026-11-20T12:00:00Z",
-          "tags": [
-            "riemann",
-            "hypothesis",
-            "proof"
-          ],
-          "domains": [
-            "complexity"
-          ],
-          "score": 6
-        },
-        {
-          "id": "fd-64eebc7044",
-          "title": "AI has its own style in mathematical proving",
-          "summary": "AI-generated proofs are more similar to one another than to human proofs (mean pairwise Jaccard similarity ≈0.68 among AI runs versus ≈0.37 between AI and human proofs). About 40% of AI citations point to foundational elements — definitions, common notions and postulates — compared with 13% in human proofs: a “building from the ground up” style that is robust to prompting.",
-          "url": "https://arxiv.org/abs/2611.16527",
-          "source": "arXiv",
-          "sourceKind": "preprint",
+          "id": "fd-085eabf18c",
+          "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+          "summary": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answer state while giving little guidance to the reasoning space itself. In this paper, we study latent reasoning from the perspective of global reasoning geometry.",
+          "url": "https://arxiv.org/abs/2612.28819",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
           "authors": [
-            "Xiaokai Li",
-            "Ziyu Zhou",
-            "Qibin Cheng",
-            "Yangcheng Wu",
-            "An Zeng",
-            "Ying Fan"
+            "Ziwen Zhao",
+            "Haowei He",
+            "Shuangyong Song",
+            "Menglin Yang"
           ],
-          "published": "2026-11-12T00:00:00Z",
-          "tags": [
-            "proof"
-          ],
+          "published": "2026-12-17T14:41:16.000Z",
+          "tags": [],
           "domains": [
-            "complexity"
+            "llm-training",
+            "llm-inference",
+            "linear-algebra"
           ],
-          "score": 5
+          "score": 5.83
         },
         {
-          "id": "fd-6d39fa1244",
-          "title": "When Proofs Are Abundant, What Is a Paper For? Intension and Scientific Chains of Thought in the Age of AI Mathematics",
-          "summary": "Argues that a research paper is more than a verified result: it declares why a problem was chosen and how a proof decomposes into weak and strong links. Examines five roles AI can play in research and concludes that, when proofs become abundant, the scarce resource is a community’s shared understanding of why a result matters.",
-          "url": "https://arxiv.org/abs/2611.12943",
-          "source": "arXiv",
-          "sourceKind": "preprint",
+          "id": "fd-12c3e342d4",
+          "title": "AMoMo: The Future as a Query for World Motion Models",
+          "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D.",
+          "url": "https://arxiv.org/abs/2612.29449",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
           "authors": [
-            "Charles-Albert Lehalle"
+            "Xiaoqian Liang",
+            "Hongyuan Chen",
+            "Yongshan Zhu",
+            "Binbin Huang",
+            "Anpei Chen"
           ],
-          "published": "2026-11-04T00:00:00Z",
-          "tags": [
-            "proof"
-          ],
+          "published": "2026-12-17T18:59:59.000Z",
+          "tags": [],
           "domains": [
-            "complexity"
+            "llm-training",
+            "llm-inference"
           ],
-          "score": 3.4
+          "score": 4.75
+        },
+        {
+          "id": "fd-481aecac4f",
+          "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+          "summary": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions.",
+          "url": "https://arxiv.org/abs/2612.29300",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Adilet Metinov"
+          ],
+          "published": "2026-12-17T18:13:16.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "probability"
+          ],
+          "score": 4.728
         }
       ]
     }

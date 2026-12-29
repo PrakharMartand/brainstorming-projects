@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:52:03.735Z",
+  "generatedAt": "2026-12-29T15:09:23.286Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -17,16 +17,234 @@
       "name": "arXiv",
       "url": "https://export.arxiv.org/api/query",
       "ok": true,
-      "count": 29
+      "count": 150
     },
     {
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 0
+      "count": 17
     }
   ],
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "id": "fd-2cc807efab",
+          "title": "Decision-Entropy Modulus: Sharp Complexity Characterizations for Offline Bandits",
+          "summary": "We study the minimax statistical complexity of offline bandit learning with a general reward function class $F \\subset [-1, 1]^{A}$ over $K$ actions under a fixed behavior policy $μ\\in Δ(A)$. Fixing the exploration distribution to $μ$ in the constrained PAC Decision-Estimation Coefficient (DEC) yields a single-radius offline DEC; we show that on every compact convex class it characterizes the $n$-sample minimax risk $R_n(F, μ)$ up to a $\\log(eK)$ factor, and prove that this $Θ(\\log K)$ separation is worst-case tight.",
+          "url": "https://arxiv.org/abs/2612.44285",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Qiwei Di",
+            "Qingyue Zhao",
+            "Kaixuan Ji",
+            "Quanquan Gu"
+          ],
+          "published": "2026-12-28T05:39:26.000Z",
+          "tags": [
+            "proof",
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory",
+            "reinforcement-learning",
+            "games",
+            "complexity"
+          ],
+          "score": 13.269
+        },
+        {
+          "id": "fd-92fe309d00",
+          "title": "Universal designs: Optimal algorithms for online D-optimal design of experiments",
+          "summary": "We study the fully adversarial online D-optimal experimental design problem. In each round, the learner reallocates the experimental budget over $n$ experiments before observing the $r$-dimensional information vectors, and suffers the negative log-determinant of the resulting information matrix. The competition is against the best fixed allocation in hindsight over $T$ rounds. When $r=1$, we recover classical online portfolio selection, with sharp regret bound $O((n-1)\\log T)$.",
+          "url": "https://arxiv.org/abs/2612.44108",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Ehsan Asadollahi",
+            "Dmitrii M. Ostrovskii"
+          ],
+          "published": "2026-12-28T02:09:41.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "inequality",
+            "proof"
+          ],
+          "domains": [
+            "probability",
+            "linear-algebra",
+            "reinforcement-learning",
+            "games",
+            "finance"
+          ],
+          "score": 11.972
+        },
+        {
+          "id": "fd-2d4844227f",
+          "title": "Understanding Tabular Foundation Model via Operator Learning",
+          "summary": "We develop a unified statistical framework for tabular foundation models from the perspective of operator learning, accommodating heterogeneous regression and classification tasks with varying covariate dimensions, numbers of classes, and sample sizes. TabPFN pretraining is interpreted as learning a regularization of the generally discontinuous operator $A^*$ that maps the joint distribution of $(X,Y)$ to the conditional density of $Y$ given $X$.",
+          "url": "https://arxiv.org/abs/2612.44279",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Yuwen Wang",
+            "Junhui Wang"
+          ],
+          "published": "2026-12-28T05:37:12.000Z",
+          "tags": [
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory",
+            "linear-algebra",
+            "games"
+          ],
+          "score": 11.268
+        },
+        {
+          "id": "fd-c395f3d678",
+          "title": "Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent",
+          "summary": "Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary supplies the initial point and a compact convex domain of diameter at most $D$ in any finite dimension. Each loss is $μ$-strongly convex ($μ\\geq 0$), and each observed subgradient has norm at most $L$. The exact minimax value is the minimum of the usual regret bound over stepsizes $1/(c+μt)$, with $ c\\geq 0$ and $c+μ>0$.",
+          "url": "https://arxiv.org/abs/2612.44646",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Erwan Meunier",
+            "Julien M. Hendrickx"
+          ],
+          "published": "2026-12-28T11:01:34.000Z",
+          "tags": [
+            "optimality",
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 11.019
+        },
+        {
+          "id": "fd-11be8caed2",
+          "title": "A predictive framework for non-stationary change-point detection",
+          "summary": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian posterior prediction. We use the supermartingale property of the predictive likelihood ratios under the no-change law to bound the average run length to false alarm from below. We then bound the worst-case detection delay in terms of cumulative prediction regret.",
+          "url": "https://arxiv.org/abs/2612.45359",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Alex Huang",
+            "Jonghyeok Lee",
+            "Yao Xie"
+          ],
+          "published": "2026-12-28T18:49:54.000Z",
+          "tags": [
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 10.435
+        },
+        {
+          "id": "fd-aebd8bf448",
+          "title": "OMNIVIA Technical Report",
+          "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step.",
+          "url": "https://arxiv.org/abs/2612.45296",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Maxim Smolyakov",
+            "Maxim Metalnikov",
+            "Artemiy Tarazanov",
+            "Ilya Borovik",
+            "Ruslan Kalimullin",
+            "Dmitry Vasiliev",
+            "Yulia Korovina",
+            "Danilo Malbashich",
+            "Vitalii Farkhitdinov",
+            "Vyacheslav Ivinsky",
+            "Victoria Volf",
+            "Nikolay Makhalin"
+          ],
+          "published": "2026-12-28T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "reinforcement-learning"
+          ],
+          "score": 7.212
+        },
+        {
+          "id": "fd-a20819dde1",
+          "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+          "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals.",
+          "url": "https://arxiv.org/abs/2612.44518",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Jiaxin Bai",
+            "Jiaxuan Xiong",
+            "Weizhi Fei",
+            "Hao Shi",
+            "Hongjun Xu",
+            "Yufei Li",
+            "Yisen Gao",
+            "Haoyu Huang",
+            "Zhongwei Xie",
+            "Hong Ting Tsang",
+            "Boyi Zhang",
+            "Qiao Xiao"
+          ],
+          "published": "2026-12-28T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "probability",
+            "reinforcement-learning"
+          ],
+          "score": 6.012
+        },
+        {
+          "id": "fd-80352e973e",
+          "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+          "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it.",
+          "url": "https://arxiv.org/abs/2612.44332",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Xianpan Zhou",
+            "Yin Zhang",
+            "Tao Wu"
+          ],
+          "published": "2026-12-28T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "optimization",
+            "linear-algebra"
+          ],
+          "score": 4.812
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -1142,210 +1360,6 @@
             "optimization"
           ],
           "score": 6.046
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "items": [
-        {
-          "id": "fd-1cd42bb6c4",
-          "title": "Demand-Private Coded Caching in the Large-Cache Regime",
-          "summary": "How much cache memory is needed to attain the single-user cut-set bound when each user's demand must remain private from every other user? We study a server holding N independent files and serving K non-colluding users, each with normalized cache size M. For N,K >= 3, we show that the optimal delivery rate equals 1-M/N if and only if M >= N[1+(K-1)(N-1)]/[1+K(N-1)]. We also determine the adjacent linear segment of the optimal memory-rate tradeoff below this threshold, thereby characterizing the exact rate over two consecutive segments for general N,K >= 3.",
-          "url": "https://arxiv.org/abs/2612.34606",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Yangbo Xu",
-            "Daming Cao",
-            "Xiaoyi Chen",
-            "Yinfei Xu"
-          ],
-          "published": "2026-12-21T11:54:57.000Z",
-          "tags": [
-            "bounds",
-            "optimality",
-            "inequality"
-          ],
-          "domains": [
-            "llm-inference",
-            "probability",
-            "information-theory",
-            "linear-algebra"
-          ],
-          "score": 11.069
-        },
-        {
-          "id": "fd-60cb39c330",
-          "title": "Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits",
-          "summary": "We study stochastic matroid semi-bandits with Bernoulli rewards, where the learner accesses a loopless matroid only through an independence oracle. We show that a learner can attain the optimal logarithmic regret coefficient of the known-matroid problem with only finitely many queries in expectation over an infinite horizon. Our algorithm, ECR-KL, stores a basis and assigns each outside arm an exchange partner, a basis arm that it can replace. Each basis arm and the outside arms assigned to it form a group, and choosing one arm per group always gives a basis.",
-          "url": "https://arxiv.org/abs/2612.34328",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Nam Nguyen",
-            "Tuan Dam"
-          ],
-          "published": "2026-12-21T08:59:12.000Z",
-          "tags": [
-            "optimality",
-            "bounds"
-          ],
-          "domains": [
-            "llm-inference",
-            "probability",
-            "reinforcement-learning",
-            "complexity"
-          ],
-          "score": 10.987
-        },
-        {
-          "id": "fd-284dc594ea",
-          "title": "Query-Length Optimization for Optimal Prefix Codes in Random Access Storage",
-          "summary": "Huffman coding minimizes expected codeword length, but this classical criterion does not generally determine a unique prefix code. Codes that are equivalent in compression efficiency can have different prefix-tree structures and, consequently, different costs for identifying codeword boundaries. In random access, once the decoder is positioned at the beginning of an intervening variable-length codeword, skipping it requires only its length rather than full symbol recovery, and the length can sometimes be determined from a prefix shorter than the complete codeword.",
-          "url": "https://arxiv.org/abs/2612.35128",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Teng Lu",
-            "Xuan He",
-            "Sian-Jheng Lin",
-            "Xiaohu Tang",
-            "Xiao Ma"
-          ],
-          "published": "2026-12-21T16:24:50.000Z",
-          "tags": [
-            "optimality",
-            "bounds"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "information-theory",
-            "complexity"
-          ],
-          "score": 10.394
-        },
-        {
-          "id": "fd-ebe4d50943",
-          "title": "A Brascamp--Lieb inequality for the Gaussian relative entropy power",
-          "summary": "We introduce and develop a general framework for inequalities involving Gaussian relative entropy power. Our approach draws on three recent works. The first is the Gaussian relative entropy power inequality of Aishwarya and Li, whose motivation came from the Gaussian Brunn--Minkowski inequality. The second is the general framework of Aras and Courtade for inequalities involving Shannon entropy power. The third is the work of Milman, Nakamura and Tsuji on the forward--reverse Brascamp--Lieb inequality with Gaussian weights and its application to convex geometry.",
-          "url": "https://arxiv.org/abs/2612.35500",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Bader Ammari",
-            "Shohei Nakamura",
-            "Hiroshi Tsuji"
-          ],
-          "published": "2026-12-21T18:56:07.000Z",
-          "tags": [
-            "inequality",
-            "theorem"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "information-theory"
-          ],
-          "score": 10.064
-        },
-        {
-          "id": "fd-4a87fc0861",
-          "title": "Inner product is hard for randomized PP protocols",
-          "summary": "We prove that randomized PP protocols for inner product modulo two on $n$ bits per party have cost $Ω(n^{1/4})$ at error $1/3$. Consequently $\\mathsf{BP}\\cdot\\mathsf{PP}^{\\mathrm{cc}}\\subsetneq\\mathsf{PP}\\cdot\\mathsf{PP}^{\\mathrm{cc}}$. If an integer matrix without zero entries agrees in sign with the Walsh-Hadamard matrix on at least two thirds of the entries, its real rank $r$ and largest absolute entry $U$ satisfy $\\log(2+r)\\log(2+U)=Ω(\\sqrt n)$.",
-          "url": "https://arxiv.org/abs/2612.35214",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Henning Wunderlich"
-          ],
-          "published": "2026-12-21T16:59:01.000Z",
-          "tags": [
-            "proof",
-            "theorem",
-            "counterexample",
-            "conjecture"
-          ],
-          "domains": [
-            "probability",
-            "linear-algebra",
-            "complexity"
-          ],
-          "score": 10.009
-        },
-        {
-          "id": "fd-0c31ac9173",
-          "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
-          "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement.",
-          "url": "https://arxiv.org/abs/2612.32252",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Lai Wei",
-            "Xiangyu Zou",
-            "Linghe Kong",
-            "Weiran Huang"
-          ],
-          "published": "2026-12-19T00:00:00.000Z",
-          "tags": [
-            "riemann",
-            "hypothesis",
-            "proof",
-            "theorem"
-          ],
-          "domains": [
-            "llm-training"
-          ],
-          "score": 6.7
-        },
-        {
-          "id": "fd-4df1b73fa6",
-          "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
-          "summary": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features.",
-          "url": "https://arxiv.org/abs/2612.34300",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Mingming Ha",
-            "Jianxi Feng",
-            "Linxun Chen",
-            "Lei Liang",
-            "Guanchen Wang",
-            "Zhaojie Liu",
-            "BaoLin Ye",
-            "Xiao Liang",
-            "Yanan Niu",
-            "Han Li",
-            "Wenwu Ou"
-          ],
-          "published": "2026-12-21T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-inference",
-            "optimization",
-            "linear-algebra"
-          ],
-          "score": 6.038
-        },
-        {
-          "id": "fd-bf6b86a84e",
-          "title": "Ichnia: From General to Medical Deep Research",
-          "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research.",
-          "url": "https://arxiv.org/abs/2612.34550",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "The Ichnia Project Team"
-          ],
-          "published": "2026-12-21T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "information-theory",
-            "reinforcement-learning"
-          ],
-          "score": 6.038
         }
       ]
     }

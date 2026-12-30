@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:09:23.286Z",
+  "generatedAt": "2026-12-30T14:29:25.235Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -23,10 +23,219 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 17
+      "count": 35
     }
   ],
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "id": "fd-db91902a09",
+          "title": "Minimax-Optimal Estimation and Online Inference for Varying-Coefficient Quantile Regression",
+          "summary": "Nonparametric quantile regression has attracted considerable interest and faces new challenges, including the increasing availability of data in a streaming manner. In this paper, we develop a one-pass projected stochastic subgradient descent method for varying-coefficient quantile regression models. The method uses a truncated orthonormal basis expansion to approximate coefficient functions, with the truncation dimension allowed to grow with the sample size.",
+          "url": "https://arxiv.org/abs/2612.46890",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Haojie Dong",
+            "Xiaoqian Zheng",
+            "Xinyuan Song",
+            "Xinghui Wang"
+          ],
+          "published": "2026-12-29T16:24:49.000Z",
+          "tags": [
+            "optimality",
+            "bounds",
+            "proof"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 11.587
+        },
+        {
+          "id": "fd-3306efaff6",
+          "title": "Randomized Subspace Gradient Descent without Smoothness Information: Adapting to Matrix Smoothness",
+          "summary": "Randomized subspace gradient descent (RS-GD) uses low-dimensional projected gradients, offering potential savings in directional-derivative queries and communication volume. Under matrix smoothness, RS-GD can yield sharper oracle-complexity bounds than full-dimensional gradient descent. However, the stepsizes used to establish these guarantees require smoothness information, which may be difficult or costly to obtain. We show that line search and Polyak-type stepsizes enable RS-GD to exploit the structure of the smoothness matrix without prior knowledge of it.",
+          "url": "https://arxiv.org/abs/2612.46709",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Gaku Omiya",
+            "Pierre-Louis Poirion",
+            "Akiko Takeda"
+          ],
+          "published": "2026-12-29T14:37:07.000Z",
+          "tags": [
+            "bounds",
+            "optimality"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "linear-algebra",
+            "complexity"
+          ],
+          "score": 11.137
+        },
+        {
+          "id": "fd-ceb29abc8d",
+          "title": "Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning",
+          "summary": "Classical work on reinforcement learning (RL) in average-reward Markov decision processes (AMDPs) has focused primarily on asymptotic convergence and optimizing policy performance. The optimal relative $Q$-function $Q^*$ also plays a central role in policy improvement, yet establishing sharp finite-sample guarantees for $Q$-learning remains challenging. A key obstacle is that the average-reward Bellman operator need not be contractive in the span seminorm, making it difficult to control the propagation of errors across $Q$-learning iterations.",
+          "url": "https://arxiv.org/abs/2612.46828",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zijun Chen",
+            "Shengbo Wang",
+            "Zaiwei Chen",
+            "Nian Si"
+          ],
+          "published": "2026-12-29T15:46:27.000Z",
+          "tags": [
+            "optimality",
+            "bounds"
+          ],
+          "domains": [
+            "probability",
+            "reinforcement-learning",
+            "games",
+            "complexity"
+          ],
+          "score": 10.369
+        },
+        {
+          "id": "fd-091e97ed5f",
+          "title": "Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models",
+          "summary": "Continuous diffusion language models (CDLMs) now rival discrete diffusion and have scaled to billions of parameters, yet reinforcement learning (RL) post-training remains largely unexplored. We introduce reward-weighted denoising for CDLMs, a forward-process RL method that trains the denoiser directly on freshly corrupted rollouts weighted by group-relative rewards. It works with any sampler and requires only completed responses, avoiding critics, stored trajectories, backpropagation through sampling, and intractable sequence likelihoods.",
+          "url": "https://arxiv.org/abs/2612.45930",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Zhaoyu Zhu",
+            "Chumeng Liang",
+            "Hangke Sui",
+            "Jiaxuan You",
+            "Ge Liu"
+          ],
+          "published": "2026-12-29T04:44:34.000Z",
+          "tags": [
+            "optimality"
+          ],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "probability",
+            "information-theory",
+            "reinforcement-learning"
+          ],
+          "score": 10.063
+        },
+        {
+          "id": "fd-438ca03562",
+          "title": "Exact optimal inference for normal covariance matrices",
+          "summary": "The likelihood ratio test for the covariance matrix of a normal distribution must be modified to be unbiased. In a seemingly unrelated line of research, Hooper obtained the affine-equivariant confidence regions for a covariance matrix with smallest expected measure, for a given family of measures. We connect these two problems, by showing that the only measure in that family whose optimal region inverts an unbiased test is the Haar measure of the cone of positive definite matrices, which leads to the modified likelihood ratio test.",
+          "url": "https://arxiv.org/abs/2612.47163",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "José E. Chacón"
+          ],
+          "published": "2026-12-29T18:51:14.000Z",
+          "tags": [
+            "optimality",
+            "proof"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "linear-algebra"
+          ],
+          "score": 10.055
+        },
+        {
+          "id": "fd-eccae209fb",
+          "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+          "summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs.",
+          "url": "https://arxiv.org/abs/2612.47029",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yifei Li",
+            "Jihang Wu",
+            "Yanran Zhang",
+            "Yu Zheng",
+            "Lei Chen",
+            "Jie Zhou",
+            "Jiwen Lu"
+          ],
+          "published": "2026-12-29T00:00:00.000Z",
+          "tags": [
+            "hypothesis"
+          ],
+          "domains": [
+            "llm-training",
+            "linear-algebra"
+          ],
+          "score": 7.231
+        },
+        {
+          "id": "fd-2612772ccf",
+          "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+          "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies.",
+          "url": "https://arxiv.org/abs/2612.45943",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Kaining Liu",
+            "Wuqiang Zheng",
+            "Xiang Yu",
+            "Wenjie Wang",
+            "Sunhao Dai",
+            "Xinyu Lin",
+            "Siqi Wu",
+            "Yang Zhang",
+            "Fuli Feng",
+            "Xiangnan He"
+          ],
+          "published": "2026-12-29T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "information-theory",
+            "reinforcement-learning"
+          ],
+          "score": 7.231
+        },
+        {
+          "id": "fd-105fdfe07a",
+          "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+          "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message.",
+          "url": "https://arxiv.org/abs/2612.46990",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Rohit Saxena",
+            "Pasquale Minervini"
+          ],
+          "published": "2026-12-29T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "probability"
+          ],
+          "score": 6.031
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "items": [
@@ -1146,220 +1355,6 @@
             "probability"
           ],
           "score": 6.844
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "items": [
-        {
-          "id": "fd-c903afbe38",
-          "title": "Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration",
-          "summary": "How many queries does convex minimization require when dimension and accuracy vary together? For an $L$-smooth convex function with a minimizer within distance $D$ of the start, let $K=D\\sqrt{L/δ}$ for target error $δ$. We obtain matching bounds of order $1+n\\log(1+K/n)$ for one plus the minimax query count. Under $μ$-strong convexity with $L/μ\\ge2$, the dimension becomes $\\min\\{n,\\sqrt{L/μ}\\}$. A distribution on nested cubes gives the lower bounds for randomized algorithms receiving exact values and gradients.",
-          "url": "https://arxiv.org/abs/2612.37288",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Mark Obozov",
-            "Alexander Gasnikov"
-          ],
-          "published": "2026-12-22T15:28:30.000Z",
-          "tags": [
-            "optimality",
-            "bounds",
-            "conjecture"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "games",
-            "complexity"
-          ],
-          "score": 11.175
-        },
-        {
-          "id": "fd-0ebbe45eb7",
-          "title": "Bias-Optimal Neural Universal Search With Large Language Models",
-          "summary": "Universal Search (US) is an asymptotically optimal search technique for all computational problems with quickly verifiable solutions [20]. Given some problem, the US-based Bias-Optimal Search [32] and the Optimal Ordered Problem Solver (OOPS) [33] start from a probability distribution over self-delimiting, possibly nonhalting programs that compute solution candidates. The runtime allocated to each program test is essentially the program's probability times the total search time so far.",
-          "url": "https://arxiv.org/abs/2612.37003",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Jürgen Schmidhuber",
-            "Yanning Dai",
-            "Yifan Xu",
-            "Wenyi Wang",
-            "Firas Laakom",
-            "Li Nanbo",
-            "Yuhui Wang"
-          ],
-          "published": "2026-12-22T13:15:58.000Z",
-          "tags": [
-            "optimality"
-          ],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "probability",
-            "information-theory"
-          ],
-          "score": 11.114
-        },
-        {
-          "id": "fd-f1699bef7a",
-          "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
-          "summary": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix operators to factual retrieval and multi-hop reasoning exposes a fundamental Smoothness---Recall Paradox: a rank-$D_{\\mathrm{eff}}$ static operator achieves $1 - O(1/M)$ output cosine similarity on diffuse queries as prefix length $M$ grows, yet incurs an irreducible $Ω((1 - D_{\\mathrm{eff}}/M)\\mathrm{Var}(V))$ mean-squared error on sharp verbatim lookup,…",
-          "url": "https://arxiv.org/abs/2612.37426",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Xiaoyu Li",
-            "Chiwun Yang",
-            "Penghao Jiang",
-            "Zheng Gao",
-            "Jiaojiao Jiang"
-          ],
-          "published": "2026-12-22T16:31:31.000Z",
-          "tags": [
-            "proof",
-            "bounds",
-            "optimality"
-          ],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "probability",
-            "information-theory",
-            "linear-algebra"
-          ],
-          "score": 10.805
-        },
-        {
-          "id": "fd-832c53ba5d",
-          "title": "High-Order Perturbation and Inference for Low-Rank Models: A Unified and Deterministic Framework",
-          "summary": "Low-rank models arise in a wide range of problems, including principal component analysis, the Procrustes problem, and low-rank matrix recovery. Many such problems can be formulated as the minimization of a nonconvex empirical objective over a matrix manifold, where the objective admits a decomposition into population and perturbation components. Classical perturbation theory primarily studies the estimation error, namely, how close an empirical global minimizer is to its population counterpart.",
-          "url": "https://arxiv.org/abs/2612.36419",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Ziliang Samuel Zhong",
-            "Shuyang Ling"
-          ],
-          "published": "2026-12-22T07:02:29.000Z",
-          "tags": [
-            "riemann",
-            "bounds"
-          ],
-          "domains": [
-            "llm-inference",
-            "optimization",
-            "probability",
-            "linear-algebra"
-          ],
-          "score": 10.141
-        },
-        {
-          "id": "fd-d8b1097eff",
-          "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
-          "summary": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits---infinite width, infinitesimal steps, and uniform hypothesis suprema---fragment these questions by projecting away the finite-scale terms that drive learning.",
-          "url": "https://arxiv.org/abs/2612.37603",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Takuo Hamaguchi"
-          ],
-          "published": "2026-12-22T17:59:58.000Z",
-          "tags": [
-            "hypothesis",
-            "proof",
-            "bounds"
-          ],
-          "domains": [
-            "probability",
-            "information-theory",
-            "complexity"
-          ],
-          "score": 10.046
-        },
-        {
-          "id": "fd-e70a31f20d",
-          "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
-          "summary": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison.",
-          "url": "https://arxiv.org/abs/2612.33016",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Jiacheng Sang",
-            "Shicheng Liu",
-            "Marquita Ellis",
-            "Monica S. Lam"
-          ],
-          "published": "2026-12-20T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "probability",
-            "finance",
-            "complexity"
-          ],
-          "score": 7.5
-        },
-        {
-          "id": "fd-af37927c0c",
-          "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-          "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use.",
-          "url": "https://arxiv.org/abs/2612.36899",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "DreamX Team",
-            "Yong Wang",
-            "Xiangxiang Chu",
-            "Ziyu Ma",
-            "Bin He",
-            "Xuecai Hu",
-            "Renda Li",
-            "Yiming Hu",
-            "Hailang Huang",
-            "Fei Wei",
-            "Guangchao Guo",
-            "Zhihao Chen"
-          ],
-          "published": "2026-12-22T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-inference",
-            "optimization",
-            "complexity"
-          ],
-          "score": 6.046
-        },
-        {
-          "id": "fd-94ff511d95",
-          "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
-          "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination.",
-          "url": "https://arxiv.org/abs/2612.36781",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Zeyuan He",
-            "Tianjia Liu",
-            "Yang-Tian Sun",
-            "Zehuan Huang",
-            "Rui Wang",
-            "Yan-Pei Cao",
-            "Li Jiang",
-            "Xiaojuan Qi"
-          ],
-          "published": "2026-12-22T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "optimization"
-          ],
-          "score": 6.046
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:41:06.166Z",
+  "generatedAt": "2027-01-01T15:04:42.998Z",
   "sources": [
     {
       "name": "Quanta Magazine",
@@ -23,10 +23,199 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/api/daily_papers",
       "ok": true,
-      "count": 39
+      "count": 37
     }
   ],
   "days": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "id": "fd-4e23a6f509",
+          "title": "Component complexity of proximal descent-ascent for stochastic compositional minimax optimization",
+          "summary": "We study stochastic compositional minimax problems with convex regularizers. The outer function may be nonconvex in its first argument and is concave in the dual variable. We analyze the corrected stochastic compositional proximal gradient (CSCPG) method, which uses the same estimate of the inner expectation for both primal and dual updates. By separating the initial tracking error from accumulated sampling noise, we show that unit batches suffice from initialization onward if each tracking sample can be evaluated at two successive iterates.",
+          "url": "https://arxiv.org/abs/2612.50714",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Mengyao Zhang",
+            "Jia Wu",
+            "Shiqi Zheng"
+          ],
+          "published": "2026-12-31T15:35:48.000Z",
+          "tags": [
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "optimization",
+            "probability",
+            "games",
+            "complexity"
+          ],
+          "score": 10.748
+        },
+        {
+          "id": "fd-0284243eab",
+          "title": "Equal Entropy, Unequal Memory: Decision Compatibility and an Exact Random-Access Counterexample",
+          "summary": "We study whether conditional entropy determines the finite, fixed-length memory needed to attain a specified decision risk. Embedding established regular hypergraph constructions in strictly positive, doubly stochastic two-level transition matrices gives channels with identical row and column probability multisets and equal Shannon capacity. Nevertheless, their optimal memory budgets differ. We derive exact finite-menu risk curves: for $n = 6 \\times 2^q$ states, the two constructions require $q+1$ and $q+2$ bits, respectively, through an explicit range of regret tolerances in this class.",
+          "url": "https://arxiv.org/abs/2612.50709",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Guoqiang Ren"
+          ],
+          "published": "2026-12-31T15:33:15.000Z",
+          "tags": [
+            "counterexample",
+            "optimality",
+            "proof"
+          ],
+          "domains": [
+            "probability",
+            "information-theory",
+            "linear-algebra",
+            "reinforcement-learning"
+          ],
+          "score": 10.347
+        },
+        {
+          "id": "fd-2f0b2ff396",
+          "title": "The Price of Recovery in Linear Bandits under Predictable Drift",
+          "summary": "A bandit learner that has identified the best arm must keep sampling other arms if the best arm may change. We determine the regret cost of this sampling in linear bandits with $K$ arms in $\\mathbb R^d$, where an adversary sees the sampling distribution before choosing each loss. We prove that on some stationary instances, every learner with worst-case regret $T^{1/2+o(1)}$ has regret of order at least $\\log K$ times the asymptotic lower bound for stationary losses.",
+          "url": "https://arxiv.org/abs/2612.50364",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Do Ngoc Tuan",
+            "Nguyen Duc Hai"
+          ],
+          "published": "2026-12-31T12:25:26.000Z",
+          "tags": [
+            "proof",
+            "bounds"
+          ],
+          "domains": [
+            "llm-inference",
+            "probability",
+            "reinforcement-learning",
+            "games"
+          ],
+          "score": 10.26
+        },
+        {
+          "id": "fd-772be56bbf",
+          "title": "Turnpike-type Chaoticity for Mean Field Control Problems",
+          "summary": "We establish turnpike-type conditional chaoticity for mean-field control (MFC) systems with common noise, both on the torus and in the whole space. Our assumptions allow mild flat semiconvexity of the running cost and require a uniform logarithmic Sobolev inequality for the reference mean-field flow. We provide sufficient conditions for this inequality in both settings. Our proof also requires no regularity of the mean-field value function.",
+          "url": "https://arxiv.org/abs/2612.50142",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Songbo Wang",
+            "Wenbin Yan"
+          ],
+          "published": "2026-12-31T09:43:56.000Z",
+          "tags": [
+            "inequality",
+            "proof",
+            "optimality"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory",
+            "reinforcement-learning"
+          ],
+          "score": 10.185
+        },
+        {
+          "id": "fd-bf9bbfb93e",
+          "title": "$L^q$-log-Sobolev and $L^q$-Poincaré inequalities via $β$-concentration",
+          "summary": "This paper proves concentration criteria for tight $L^q$-log-Sobolev and $L^q$-Poincaré inequalities on complete separable metric probability spaces without smooth structure. Under the $κ$-convexity of relative entropy towards the reference measure $μ$, we show that, $β$-concentration implies the $L^q$-log-Sobolev inequality, where retaining the logarithmic term allows a wider range of $κ$ than its optimal linearization. For $U_σ(z)=z\\log^σ(e+z)$, under the convexity of $U_σ$-entropy towards $μ$, the $β$-concentration implies a tight $L^q$-Poincaré inequality.",
+          "url": "https://arxiv.org/abs/2612.50879",
+          "source": "arXiv",
+          "sourceKind": "preprint",
+          "authors": [
+            "Denghui Wu",
+            "Chunhui Zhang"
+          ],
+          "published": "2026-12-31T16:51:58.000Z",
+          "tags": [
+            "inequality",
+            "proof",
+            "optimality"
+          ],
+          "domains": [
+            "optimization",
+            "probability",
+            "information-theory"
+          ],
+          "score": 9.983
+        },
+        {
+          "id": "fd-bbf4304632",
+          "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+          "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease.",
+          "url": "https://arxiv.org/abs/2612.50249",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Qing Xu",
+            "Zhen Chen"
+          ],
+          "published": "2026-12-31T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization",
+            "complexity"
+          ],
+          "score": 7.214
+        },
+        {
+          "id": "fd-1adeac1958",
+          "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+          "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters.",
+          "url": "https://arxiv.org/abs/2612.47860",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Yan Jiang",
+            "Yanran Tang",
+            "Ruihong Qiu",
+            "Zi Huang"
+          ],
+          "published": "2026-12-30T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "llm-inference",
+            "optimization"
+          ],
+          "score": 5.348
+        },
+        {
+          "id": "fd-c469da3fe7",
+          "title": "Weight-Space Programming as Compilation",
+          "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats.",
+          "url": "https://arxiv.org/abs/2612.46094",
+          "source": "Hugging Face Daily Papers",
+          "sourceKind": "paper-digest",
+          "authors": [
+            "Ahmed Bahloul"
+          ],
+          "published": "2026-12-29T00:00:00.000Z",
+          "tags": [],
+          "domains": [
+            "llm-training",
+            "optimization",
+            "complexity"
+          ],
+          "score": 5.1
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "items": [
@@ -1115,226 +1304,6 @@
             "optimization"
           ],
           "score": 5.396
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "items": [
-        {
-          "id": "fd-3b54bae76b",
-          "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
-          "summary": "In sequential decision-making tasks, such as adaptive clinical trials, we aim to identify a reward-maximising policy over possible decisions while abiding by safety and resource constraints, which might not be known a priori. We study these problems in terms of identifying a safe and optimal policy with a fixed confidence level in the multi-armed bandit setting, where pulling each arm yields correlated, noisy reward and cost signals. First, we characterise the statistical instability of exactly identifying the safely optimal policy.",
-          "url": "https://arxiv.org/abs/2612.41198",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Udvas Das",
-            "Achraf Azize",
-            "Debabrota Basu"
-          ],
-          "published": "2026-12-24T16:16:29.000Z",
-          "tags": [
-            "optimality",
-            "bounds",
-            "proof"
-          ],
-          "domains": [
-            "llm-inference",
-            "probability",
-            "information-theory",
-            "reinforcement-learning"
-          ],
-          "score": 11.197
-        },
-        {
-          "id": "fd-bcc93829b4",
-          "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
-          "summary": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget.",
-          "url": "https://arxiv.org/abs/2612.40434",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Sebastian Sonntag"
-          ],
-          "published": "2026-12-24T06:49:26.000Z",
-          "tags": [
-            "bounds",
-            "hypothesis",
-            "proof",
-            "optimality"
-          ],
-          "domains": [
-            "probability",
-            "games",
-            "finance",
-            "complexity"
-          ],
-          "score": 10.935
-        },
-        {
-          "id": "fd-14f1953503",
-          "title": "The Zhang-Yeung Inequality via Convexity and Optimal Transport",
-          "summary": "Zhang and Yeung's ingenious 1998 proof of the first unconditional non-Shannon-type information inequality passes from four random variables to six. The inequality itself gives little indication of how to choose the two auxiliary variables. We give two proofs within a common variational framework. We factor the joint law into an input distribution and a channel and vary one factor at a time. Fixing the channel reveals a convexity property implicit in both the original proof and the single-copy proof of Dougherty, Freiling, and Zeger.",
-          "url": "https://arxiv.org/abs/2612.41194",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Fan Cheng",
-            "Raymond W. Yeung",
-            "Yun Shen",
-            "Kenneth W. Shum",
-            "Sheng Yang",
-            "Lin Zhou"
-          ],
-          "published": "2026-12-24T16:10:23.000Z",
-          "tags": [
-            "inequality",
-            "optimality",
-            "proof",
-            "bounds"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "information-theory"
-          ],
-          "score": 9.995
-        },
-        {
-          "id": "fd-4e276be516",
-          "title": "Geometric Ricci condition for free difference quotients",
-          "summary": "We study the free difference quotient Laplacian associated with a self-adjoint tuple admitting Lipschitz conjugate variables in the sense of Dabrowski (2014). We prove that the intrinsic curvature-dimension condition $\\mathrm{CD}(K,\\infty)$, introduced by the first author (2026) and expressed as a lower bound on the noncommutative Jacobian of the conjugate variables, implies the geometric Ricci condition $\\mathrm{GRic}(K)$ in the sense of Li, Junge and LaRacuente (2025).",
-          "url": "https://arxiv.org/abs/2612.40824",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Charles-Philippe Diez",
-            "Melchior Wirth"
-          ],
-          "published": "2026-12-24T11:35:18.000Z",
-          "tags": [
-            "proof",
-            "bounds",
-            "inequality"
-          ],
-          "domains": [
-            "optimization",
-            "probability",
-            "linear-algebra"
-          ],
-          "score": 9.867
-        },
-        {
-          "id": "fd-272379c771",
-          "title": "Score-Only Sampling with Squared-Logarithmic Query Complexity",
-          "summary": "We study sampling using estimates of the scores of Gaussian-smoothed data distributions, with mean-square error measured under the true smoothed distributions. For any target on $\\mathbb R^d$ with a known finite second-moment bound $M_2^2$ and any $0<δ<\\frac 14$, we construct a sampler with deterministic query complexity $O\\!\\left(dL+\\min\\left\\{d,D_*+L\\right\\}L^2\\right)$, where $L=\\log\\frac{ed(1+M_2^2)}δ$ and $D_*\\in[1,d]$ bounds the covering parameter at the final noise level.",
-          "url": "https://arxiv.org/abs/2612.40584",
-          "source": "arXiv",
-          "sourceKind": "preprint",
-          "authors": [
-            "Qihui Ge",
-            "Zhihua Zhang"
-          ],
-          "published": "2026-12-24T08:40:57.000Z",
-          "tags": [
-            "bounds"
-          ],
-          "domains": [
-            "llm-inference",
-            "probability",
-            "complexity"
-          ],
-          "score": 9.786
-        },
-        {
-          "id": "fd-1ed9ae6783",
-          "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-          "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation.",
-          "url": "https://arxiv.org/abs/2612.39594",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Kazuki Fujii",
-            "Hayate Iso",
-            "Yueying Li",
-            "Pavani Majety",
-            "Pantea Zardoshti",
-            "Zichao Yue",
-            "Shreya Gupta",
-            "Rahul Raman",
-            "Akash Mehra",
-            "Parth Mannan",
-            "Terry Kong",
-            "Jon Barker"
-          ],
-          "published": "2026-12-23T00:00:00.000Z",
-          "tags": [
-            "bounds"
-          ],
-          "domains": [
-            "llm-training",
-            "probability"
-          ],
-          "score": 8.179
-        },
-        {
-          "id": "fd-aad0577e95",
-          "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-          "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome.",
-          "url": "https://arxiv.org/abs/2612.39173",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Haobo Li",
-            "Yanhong Zeng",
-            "Zeyu Lou",
-            "ZePeng Lin",
-            "Haoran Qian",
-            "Qin Zhao",
-            "Zhihao Xie",
-            "Yujun Shen",
-            "Zhipeng Zhang"
-          ],
-          "published": "2026-12-24T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "optimization",
-            "reinforcement-learning"
-          ],
-          "score": 7.245
-        },
-        {
-          "id": "fd-8c9ce31a50",
-          "title": "Nesterov Policy Optimization",
-          "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.",
-          "url": "https://arxiv.org/abs/2612.41057",
-          "source": "Hugging Face Daily Papers",
-          "sourceKind": "paper-digest",
-          "authors": [
-            "Yuzhong Zhao",
-            "Lingjie Jiang",
-            "Yilin Jia",
-            "Xun Wu",
-            "Daixuan Cheng",
-            "Tengchao Lv",
-            "Zhiliang Peng",
-            "Shaohan Huang",
-            "Li Dong",
-            "Lei Cui",
-            "Furu Wei"
-          ],
-          "published": "2026-12-24T00:00:00.000Z",
-          "tags": [],
-          "domains": [
-            "llm-training",
-            "llm-inference",
-            "optimization",
-            "reinforcement-learning"
-          ],
-          "score": 7.245
         }
       ]
     }
